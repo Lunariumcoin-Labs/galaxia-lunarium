@@ -555,6 +555,9 @@ app.get('/api/klines/qutrade', async (req, res) => {
 // is looked up (cached 10min, including "no pool yet"), so a token whose pool doesn't exist yet goes
 // live on its own once the pool is created.
 const GT_POOL_TTL_MS = 10 * 60 * 1000;
+// XLNFT's pool is read straight from BNB Chain (v223): GeckoTerminal repeats the last trade's average price
+const xlnftPool = require('./xlnft-pool');
+xlnftPool.start();
 const gtPoolCache = new Map();
 async function resolveGtPool(network, token, maxAgeMs = GT_POOL_TTL_MS) {
   const key = network + ':' + String(token).toLowerCase();
@@ -728,6 +731,12 @@ app.get('/api/klines/gtref', (req, res) => { res.json({ ok: true, closes: [], ca
 app.get('/api/ticker/geckoterminal', async (req, res) => {
   try {
     const network = req.query.network || 'bsc';
+    const asked = String(req.query.pool || req.query.token || '').toLowerCase();
+    if (network === 'bsc' && (asked === xlnftPool.PAIR || asked === xlnftPool.TOKEN)) {
+      const t = await xlnftPool.ticker();
+      // the other sources below only answer while the chain cannot be read
+      if (t) return res.json({ ok: true, price: t.price, change: t.change, volume: t.volume, liquidity: t.liquidity, source: 'BNB Chain' });
+    }
     const p = await gtPoolFromQuery(req.query, network);
     if (!p) return res.json({ ok: false, error: 'no pool yet' });
     try {
@@ -1437,6 +1446,7 @@ const EXCHANGE_BUILDERS = {
         high = num(official.highest_price_24h) > 0 ? num(official.highest_price_24h) : null;
         low = num(official.lowest_price_24h) > 0 ? num(official.lowest_price_24h) : null;
         if (volume > 0) change = num(official.price_change_percent_24h);
+        if (volume > 0 && change === 0) change = ltChangeFrom(list, last);
       } else if (day.length) {
         const before = list.find((t) => t.at < dayAgo);
         let ref = before ? before.price : null;
@@ -1672,7 +1682,7 @@ app.get('/api/ticker/lunarium', async (req, res) => {
       price: traded ? lastPrice : null,
       bid: num(t.highest_bid) > 0 ? num(t.highest_bid) : null,
       ask: num(t.lowest_ask) > 0 ? num(t.lowest_ask) : null,
-      change: traded ? num(t.price_change_percent_24h) : null,
+      change: traded ? await ltChange24h(`${base}/${quote}`, lastPrice, t.price_change_percent_24h) : null,
       volume,
       stale: !traded && lastPrice != null,
       last_price: lastPrice,
@@ -1690,6 +1700,25 @@ app.get('/api/ticker/lunarium', async (req, res) => {
 //  - 24h volume: both books added up, in each coin.
 // A book with no trade in the last 24h (official summary volume 0) gives no price; with none traded in
 // 24h the last trade is reported apart, flagged `stale`.
+// The official summary answers a 24h change of exactly 0 for a pair whose price did move (XLNFT/XLN on 2026-12-01:
+// 8.35 after 7.45, reported 0; owner approved). A 0 is therefore checked against the exchange's own trade list:
+// the last price against the last trade older than 24 hours. Without one in the list the 0 stays.
+function ltChangeFrom(list, last) {
+  const before = list.filter((t) => t.at < Date.now() - 86400 * 1000).sort((a, b) => b.at - a.at)[0];
+  return before && before.price > 0 && last > 0 ? ((last - before.price) / before.price) * 100 : 0;
+}
+const ltTradeList = {}; // pair -> { at, list }
+async function ltChange24h(pair, last, official) {
+  const change = num(official);
+  if (change !== 0) return change;
+  let hit = ltTradeList[pair];
+  if (!hit || Date.now() - hit.at > 60 * 1000) {
+    const raw = await fetchJson(`https://lunariumtrade.io/api/markets/${encodeURIComponent(pair)}/trades?limit=200`).catch(() => null);
+    if (!Array.isArray(raw)) return hit ? ltChangeFrom(hit.list, last) : change;
+    hit = ltTradeList[pair] = { at: Date.now(), list: raw.map((t) => ({ price: num(t.price), at: Date.parse(String(t.created_at).replace(' ', 'T') + 'Z') })).filter((t) => t.price > 0 && Number.isFinite(t.at)) };
+  }
+  return ltChangeFrom(hit.list, last);
+}
 const ltLastTrade = {}; // "BASE/QUOTE" -> { at, data }
 async function ltLastTradeAt(pair) {
   const hit = ltLastTrade[pair];
@@ -1718,7 +1747,7 @@ app.get('/api/ticker/lunariumcross', async (req, res) => {
       const last = pos(t.last_price), bid = pos(t.highest_bid), ask = pos(t.lowest_ask);
       const baseVol = safeNum(t.base_volume), quoteVol = safeNum(t.quote_volume);
       const traded = last != null && quoteVol > 0; // the summary covers the last 24h
-      const change = traded ? num(t.price_change_percent_24h) : null;
+      const change = traded ? await ltChange24h(`${base}/${quote}`, last, t.price_change_percent_24h) : null;
       books.push({
         pair: `${base}/${quote}`,
         last: flip ? inv(last) : last,
@@ -2085,9 +2114,10 @@ async function bscEthCall(to, data) {
 async function buildXlnftNetwork() {
   // One GeckoTerminal call per refresh: the token's pool listing already carries price/liquidity/
   // volume (their free API is rate limited). On failure the last known pool is reused.
-  const [supplyHex, pool] = await Promise.all([
+  const [supplyHex, pool, chain] = await Promise.all([
     bscEthCall(XLNFT_CONTRACT, '0x18160ddd'), // totalSupply()
     resolveGtPool('bsc', XLNFT_CONTRACT, XLNFT_TTL_MS).catch(() => null),
+    xlnftPool.ticker(), // the pool itself (reserves and events); null when the chain cannot be read
   ]);
   const totalSupply = Number(BigInt(supplyHex) / 10n ** 12n) / 1e6; // 18 decimals, kept to 6
   const out = {
@@ -2111,8 +2141,23 @@ async function buildXlnftNetwork() {
         volume24h: num(a.volume_usd && a.volume_usd.h24),
         change24h: num(a.price_change_percentage && a.price_change_percentage.h24),
         fdvUsd: price != null ? price * totalSupply : null,
+        poolSource: 'geckoterminal.com',
       });
     }
+  }
+  if (chain) {
+    Object.assign(out, {
+      hasPool: true,
+      poolAddress: xlnftPool.PAIR,
+      poolName: 'XLNFT / USDT',
+      dex: 'pancakeswap_v2',
+      priceUsd: chain.price,
+      liquidityUsd: chain.liquidity,
+      volume24h: chain.volume,
+      change24h: chain.change,
+      fdvUsd: chain.price * totalSupply,
+      poolSource: 'BNB Chain',
+    });
   }
   return out;
 }

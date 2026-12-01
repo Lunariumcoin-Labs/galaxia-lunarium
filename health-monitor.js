@@ -47,6 +47,7 @@ const CHECKS = [
   { id: 'audit-eth', name: 'Auditoria do Ethereum (ultrasound.money + nós ethereum-rpc / beacon publicnode)', route: '/api/network/eth-audit', kind: 'audit', page: SITE + '/?view=auditoria&audit=eth-coin' },
   { id: 'audit-bnb', name: 'Auditoria do BNB (bnbburn.info + nós bsc-dataseed da BNB Chain)', route: '/api/network/bnb-audit', kind: 'audit', page: SITE + '/?view=auditoria&audit=bnb' },
   { id: 'net-xlnft', name: 'Token XLNFT (BNB Chain)', route: '/api/network/xlnft', kind: 'network', page: SITE + '/?coin=xlnft' },
+  { id: 'pool-xlnft', name: 'Pool da XLNFT na PancakeSwap (leitura direta da BNB Chain)', route: '/api/network/xlnft', kind: 'pool', page: SITE + '/?coin=xlnft' },
   { id: 'audit-xlnft', name: 'Auditoria do token XLNFT (BNB Chain)', route: '/api/network/xlnft-audit', kind: 'audit', page: SITE + '/?view=auditoria&audit=xlnft' },
 ];
 const CERT_HOSTS = ['explorerxln.com', 'galaxia.lunariumcoin.com', 'lunariumcoin.com', 'lunariumtrade.io', 'xln-swap-xlnft.explorerxln.com'];
@@ -108,6 +109,11 @@ async function evaluate(check, callRoute) {
     const age = Date.now() - Date.parse(r.ts || '');
     if (!(age >= 0) || age > AUDIT_MAX_AGE_MS) return { ok: false, problem: 'leitura parada', detail: 'última leitura em ' + (r.ts ? fmt(r.ts) : '—') };
     if (r.withinRule === false) return { ok: false, problem: 'divergência detectada', detail: 'a leitura de ' + fmt(r.ts) + ' está fora da regra do código oficial (desvio ' + r.deviation + ')', divergence: true };
+  }
+  // XLNFT: the pool must be read from BNB Chain itself (xlnft-pool.js), with the last 24 hours complete
+  if (check.kind === 'pool') {
+    if (d.poolSource !== 'BNB Chain') return { ok: false, problem: 'pool sem leitura direta da rede', detail: 'preço vindo de ' + (d.poolSource || '—') };
+    if (d.change24h == null) return { ok: false, problem: 'últimas 24 horas do pool incompletas', detail: 'variação e volume sem leitura na BNB Chain' };
   }
   if (check.kind === 'price') {
     const x = d.data || {};
