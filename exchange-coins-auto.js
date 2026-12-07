@@ -1,4 +1,4 @@
-// New coins on Qutrade / Gatevia / Cexius / LunariumTrade: detected from the exchange markets, identified from each
+// New coins on Qutrade / Gatevia / Cexius: detected from the exchange markets, identified from each
 // exchange's own coin-information pages, classified from the coin's official source code, listed
 // automatically and reported to the admin by e-mail (with a signed link to fix or exclude it).
 // Decisions live in data/exchange-coins-auto.json, read on top of exchange-coins-meta.json, so a
@@ -25,10 +25,6 @@ const esc = tpl.esc;
 const readAuto = () => plans.readJson(AUTO_FILE, { coins: {}, excluded: {}, pending: {} });
 const writeAuto = (a) => plans.writeJsonAtomic(AUTO_FILE, a);
 const readMeta = () => plans.readJson(META_FILE, { coins: {}, excluded: {} });
-// tickers with their own site page (public-api-coins.json): LunariumTrade's BEP-20 tokens already listed there
-function siteTickers() {
-  try { return new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'public-api-coins.json'), 'utf8')).map((c) => String(c.symbol || '').toUpperCase())); } catch (e) { return new Set(); }
-}
 
 async function getText(url, headers) {
   const ctl = new AbortController();
@@ -184,17 +180,6 @@ async function classify(sym, where, info) {
     rec.confident = true;
     return rec;
   }
-  // only on LunariumTrade: it trades BNB Chain (Web3) tokens and publishes no coin networks without a login.
-  // A well-known network there is its BEP-20 (Binance-Peg) version; any other coin waits for the admin,
-  // with Token as the suggestion (it still gets its page and the new-listing notice meanwhile).
-  if (!q && !g && !x && where.length === 1 && where[0] === 'LunariumTrade') {
-    rec.categories = ['token'];
-    rec.confident = !!KNOWN[sym];
-    rec.evidence = { rule: KNOWN[sym]
-      ? 'LunariumTrade: versão BEP-20 (BNB Chain) de uma rede conhecida -- a corretora negocia tokens Web3 da BSC'
-      : 'LunariumTrade não publica a rede da moeda: confirme se é token BEP-20 (aba Token) ou moeda nativa' };
-    return rec;
-  }
   if (KNOWN[sym] && (!q || q.native)) {
     rec.categories = KNOWN[sym].slice();
     rec.evidence = { rule: 'rede conhecida: consenso público do projeto' };
@@ -283,13 +268,12 @@ module.exports = function mountExchangeCoinsAuto(app, { callRoute }) {
       const auto = readAuto();
       const known = new Set([...Object.keys(meta.coins || {}), ...Object.keys(meta.excluded || {}), ...Object.keys(auto.coins), ...Object.keys(auto.excluded), ...Object.keys(auto.pending), ...STABLE, ...HAS_PAGE]);
       const seen = {};
-      const onSite = siteTickers();
-      for (const [ex, label] of [['qutrade', 'Qutrade'], ['gatevia', 'Gatevia'], ['cexius', 'Cexius'], ['lunariumtrade', 'LunariumTrade']]) {
+      for (const [ex, label] of [['qutrade', 'Qutrade'], ['gatevia', 'Gatevia'], ['cexius', 'Cexius']]) {
         let d = null;
         try { d = await callRoute(`/api/exchange/${ex}`, {}); } catch (e) { /* exchange unavailable this round */ }
         ((d && d.markets) || []).forEach((m) => {
           const s = String(m.base || '').toUpperCase();
-          if (!s || known.has(s) || (ex === 'lunariumtrade' && onSite.has(s))) return;
+          if (!s || known.has(s)) return;
           (seen[s] = seen[s] || new Set()).add(label);
         });
       }

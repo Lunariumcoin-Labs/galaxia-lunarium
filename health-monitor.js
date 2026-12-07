@@ -50,7 +50,7 @@ const CHECKS = [
   { id: 'pool-xlnft', name: 'Pool da XLNFT na PancakeSwap (leitura direta da BNB Chain)', route: '/api/network/xlnft', kind: 'pool', page: SITE + '/?coin=xlnft' },
   { id: 'audit-xlnft', name: 'Auditoria do token XLNFT (BNB Chain)', route: '/api/network/xlnft-audit', kind: 'audit', page: SITE + '/?view=auditoria&audit=xlnft' },
 ];
-const CERT_HOSTS = ['explorerxln.com', 'galaxia.lunariumcoin.com', 'lunariumcoin.com', 'lunariumtrade.io', 'xln-swap-xlnft.explorerxln.com'];
+const CERT_HOSTS = ['explorerxln.com', 'galaxia.lunariumcoin.com', 'lunariumcoin.com', 'xln-swap-xlnft.explorerxln.com'];
 // PHP version served by the Lunarium sites that run on PHP (Hostinger manages the PHP binaries). Owner's
 // request (2026-10-21), after the PHP advisory of CVE-2026-109618 / CVE-2026-109619 (remote code execution):
 // an e-mail when the hosting moves a site to a fixed release, and an alert if it ever falls back. Read from
@@ -58,7 +58,6 @@ const CERT_HOSTS = ['explorerxln.com', 'galaxia.lunariumcoin.com', 'lunariumcoin
 const PHP_EVERY_MS = 3600 * 1000;
 const PHP_SITES = [
   { id: 'lunariumcoin', name: 'lunariumcoin.com (hospedagem de masternodes, API do APK, bot do Discord)', url: 'https://lunariumcoin.com/host-lab/' },
-  { id: 'lunariumtrade', name: 'LunariumTrade (lunariumtrade.io)', url: 'https://lunariumtrade.io/' },
 ];
 // first fixed release of each supported branch; older branches get no fix from the PHP project
 const PHP_FIXED = { '8.5': 12, '8.4': 27, '8.3': 36, '8.2': 35 };

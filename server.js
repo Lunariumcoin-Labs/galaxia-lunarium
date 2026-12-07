@@ -950,7 +950,7 @@ app.get('/api/klines/nestex', async (req, res) => {
 
 // StakeCube: market list (cached 60s) for last price / 24h volume, order book for bid/ask and the
 // trade list for the time of the last trade. A market with no trade in 24h has no current price:
-// its last trade is reported apart, flagged `stale` (same rule as the LunariumTrade ticker).
+// its last trade is reported apart, flagged `stale`.
 let stakecubeMarkets = null;
 async function getStakecubeMarkets() {
   if (stakecubeMarkets && Date.now() - stakecubeMarkets.at < 60 * 1000) return stakecubeMarkets.map;
@@ -1037,27 +1037,13 @@ app.get('/api/ticker/coinex', async (req, res) => {
   } catch (e) { sendError(res, e); }
 });
 
-// LunariumTrade: candles array of {time,open,high,low,close,volume}, ascending
-app.get('/api/klines/lunarium', async (req, res) => {
-  try {
-    const pair = req.query.pair || 'XLN/USDT';
-    const tf = tfPreset(req.query.tf);
-    const interval = req.query.interval || tf.lunariumInterval;
-    const limit = req.query.limit || tf.limit;
-    const data = await fetchJson(`https://lunariumtrade.io/api/markets/${encodeURIComponent(pair)}/candles?interval=${interval}&limit=${limit}`);
-    const closes = data.map((c) => parseFloat(c.close));
-    const candles = data.map((c) => ({ t: c.time, o: parseFloat(c.open), h: parseFloat(c.high), l: parseFloat(c.low), c: parseFloat(c.close), v: safeNum(c.volume) }));
-    sendCloses(res, closes, candles);
-  } catch (e) { sendError(res, e); }
-});
-
 // ---- Exchange pages (CoinGecko-style): every pair an exchange trades, with spread, ±2% order-book
 // depth, volume converted to USDT and each pair's share of the exchange's volume. Everything comes
 // from the exchange's own public API -- nothing is estimated. Served stale-while-revalidate: a
 // request always gets the last snapshot instantly and triggers a background rebuild once it is older
-// than the exchange's TTL. Gatevia/LunariumTrade need per-pair requests and Gatevia rate-limits
+// than the exchange's TTL. Gatevia needs per-pair requests and rate-limits
 // (429), so they refresh far less often than Qutrade, which serves everything in two calls.
-const EXCHANGE_TTL_MS = { qutrade: 60 * 1000, gatevia: 5 * 60 * 1000, lunariumtrade: 60 * 1000, cexius: 5 * 60 * 1000, mexc: 2 * 60 * 1000, binanceweb3: 5 * 60 * 1000, mexcdex: 2 * 60 * 1000, nonkyc: 5 * 60 * 1000 };
+const EXCHANGE_TTL_MS = { qutrade: 60 * 1000, gatevia: 5 * 60 * 1000, cexius: 5 * 60 * 1000, mexc: 2 * 60 * 1000, binanceweb3: 5 * 60 * 1000, mexcdex: 2 * 60 * 1000, nonkyc: 5 * 60 * 1000 };
 const exchangeCache = {};
 const exchangeInflight = {};
 
@@ -1401,106 +1387,7 @@ const EXCHANGE_BUILDERS = {
     });
     return rows;
   },
-
-  // LunariumTrade: the 24h figures (last price, volume, high/low, change) are the ones the exchange
-  // publishes in its documented public API (ltSummary). The order book (bid/ask, depth) and the
-  // trade history (trades in 24h, time of the last trade) are read per pair; should the summary not
-  // answer, the 24h figures are derived from that trade history instead (and from the hourly
-  // candles when the capped trade list does not reach back 24 hours). The pair list is every pair
-  // of the summary (USDT, XLN and XLNFT quotes); without the summary, the USDT pairs of the coin
-  // pages. A pair whose endpoints fail is skipped.
-  async lunariumtrade() {
-    const known = ['XLN/USDT', 'S11/USDT', 'ADA/USDT', 'ASTER/USDT', 'BTCB/USDT', 'CAKE/USDT', 'DOGE/USDT', 'ETH/USDT', 'FORM/USDT', 'LTC/USDT', 'XRP/USDT'];
-    const summary = await ltSummary().catch(() => null);
-    const listed = summary ? Object.keys(summary).filter((k) => /^[A-Z0-9]+_[A-Z0-9]+$/.test(k)).map((k) => k.replace('_', '/')) : [];
-    const pairs = listed.length ? listed : known;
-    const rows = [];
-    await mapLimit(pairs, 2, async (pair) => {
-      const base = `https://lunariumtrade.io/api/markets/${encodeURIComponent(pair)}`;
-      const info = summary && summary[pair.replace('/', '_')];
-      // a pair with no order has no book to read, and one that never traded has no history
-      const hasBook = !info || num(info.highest_bid) > 0 || num(info.lowest_ask) > 0;
-      const hasTrades = !info || num(info.last_price) > 0;
-      const [book, trades] = await Promise.all([
-        hasBook ? fetchJsonRetry(`${base}/orderbook`) : { bids: [], asks: [] },
-        hasTrades ? fetchJsonRetry(`${base}/trades?limit=500`) : [],
-      ]);
-      const list = (Array.isArray(trades) ? trades : [])
-        .map((t) => ({ price: num(t.price), amount: num(t.amount), at: Date.parse(String(t.created_at).replace(' ', 'T') + 'Z') }))
-        .filter((t) => t.price > 0 && t.amount > 0 && Number.isFinite(t.at))
-        .sort((a, b) => b.at - a.at);
-      const dayAgo = Date.now() - 86400 * 1000;
-      const day = list.filter((t) => t.at >= dayAgo);
-      const bids = (book.bids || []).map((l) => num(l[0])).filter((p) => p > 0);
-      const asks = (book.asks || []).map((l) => num(l[0])).filter((p) => p > 0);
-      const [b, q] = pair.split('/');
-      let last = list[0] ? list[0].price : null;
-      let high = day.length ? Math.max(...day.map((t) => t.price)) : null;
-      let low = day.length ? Math.min(...day.map((t) => t.price)) : null;
-      let volume = day.reduce((s, t) => s + t.price * t.amount, 0);
-      let change = null;
-      const official = summary && summary[pair.replace('/', '_')];
-      if (official) {
-        if (num(official.last_price) > 0) last = num(official.last_price);
-        volume = num(official.quote_volume) || 0;
-        high = num(official.highest_price_24h) > 0 ? num(official.highest_price_24h) : null;
-        low = num(official.lowest_price_24h) > 0 ? num(official.lowest_price_24h) : null;
-        if (volume > 0) change = num(official.price_change_percent_24h);
-        if (volume > 0 && change === 0) change = ltChangeFrom(list, last);
-      } else if (day.length) {
-        const before = list.find((t) => t.at < dayAgo);
-        let ref = before ? before.price : null;
-        if (!before) {
-          const candles = await fetchJsonRetry(`${base}/candles?interval=1h&limit=500`).catch(() => null);
-          const cut = Math.floor(dayAgo / 1000);
-          const past = (Array.isArray(candles) ? candles : [])
-            .filter((c) => c.time + 3600 <= cut && num(c.close) > 0)
-            .sort((x, y) => x.time - y.time)
-            .pop();
-          if (past) ref = num(past.close);
-        }
-        if (ref > 0) change = ((last - ref) / ref) * 100;
-      }
-      rows.push({
-        base: b,
-        quote: q,
-        price: last,
-        high,
-        low,
-        bid: bids.length ? Math.max(...bids) : null,
-        ask: asks.length ? Math.min(...asks) : null,
-        change,
-        volume,
-        // the summary is the reference for "traded in 24h"; the trade list gives the count
-        trades: official ? (volume > 0 ? Math.max(day.length, 1) : 0) : day.length,
-        updatedAt: list[0] ? list[0].at : null,
-        bids: book.bids,
-        asks: book.asks,
-      });
-    });
-    return rows;
-  },
 };
-
-// LunariumTrade's documented public API (https://lunariumtrade.io/api-docs.html): /api/cmc/summary
-// is the 24h overview of every pair, keyed "BASE_QUOTE" -- last_price, highest_bid, lowest_ask,
-// quote_volume, price_change_percent_24h, highest/lowest_price_24h. One answer serves every pair,
-// so it is kept for 20 seconds.
-const ltSummaryState = { at: 0, data: null, inflight: null };
-function ltSummary() {
-  if (ltSummaryState.data && Date.now() - ltSummaryState.at < 20 * 1000) return Promise.resolve(ltSummaryState.data);
-  if (!ltSummaryState.inflight) {
-    ltSummaryState.inflight = fetchJson('https://lunariumtrade.io/api/cmc/summary')
-      .then((d) => {
-        if (!d || typeof d !== 'object' || Array.isArray(d) || d.error) throw new Error('lunariumtrade summary unavailable');
-        ltSummaryState.at = Date.now();
-        ltSummaryState.data = d;
-        return d;
-      })
-      .finally(() => { ltSummaryState.inflight = null; });
-  }
-  return ltSummaryState.inflight;
-}
 
 function refreshExchange(id) {
   if (!exchangeInflight[id]) {
@@ -1550,8 +1437,6 @@ const LOGO_SOURCES = {
   qutrade: (s) => `https://qutrade.io/images/asset/${s.toLowerCase()}.png`,
   gatevia: (s) => `https://gatevia.io/images_coins/${s}.png`,
   cexius: (s) => cexiusIcons[s] || `https://img.cexius.com/cexius/icons/${s.toLowerCase()}.png`,
-  // LunariumTrade's own coin icons (the baseLogo of its /api/markets/tickers)
-  lunariumtrade: (s) => `https://lunariumtrade.io/assets/coins/${s.toLowerCase()}.png`,
   // MEXC's own icons: symbol -> file id from its website (mexc-icons.json, tools/update-mexc-icons.js)
   mexc: (s) => (mexcIcons[s] ? `https://public.mocortech.com/coin/${mexcIcons[s]}.png` : null),
 };
@@ -1626,7 +1511,7 @@ app.get('/api/ticker/gatevia', async (req, res) => {
     const volume = t && t.quote_volume != null ? safeNum(t.quote_volume) : null;
     // A pair with no trade in the last 24h (volume exactly zero) has no current price: its last
     // trade can be far off the market (BTC/USDT sat at 120,000 with an empty day), so it is
-    // reported apart, flagged `stale` -- the same rule as the LunariumTrade and StakeCube tickers.
+    // reported apart, flagged `stale` -- the same rule as the StakeCube ticker.
     const traded = volume !== 0;
     res.json({
       ok: true,
@@ -1641,152 +1526,6 @@ app.get('/api/ticker/gatevia', async (req, res) => {
     });
   } catch (e) { sendError(res, e); }
 });
-
-// LunariumTrade ticker: the exchange's documented public API (/api/cmc/summary, see ltSummary) --
-// last price, best bid/ask, 24h volume and 24h change exactly as the exchange publishes them. A pair
-// missing from it falls back to the figures the LunariumTrade exchange page derives from the pair's
-// own order book and trade history (cached 5 min). A pair with no trade in the last 24h has no
-// current price: its last trade (which can be far off the market) is reported apart, flagged `stale`.
-app.get('/api/ticker/lunarium', async (req, res) => {
-  try {
-    const pair = req.query.pair || 'XLN/USDT';
-    const summary = await ltSummary().catch(() => null);
-    const t = summary ? summary[pair.toUpperCase().replace('/', '_')] : null;
-    const lastPrice = t && num(t.last_price) > 0 ? num(t.last_price) : null;
-    const [base, quote] = pair.toUpperCase().split('/');
-    const cached = exchangeCache.lunariumtrade;
-    if (cached && Date.now() - cached.at >= EXCHANGE_TTL_MS.lunariumtrade) {
-      refreshExchange('lunariumtrade').catch((e) => console.error('exchange refresh failed', 'lunariumtrade', e && e.message));
-    }
-    const ex = cached ? cached.data : await refreshExchange('lunariumtrade').catch((e) => { if (!t) throw e; return null; });
-    const m = ex && Array.isArray(ex.markets) ? ex.markets.find((x) => x.base === base && x.quote === quote) : null;
-    if (!t) {
-      const traded = !!m && m.trades > 0;
-      return res.json({
-        ok: true,
-        price: traded ? m.price : null,
-        bid: m ? m.bid : null,
-        ask: m ? m.ask : null,
-        change: traded ? m.change : null,
-        volume: m ? (m.volumeUsdt != null ? m.volumeUsdt : m.volume) : null,
-        stale: !!m && !traded && m.price != null,
-        last_price: m ? m.price : null,
-        last_trade_at: m && m.updatedAt ? new Date(m.updatedAt).toISOString() : null,
-      });
-    }
-    // the summary's volume covers the last 24h: none means no trade in 24h
-    const volume = safeNum(t.quote_volume);
-    const traded = lastPrice != null && volume > 0;
-    res.json({
-      ok: true,
-      price: traded ? lastPrice : null,
-      bid: num(t.highest_bid) > 0 ? num(t.highest_bid) : null,
-      ask: num(t.lowest_ask) > 0 ? num(t.lowest_ask) : null,
-      change: traded ? await ltChange24h(`${base}/${quote}`, lastPrice, t.price_change_percent_24h) : null,
-      volume,
-      stale: !traded && lastPrice != null,
-      last_price: lastPrice,
-      last_trade_at: m && m.updatedAt ? new Date(m.updatedAt).toISOString() : null,
-    });
-  } catch (e) { sendError(res, e); }
-});
-
-// A LunariumTrade pair quoted in another coin (XLN/XLNFT), live from the exchange's official API and
-// in the pair's own units -- no USDT value is made up for it. LunariumTrade keeps two separate order
-// books between the same two coins (XLN_XLNFT and XLNFT_XLN), so both are read, in the direction the
-// page asks for (pair=XLN/XLNFT: how many XLNFT one XLN gives; invert=1 reads it the other way round):
-//  - best bid / ask: the best offers of either book (an ask of the other book, inverted, is a bid here);
-//  - price and 24h change: those of the book whose last trade is the most recent (from its trade list);
-//  - 24h volume: both books added up, in each coin.
-// A book with no trade in the last 24h (official summary volume 0) gives no price; with none traded in
-// 24h the last trade is reported apart, flagged `stale`.
-// The official summary answers a 24h change of exactly 0 for a pair whose price did move (XLNFT/XLN on 2026-12-01:
-// 8.35 after 7.45, reported 0; owner approved). A 0 is therefore checked against the exchange's own trade list:
-// the last price against the last trade older than 24 hours. Without one in the list the 0 stays.
-function ltChangeFrom(list, last) {
-  const before = list.filter((t) => t.at < Date.now() - 86400 * 1000).sort((a, b) => b.at - a.at)[0];
-  return before && before.price > 0 && last > 0 ? ((last - before.price) / before.price) * 100 : 0;
-}
-const ltTradeList = {}; // pair -> { at, list }
-async function ltChange24h(pair, last, official) {
-  const change = num(official);
-  if (change !== 0) return change;
-  let hit = ltTradeList[pair];
-  if (!hit || Date.now() - hit.at > 60 * 1000) {
-    const raw = await fetchJson(`https://lunariumtrade.io/api/markets/${encodeURIComponent(pair)}/trades?limit=200`).catch(() => null);
-    if (!Array.isArray(raw)) return hit ? ltChangeFrom(hit.list, last) : change;
-    hit = ltTradeList[pair] = { at: Date.now(), list: raw.map((t) => ({ price: num(t.price), at: Date.parse(String(t.created_at).replace(' ', 'T') + 'Z') })).filter((t) => t.price > 0 && Number.isFinite(t.at)) };
-  }
-  return ltChangeFrom(hit.list, last);
-}
-const ltLastTrade = {}; // "BASE/QUOTE" -> { at, data }
-async function ltLastTradeAt(pair) {
-  const hit = ltLastTrade[pair];
-  if (hit && Date.now() - hit.at < 20 * 1000) return hit.data;
-  const list = await fetchJson(`https://lunariumtrade.io/api/markets/${encodeURIComponent(pair)}/trades?limit=1`).catch(() => null);
-  const t = Array.isArray(list) && list[0] ? Date.parse(String(list[0].created_at).replace(' ', 'T') + 'Z') : NaN;
-  const data = Number.isFinite(t) ? t : null;
-  ltLastTrade[pair] = { at: Date.now(), data };
-  return data;
-}
-app.get('/api/ticker/lunariumcross', async (req, res) => {
-  try {
-    const pair = String(req.query.pair || '').toUpperCase();
-    if (!/^[A-Z0-9]{2,12}\/[A-Z0-9]{2,12}$/.test(pair)) return res.status(400).json({ ok: false, error: 'pair must be BASE/QUOTE' });
-    const [a, b] = pair.split('/');
-    // the direction shown: X priced in Y
-    const [X, Y] = req.query.invert === '1' ? [b, a] : [a, b];
-    const summary = await ltSummary();
-    const pos = (v) => { const n = num(v); return n > 0 ? n : null; };
-    const inv = (v) => (v > 0 ? 1 / v : null);
-    const books = [];
-    for (const [base, quote] of [[X, Y], [Y, X]]) {
-      const t = summary[`${base}_${quote}`];
-      if (!t) continue;
-      const flip = base !== X; // this book is quoted the other way round
-      const last = pos(t.last_price), bid = pos(t.highest_bid), ask = pos(t.lowest_ask);
-      const baseVol = safeNum(t.base_volume), quoteVol = safeNum(t.quote_volume);
-      const traded = last != null && quoteVol > 0; // the summary covers the last 24h
-      const change = traded ? await ltChange24h(`${base}/${quote}`, last, t.price_change_percent_24h) : null;
-      books.push({
-        pair: `${base}/${quote}`,
-        last: flip ? inv(last) : last,
-        bid: flip ? inv(ask) : bid,
-        ask: flip ? inv(bid) : ask,
-        volX: flip ? quoteVol : baseVol,
-        volY: flip ? baseVol : quoteVol,
-        traded,
-        change: change == null ? null : (flip ? (change > -100 ? (1 / (1 + change / 100) - 1) * 100 : null) : change),
-        lastAt: last != null ? await ltLastTradeAt(`${base}/${quote}`) : null,
-      });
-    }
-    if (!books.length) return res.status(404).json({ ok: false, error: 'pair not listed on LunariumTrade' });
-    const newest = (list) => list.slice().sort((p, q) => (q.lastAt || 0) - (p.lastAt || 0))[0] || null;
-    const live = newest(books.filter((k) => k.traded));
-    const latest = newest(books.filter((k) => k.last != null));
-    const bids = books.map((k) => k.bid).filter((v) => v > 0);
-    const asks = books.map((k) => k.ask).filter((v) => v > 0);
-    res.json({
-      ok: true,
-      cross: true,
-      price: null, // no USDT price: the pair is shown in its own units
-      base: X,
-      quote: Y,
-      pair_price: live ? live.last : null,
-      pair_bid: bids.length ? Math.max(...bids) : null,
-      pair_ask: asks.length ? Math.min(...asks) : null,
-      change: live ? live.change : null,
-      base_volume: books.reduce((t, k) => t + k.volX, 0),
-      quote_volume: books.reduce((t, k) => t + k.volY, 0),
-      stale: !live && !!latest,
-      last_pair_price: latest ? latest.last : null,
-      last_trade_at: latest && latest.lastAt ? new Date(latest.lastAt).toISOString() : null,
-      traded_pair: (live || latest || books[0]).pair,
-      books: books.map((k) => k.pair),
-    });
-  } catch (e) { sendError(res, e); }
-});
-app.get('/api/klines/lunariumcross', (req, res) => { res.json({ ok: true, closes: [], candles: [] }); });
 
 // Qutrade ticker: official /api/v1/market_data/ — price/ask/bid, 24h trend (%) and quote volume
 app.get('/api/ticker/qutrade', async (req, res) => {
@@ -1806,8 +1545,7 @@ app.get('/api/ticker/qutrade', async (req, res) => {
 });
 
 // A Qutrade pair quoted in another coin (XLNFT/XLN), live from Qutrade's official market data and in
-// the pair's own units, with no USDT value -- the same answer as the LunariumTrade cross ticker
-// above. invert=1 reads the market the other way round (price, bid and ask inverted, volumes swapped).
+// the pair's own units, with no USDT value. invert=1 reads the market the other way round (price, bid and ask inverted, volumes swapped).
 app.get('/api/ticker/qutradecross', async (req, res) => {
   try {
     const pair = String(req.query.pair || '').toUpperCase();

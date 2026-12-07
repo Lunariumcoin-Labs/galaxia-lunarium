@@ -37,10 +37,6 @@ module.exports = function mountExchangeVolumeCheck(app, { fetchJson, callRoute, 
       trades: async (m) => list(await fetchJson(`https://api.gatevia.io/public/markets/${encodeURIComponent(m.base + '_' + m.quote)}/trades?limit=1000`))
         .map((t) => ({ quoteValue: Number(t.price) * Number(t.amount), at: Number(t.ts) * 1000 })),
     },
-    lunariumtrade: {
-      trades: async (m) => list(await fetchJson(`https://lunariumtrade.io/api/markets/${encodeURIComponent(m.base + '/' + m.quote)}/trades?limit=500`))
-        .map((t) => ({ quoteValue: Number(t.price) * Number(t.amount), at: Date.parse(String(t.created_at).replace(' ', 'T') + 'Z') })),
-    },
     mexc: {
       trades: async (m) => list(await fetchJson(`https://api.mexc.com/api/v3/trades?symbol=${encodeURIComponent(m.base + m.quote)}&limit=1000`))
         .map((t) => ({ quoteValue: Number(t.quoteQty) || Number(t.price) * Number(t.qty), at: Number(t.time) })),

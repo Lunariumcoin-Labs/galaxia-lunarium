@@ -214,7 +214,6 @@ const EXCHANGE_HOSTS = [
   { host: /(^|\.)nonkyc\.io$/, name: 'NonKYC', ticker: '/api/ticker/nonkyc', param: 'symbol', fmt: (b, q) => b + '_' + q },
   { host: /(^|\.)gatevia\.io$/, name: 'Gatevia', ticker: '/api/ticker/gatevia', param: 'symbol', fmt: (b, q) => b + '_' + q },
   { host: /(^|\.)qutrade\.io$/, name: 'Qutrade', ticker: '/api/ticker/qutrade', param: 'symbol', fmt: (b, q) => b + '_' + q },
-  { host: /(^|\.)lunariumtrade\.io$/, name: 'LunariumTrade', ticker: '/api/ticker/lunarium', param: 'pair', fmt: (b, q) => b + '/' + q },
 ];
 const DEX_HOSTS = /(^|\.)(pancakeswap\.finance|dexscreener\.com|geckoterminal\.com|poocoin\.app|dextools\.io)$/;
 

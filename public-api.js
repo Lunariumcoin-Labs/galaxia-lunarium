@@ -22,7 +22,6 @@ const RANGES = ['1H', '24H', '7D', '30D', '1Y'];
 // Partner exchanges have a full market list (all their pairs); the others are only known through
 // the markets GaláxiaLunarium tracks on them.
 const EXCHANGES = {
-  lunariumtrade: { name: 'LunariumTrade', type: 'CEX', url: 'https://lunariumtrade.io/', partner: true, official_lunarium: true },
   qutrade: { name: 'Qutrade', type: 'CEX', url: 'https://qutrade.io/', partner: true },
   gatevia: { name: 'Gatevia', type: 'CEX', url: 'https://gatevia.io/', partner: true },
   cexius: { name: 'Cexius', type: 'CEX', url: 'https://cexius.com/', partner: true },

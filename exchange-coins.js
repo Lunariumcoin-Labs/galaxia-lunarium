@@ -1,4 +1,4 @@
-// Every coin traded on the partner exchanges Qutrade, Gatevia, Cexius and LunariumTrade, placed in the site's tabs by its
+// Every coin traded on the partner exchanges Qutrade, Gatevia and Cexius, placed in the site's tabs by its
 // consensus (exchange-coins-meta.json: masternode / stake / mining / token). Prices, change and
 // volume come from the same exchange snapshots as the Exchanges pages; nothing is typed by hand.
 // Coins that already have their own page (XLN, PIVX, GVIA, S11) are left out, and a coin that is
@@ -17,9 +17,6 @@ const SOURCES = [
   { id: 'qutrade', name: 'Qutrade', url: (b, q) => `https://qutrade.io/en/?market=${b.toLowerCase()}_${q.toLowerCase()}`, ticker: '/api/ticker/qutrade', klines: '/api/klines/qutrade', param: (b, q) => `symbol=${b}_${q}` },
   { id: 'gatevia', name: 'Gatevia', url: (b, q) => `https://gatevia.io/exchange/${b}_${q}`, ticker: '/api/ticker/gatevia', klines: '/api/klines/gatevia', param: (b, q) => `symbol=${b}_${q}` },
   { id: 'cexius', name: 'Cexius', url: (b, q) => `https://cexius.com/trade/${b}-${q}`, ticker: '/api/ticker/cexius', klines: '/api/klines/cexius', param: (b, q) => `market=${b}-${q}` },
-  // LunariumTrade: every coin it lists (owner, 2026-11-12). Its big coins with their own page (DOGE, LTC, ETH,
-  // SOL...) are on those pages; CHESS there is ChessCoin 0.32% (LunariumTrade's own coin logo).
-  { id: 'lunariumtrade', name: 'LunariumTrade', url: (b, q) => `https://lunariumtrade.io/trade/${b}-${q}`, ticker: '/api/ticker/lunarium', klines: '/api/klines/lunarium', param: (b, q) => `pair=${b}/${q}` },
 ];
 const HAS_PAGE = new Set(['XLN', 'XLNFT', 'PIVX', 'GVIA', 'S11', 'MON', 'NS', 'VIVO', 'BTC', 'SOL', 'LTC', 'DOGE', 'BCH', 'DASH', 'ETH', 'BNB']);
 // big coins the partner exchanges also trade: their main market is read on Binance as well (owner,

@@ -12,7 +12,7 @@ const path = require('path');
 
 const FILE = path.join(__dirname, 'data', 'exchange-listings.json');
 const REGISTRY = path.join(__dirname, 'public-api-coins.json');
-const EXCHANGES = [['lunariumtrade', 'LunariumTrade'], ['qutrade', 'Qutrade'], ['gatevia', 'Gatevia'], ['cexius', 'Cexius']];
+const EXCHANGES = [['qutrade', 'Qutrade'], ['gatevia', 'Gatevia'], ['cexius', 'Cexius']];
 const NEW_HOURS = 24;
 const SCAN_MS = 5 * 60 * 1000;
 

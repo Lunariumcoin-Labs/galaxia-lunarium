@@ -207,8 +207,6 @@ var I18N = {
   s11ContractBscScanLabel: { en:'Contract (BscScan)', ru:'Контракт (BscScan)', de:'Vertrag (BscScan)', pl:'Kontrakt (BscScan)', es:'Contrato (BscScan)', vi:'Hợp đồng (BscScan)', fr:'Contrat (BscScan)', 'pt-BR':'Contrato (BscScan)', ar:'العقد (BscScan)', bg:'Договор (BscScan)', cs:'Kontrakt (BscScan)', da:'Kontrakt (BscScan)', el:'Συμβόλαιο (BscScan)', fi:'Sopimus (BscScan)', he:'חוזה (BscScan)', hi:'अनुबंध (BscScan)', hr:'Ugovor (BscScan)', hu:'Szerződés (BscScan)', id:'Kontrak (BscScan)', it:'Contratto (BscScan)', ja:'コントラクト（BscScan）', ko:'컨트랙트(BscScan)', lt:'Sutartis (BscScan)', nl:'Contract (BscScan)', no:'Kontrakt (BscScan)', ro:'Contract (BscScan)', sk:'Kontrakt (BscScan)', sl:'Pogodba (BscScan)', sv:'Kontrakt (BscScan)', th:'สัญญา (BscScan)', tr:'Sözleşme (BscScan)', uk:'Контракт (BscScan)', zh:'合约（BscScan）', 'zh-TW':'合約（BscScan）' },
   alertQutradeMostLiquid: { en:'Qutrade is the most liquid market', ru:'Qutrade — самая ликвидная площадка', de:'Qutrade ist der liquideste Markt', pl:'Qutrade to najbardziej płynny rynek', es:'Qutrade es el mercado más líquido', vi:'Qutrade là thị trường thanh khoản nhất', fr:'Qutrade est le marché le plus liquide', 'pt-BR':'Qutrade é o mercado mais líquido', ar:'Qutrade هي السوق الأكثر سيولة', bg:'Qutrade е най-ликвидният пазар', cs:'Qutrade je nejlikvidnější trh', da:'Qutrade er det mest likvide marked', el:'Το Qutrade είναι η πιο ρευστή αγορά', fi:'Qutrade on likvidein markkina', he:'Qutrade היא השוק הנזיל ביותר', hi:'Qutrade सबसे तरल बाज़ार है', hr:'Qutrade je najlikvidnije tržište', hu:'A Qutrade a leglikvidebb piac', id:'Qutrade adalah pasar paling likuid', it:'Qutrade è il mercato più liquido', ja:'Qutradeは最も流動性の高い市場です', ko:'Qutrade가 가장 유동성이 높은 시장입니다', lt:'Qutrade yra likvidžiausia rinka', nl:'Qutrade is de meest liquide markt', no:'Qutrade er det mest likvide markedet', ro:'Qutrade este cea mai lichidă piață', sk:'Qutrade je najlikvidnejší trh', sl:'Qutrade je najbolj likvidni trg', sv:'Qutrade är den mest likvida marknaden', th:'Qutrade เป็นตลาดที่มีสภาพคล่องมากที่สุด', tr:'Qutrade en likit pazardır', uk:'Qutrade — найліквідніший ринок', zh:'Qutrade是流动性最强的市场', 'zh-TW':'Qutrade是流動性最強的市場' },
   s11QutradeAlertSpan: { en:'-0.60% in 24h, 94 trades, 102 providers', ru:'-0,60% за 24ч, 94 сделки, 102 поставщика', de:'-0,60 % in 24h, 94 Trades, 102 Anbieter', pl:'-0,60% w 24h, 94 transakcje, 102 dostawców', es:'-0.60% en 24h, 94 operaciones, 102 proveedores', vi:'-0,60% trong 24h, 94 giao dịch, 102 nhà cung cấp', fr:'-0,60 % sur 24h, 94 transactions, 102 fournisseurs', 'pt-BR':'-0.60% em 24h, 94 negociações, 102 provedores', ar:'-0.60% خلال 24 ساعة، 94 صفقة، 102 مزود', bg:'-0,60% за 24ч, 94 сделки, 102 доставчици', cs:'-0,60 % za 24h, 94 obchodů, 102 poskytovatelů', da:'-0,60% på 24t, 94 handler, 102 udbydere', el:'-0,60% σε 24ω, 94 συναλλαγές, 102 πάροχοι', fi:'-0,60 % 24h, 94 kauppaa, 102 tarjoajaa', he:'-0.60% ב-24 שעות, 94 עסקאות, 102 ספקים', hi:'24 घंटे में -0.60%, 94 ट्रेड, 102 प्रदाता', hr:'-0,60% za 24h, 94 transakcija, 102 pružatelja', hu:'-0,60% 24 óra alatt, 94 kereskedés, 102 szolgáltató', id:'-0,60% dalam 24j, 94 transaksi, 102 penyedia', it:'-0,60% in 24h, 94 operazioni, 102 fornitori', ja:'24時間で-0.60%、94件の取引、102のプロバイダー', ko:'24시간 -0.60%, 거래 94건, 공급자 102곳', lt:'-0,60 % per 24 val., 94 sandoriai, 102 tiekėjai', nl:'-0,60% in 24u, 94 trades, 102 providers', no:'-0,60 % på 24t, 94 handler, 102 tilbydere', ro:'-0,60% în 24h, 94 tranzacții, 102 furnizori', sk:'-0,60 % za 24h, 94 obchodov, 102 poskytovateľov', sl:'-0,60 % v 24h, 94 poslov, 102 ponudnikov', sv:'-0,60 % på 24h, 94 affärer, 102 leverantörer', th:'-0.60% ใน 24 ชม. 94 การซื้อขาย 102 ผู้ให้บริการ', tr:'24 saatte -%0,60, 94 işlem, 102 sağlayıcı', uk:'-0,60% за 24г, 94 угоди, 102 постачальники', zh:'24小时-0.60%，94笔交易，102个做市商', 'zh-TW':'24小時-0.60%，94筆交易，102個做市商' },
-  alertLunariumListedB: { en:'LunariumTrade listed', ru:'LunariumTrade листинг', de:'LunariumTrade gelistet', pl:'LunariumTrade notowany', es:'Listado en LunariumTrade', vi:'Niêm yết trên LunariumTrade', fr:'Coté sur LunariumTrade', 'pt-BR':'LunariumTrade listada', ar:'مدرج في LunariumTrade', bg:'Листнат в LunariumTrade', cs:'Kotováno na LunariumTrade', da:'Noteret på LunariumTrade', el:'Εισηγμένο στο LunariumTrade', fi:'Listattu LunariumTradessa', he:'רשום ב-LunariumTrade', hi:'LunariumTrade पर सूचीबद्ध', hr:'Uvršteno na LunariumTrade', hu:'Jegyezve a LunariumTrade-en', id:'Terdaftar di LunariumTrade', it:'Quotato su LunariumTrade', ja:'LunariumTradeに上場', ko:'LunariumTrade에 상장', lt:'Įtraukta į LunariumTrade', nl:'Genoteerd op LunariumTrade', no:'Notert på LunariumTrade', ro:'Listat pe LunariumTrade', sk:'Kótované na LunariumTrade', sl:'Uvrščeno na LunariumTrade', sv:'Noterad på LunariumTrade', th:'จดทะเบียนใน LunariumTrade', tr:'LunariumTrade üzerinde listelendi', uk:'Лістинг на LunariumTrade', zh:'已在LunariumTrade上市', 'zh-TW':'已在LunariumTrade上市' },
-  alertLunariumListedSpan: { en:'S11/USDT available, still minimal trading volume', ru:'S11/USDT доступна, объём торгов пока минимален', de:'S11/USDT verfügbar, Handelsvolumen noch minimal', pl:'S11/USDT dostępna, wolumen obrotu wciąż minimalny', es:'S11/USDT disponible, volumen de negociación aún mínimo', vi:'S11/USDT khả dụng, khối lượng giao dịch vẫn còn thấp', fr:'S11/USDT disponible, volume d’échange encore minime', 'pt-BR':'S11/USDT disponível, volume de negociação ainda mínimo', ar:'S11/USDT متاح، حجم التداول لا يزال ضئيلاً', bg:'S11/USDT наличен, обемът на търговия все още е минимален', cs:'S11/USDT k dispozici, obchodní objem zatím minimální', da:'S11/USDT tilgængelig, handelsvolumen stadig minimal', el:'Το S11/USDT είναι διαθέσιμο, ο όγκος συναλλαγών παραμένει ελάχιστος', fi:'S11/USDT saatavilla, kaupankäyntivolyymi yhä minimaalinen', he:'S11/USDT זמין, נפח המסחר עדיין מינימלי', hi:'S11/USDT उपलब्ध है, ट्रेडिंग वॉल्यूम अभी भी न्यूनतम है', hr:'S11/USDT dostupan, volumen trgovanja i dalje minimalan', hu:'Az S11/USDT elérhető, a kereskedési volumen még minimális', id:'S11/USDT tersedia, volume perdagangan masih minim', it:'S11/USDT disponibile, volume di scambio ancora minimo', ja:'S11/USDTが利用可能、取引量はまだ最小限', ko:'S11/USDT 이용 가능, 거래량은 아직 미미함', lt:'S11/USDT prieinama, prekybos apimtis vis dar minimali', nl:'S11/USDT beschikbaar, handelsvolume nog minimaal', no:'S11/USDT tilgjengelig, handelsvolumet fortsatt minimalt', ro:'S11/USDT disponibil, volumul de tranzacționare încă minim', sk:'S11/USDT dostupné, obchodný objem stále minimálny', sl:'S11/USDT na voljo, obseg trgovanja še vedno minimalen', sv:'S11/USDT tillgänglig, handelsvolymen fortfarande minimal', th:'มี S11/USDT แล้ว ปริมาณการซื้อขายยังคงต่ำ', tr:'S11/USDT mevcut, işlem hacmi hâlâ minimum düzeyde', uk:'S11/USDT доступна, обсяг торгів поки що мінімальний', zh:'S11/USDT已可用，交易量仍然极小', 'zh-TW':'S11/USDT已可用，交易量仍然極小' },
   alertVerifiedContractB: { en:'Verified BEP20 contract', ru:'Проверенный контракт BEP20', de:'Verifizierter BEP20-Vertrag', pl:'Zweryfikowany kontrakt BEP20', es:'Contrato BEP20 verificado', vi:'Hợp đồng BEP20 đã xác minh', fr:'Contrat BEP20 vérifié', 'pt-BR':'Contrato BEP20 verificado', ar:'عقد BEP20 موثّق', bg:'Верифициран BEP20 договор', cs:'Ověřený kontrakt BEP20', da:'Verificeret BEP20-kontrakt', el:'Επαληθευμένο συμβόλαιο BEP20', fi:'Vahvistettu BEP20-sopimus', he:'חוזה BEP20 מאומת', hi:'सत्यापित BEP20 अनुबंध', hr:'Verificirani BEP20 ugovor', hu:'Ellenőrzött BEP20 szerződés', id:'Kontrak BEP20 terverifikasi', it:'Contratto BEP20 verificato', ja:'検証済みBEP20コントラクト', ko:'검증된 BEP20 컨트랙트', lt:'Patikrinta BEP20 sutartis', nl:'Geverifieerd BEP20-contract', no:'Verifisert BEP20-kontrakt', ro:'Contract BEP20 verificat', sk:'Overený kontrakt BEP20', sl:'Preverjena pogodba BEP20', sv:'Verifierat BEP20-kontrakt', th:'สัญญา BEP20 ที่ยืนยันแล้ว', tr:'Doğrulanmış BEP20 sözleşmesi', uk:'Перевірений контракт BEP20', zh:'已验证的BEP20合约', 'zh-TW':'已驗證的BEP20合約' },
   alertVerifiedContractSpan: { en:'Official Qutrade exchange token on BNB Chain', ru:'Официальный токен биржи Qutrade в сети BNB Chain', de:'Offizieller Qutrade-Exchange-Token auf der BNB Chain', pl:'Oficjalny token giełdy Qutrade w sieci BNB Chain', es:'Token oficial del exchange Qutrade en BNB Chain', vi:'Token chính thức của sàn Qutrade trên BNB Chain', fr:'Jeton officiel de l’exchange Qutrade sur BNB Chain', 'pt-BR':'Token oficial da exchange Qutrade na BNB Chain', ar:'الرمز الرسمي لمنصة Qutrade على شبكة BNB Chain', bg:'Официален токен на борсата Qutrade в BNB Chain', cs:'Oficiální token burzy Qutrade na síti BNB Chain', da:'Officielt Qutrade-børstoken på BNB Chain', el:'Επίσημο token του ανταλλακτηρίου Qutrade στο BNB Chain', fi:'Qutrade-pörssin virallinen token BNB Chainissa', he:'טוקן רשמי של בורסת Qutrade ברשת BNB Chain', hi:'BNB Chain पर Qutrade एक्सचेंज का आधिकारिक टोकन', hr:'Službeni token burze Qutrade na BNB Chainu', hu:'A Qutrade tőzsde hivatalos tokenje a BNB Chainen', id:'Token resmi exchange Qutrade di BNB Chain', it:'Token ufficiale dell’exchange Qutrade su BNB Chain', ja:'BNBチェーン上のQutrade取引所公式トークン', ko:'BNB 체인의 Qutrade 거래소 공식 토큰', lt:'Oficialus Qutrade biržos tokenas BNB Chain tinkle', nl:'Officiële Qutrade-exchangetoken op BNB Chain', no:'Offisiell Qutrade-børstoken på BNB Chain', ro:'Tokenul oficial al exchange-ului Qutrade pe BNB Chain', sk:'Oficiálny token burzy Qutrade na sieti BNB Chain', sl:'Uradni žeton borze Qutrade na omrežju BNB Chain', sv:'Officiell Qutrade-börstoken på BNB Chain', th:'โทเคนทางการของตลาดแลกเปลี่ยน Qutrade บน BNB Chain', tr:'BNB Chain üzerinde Qutrade borsasının resmi tokeni', uk:'Офіційний токен біржі Qutrade у мережі BNB Chain', zh:'BNB链上Qutrade交易所官方代币', 'zh-TW':'BNB鏈上Qutrade交易所官方代幣' },
   kpiHashrate: { en:'Hash Rate', ru:'Хешрейт', de:'Hashrate', pl:'Hashrate', es:'Tasa de Hash', vi:'Hashrate', fr:'Taux de hachage', 'pt-BR':'Hash Rate', ar:'معدل التجزئة', bg:'Хешрейт', cs:'Hashrate', da:'Hashrate', el:'Ρυθμός κατακερματισμού', fi:'Hajautusnopeus', he:'קצב Hash', hi:'हैश दर', hr:'Hashrate', hu:'Hash-ráta', id:'Hash Rate', it:'Hash Rate', ja:'ハッシュレート', ko:'해시레이트', lt:'Maišos sparta', nl:'Hashrate', no:'Hashrate', ro:'Rată Hash', sk:'Hashrate', sl:'Hashrate', sv:'Hashrate', th:'อัตราแฮช', tr:'Hash Oranı', uk:'Хешрейт', zh:'算力', 'zh-TW':'算力' },
@@ -404,16 +402,12 @@ xln: {
     {name:'Gatevia', url:'https://gatevia.io/exchange/XLN_USDT'},
     {name:'Qutrade', url:'https://qutrade.io/en/?market=xln_usdt'},
     {name:'Cexius', url:'https://cexius.com/trade/XLN-USDT', whenListed:true},
-    {name:'LunariumTrade XLN/XLNFT', url:'https://lunariumtrade.io/trade/XLN-XLNFT'},
     {name:'Qutrade XLN/XLNFT', url:'https://qutrade.io/en/?market=xlnft_xln'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0.0008,0.0025,0.0025], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=XLN/USDT'},
     {name:'Gatevia', color:'#3f83ff', points:[0.0001150,0.0001100,0.0001100,0.0001100,0.0001390,0.0001100,0.0001100,0.0001400,0.0001100,0.0001100,0.0001400,0.0001400,0.0001688,0.0002100], live:true, proxyPath:'/api/klines/gatevia', proxyParams:'symbol=XLN_USDT'},
     {name:'Qutrade', color:'#2ecfe6', points:[0.0002482,0.0002482,0.0002482,0.0002465,0.0002465,0.0002465,0.0002465,0.0002465,0.0002465,0.0002465,0.0002498,0.0002498,0.0002468,0.0002468], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=XLN_USDT', candlePrimary:true},
     {name:'Cexius', color:'#f5a524', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=XLN-USDT', whenListed:true},
-    // XLN quoted in XLNFT, live from LunariumTrade in the pair's own units: no USDT value, never the headline price (`cross`)
-    {name:'LunariumTrade XLN/XLNFT', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=XLN/XLNFT'},
     // Qutrade's XLNFT/XLN market read the other way round: how many XLNFT one XLN gives (no USDT value)
     {name:'Qutrade XLN/XLNFT', exchange:'Qutrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/qutradecross', proxyParams:'pair=XLNFT/XLN&invert=1'}
   ],
@@ -427,16 +421,13 @@ xln: {
   donutText: 'USDT<br>152.66',
   legend: [
     {name:'Gatevia', value:'USDT 11.95', pct:'7.8%', color:'var(--blue)'},
-    {name:'Qutrade', value:'USDT 140.71', pct:'92.2%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'Qutrade', value:'USDT 140.71', pct:'92.2%', color:'var(--cyan)'}
   ],
   alerts: [],
   exchanges: [
     {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=xln_usdt', type:'CEX', pair:'XLN/USDT', price:'0.0002121', change:'+34.58%', changeColor:'var(--green)', volume:'USDT 140.71'},
     {name:'Gatevia', logo:'gatevia-logo.png', url:'https://gatevia.io/exchange/XLN_USDT', type:'CEX', pair:'XLN/USDT', price:'0.0001688', change:'+20.66%', changeColor:'var(--green)', volume:'USDT 11.95'},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XLN-USDT', type:'CEX', pair:'XLN/USDT', price:'0.0025*', change:'—', changeColor:'inherit', volume:'0 XLN'},
     {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/XLN-USDT', type:'CEX', pair:'XLN/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—', whenListed:true},
-    {name:'LunariumTrade XLN/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XLN-XLNFT', type:'CEX', pair:'XLN/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Qutrade XLN/XLNFT', label:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=xlnft_xln', type:'CEX', pair:'XLN/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
@@ -769,8 +760,7 @@ btc: {
     {name:'MEXC', url:'https://www.mexc.com/exchange/LTC_USDT'},
     {name:'Qutrade', url:'https://qutrade.io/en/?market=ltc_usdt'},
     {name:'Gatevia', url:'https://gatevia.io/exchange/LTC_USDT'},
-    {name:'Cexius', url:'https://cexius.com/trade/LTC-USDT'},
-    {name:'LunariumTrade', url:'https://lunariumtrade.io/trade/LTC-USDT'}
+    {name:'Cexius', url:'https://cexius.com/trade/LTC-USDT'}
   ],
   chartLines: [
     {name:'Binance', color:'#f4b72f', points:[], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=LTCUSDT', candlePrimary:true},
@@ -780,8 +770,7 @@ btc: {
     {name:'MEXC', color:'#ff5b5b', points:[], live:true, proxyPath:'/api/klines/mexc', proxyParams:'symbol=LTCUSDT'},
     {name:'Qutrade', color:'#31d48f', points:[], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=LTC_USDT'},
     {name:'Gatevia', color:'#94a3b8', points:[], live:true, proxyPath:'/api/klines/gatevia', proxyParams:'symbol=LTC_USDT'},
-    {name:'Cexius', color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=LTC-USDT'},
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=LTC/USDT'}
+    {name:'Cexius', color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=LTC-USDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'—', delta:{sourceName:'GaláxiaLunarium'}},
@@ -799,8 +788,7 @@ btc: {
     {name:'MEXC', value:'—', pct:'—', color:'var(--red)'},
     {name:'Qutrade', value:'—', pct:'—', color:'var(--green)'},
     {name:'Gatevia', value:'—', pct:'—', color:'var(--mut)'},
-    {name:'Cexius', value:'—', pct:'—', color:'var(--text2)'},
-    {name:'LunariumTrade', value:'—', pct:'—', color:'var(--violet)'}
+    {name:'Cexius', value:'—', pct:'—', color:'var(--text2)'}
   ],
   alerts: [],
   exchanges: [
@@ -811,8 +799,7 @@ btc: {
     {name:'MEXC', logo:'mexc-logo.png', url:'https://www.mexc.com/exchange/LTC_USDT', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=ltc_usdt', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Gatevia', logo:'gatevia-logo.png', url:'https://gatevia.io/exchange/LTC_USDT', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/LTC-USDT', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/LTC-USDT', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/LTC-USDT', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
     {label:I18N.kpiNetwork, value:'Litecoin · PoW (Scrypt)'},
@@ -842,8 +829,7 @@ btc: {
     {name:'MEXC', url:'https://www.mexc.com/exchange/DOGE_USDT'},
     {name:'Qutrade', url:'https://qutrade.io/en/?market=doge_usdt'},
     {name:'Gatevia', url:'https://gatevia.io/exchange/DOGE_USDT'},
-    {name:'Cexius', url:'https://cexius.com/trade/DOGE-USDT'},
-    {name:'LunariumTrade', url:'https://lunariumtrade.io/trade/DOGE-USDT'}
+    {name:'Cexius', url:'https://cexius.com/trade/DOGE-USDT'}
   ],
   chartLines: [
     {name:'Binance', color:'#f4b72f', points:[], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=DOGEUSDT', candlePrimary:true},
@@ -853,8 +839,7 @@ btc: {
     {name:'MEXC', color:'#ff5b5b', points:[], live:true, proxyPath:'/api/klines/mexc', proxyParams:'symbol=DOGEUSDT'},
     {name:'Qutrade', color:'#31d48f', points:[], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=DOGE_USDT'},
     {name:'Gatevia', color:'#94a3b8', points:[], live:true, proxyPath:'/api/klines/gatevia', proxyParams:'symbol=DOGE_USDT'},
-    {name:'Cexius', color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=DOGE-USDT'},
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=DOGE/USDT'}
+    {name:'Cexius', color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=DOGE-USDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'—', delta:{sourceName:'GaláxiaLunarium'}},
@@ -872,8 +857,7 @@ btc: {
     {name:'MEXC', value:'—', pct:'—', color:'var(--red)'},
     {name:'Qutrade', value:'—', pct:'—', color:'var(--green)'},
     {name:'Gatevia', value:'—', pct:'—', color:'var(--mut)'},
-    {name:'Cexius', value:'—', pct:'—', color:'var(--text2)'},
-    {name:'LunariumTrade', value:'—', pct:'—', color:'var(--violet)'}
+    {name:'Cexius', value:'—', pct:'—', color:'var(--text2)'}
   ],
   alerts: [],
   exchanges: [
@@ -884,8 +868,7 @@ btc: {
     {name:'MEXC', logo:'mexc-logo.png', url:'https://www.mexc.com/exchange/DOGE_USDT', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=doge_usdt', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Gatevia', logo:'gatevia-logo.png', url:'https://gatevia.io/exchange/DOGE_USDT', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/DOGE-USDT', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/DOGE-USDT', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/DOGE-USDT', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
     {label:I18N.kpiNetwork, value:'Dogecoin · PoW (Scrypt, AuxPoW)'},
@@ -1032,8 +1015,7 @@ dash: {
     {name:'MEXC', url:'https://www.mexc.com/exchange/ETH_USDT'},
     {name:'Qutrade', url:'https://qutrade.io/en/?market=eth_usdt'},
     {name:'Gatevia', url:'https://gatevia.io/exchange/ETH_USDT'},
-    {name:'Cexius', url:'https://cexius.com/trade/ETH-USDT'},
-    {name:'LunariumTrade', url:'https://lunariumtrade.io/trade/ETH-USDT'}
+    {name:'Cexius', url:'https://cexius.com/trade/ETH-USDT'}
   ],
   chartLines: [
     {name:'Binance', color:'#f4b72f', points:[], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ETHUSDT', candlePrimary:true},
@@ -1043,8 +1025,7 @@ dash: {
     {name:'MEXC', color:'#ff5b5b', points:[], live:true, proxyPath:'/api/klines/mexc', proxyParams:'symbol=ETHUSDT'},
     {name:'Qutrade', color:'#31d48f', points:[], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=ETH_USDT'},
     {name:'Gatevia', color:'#94a3b8', points:[], live:true, proxyPath:'/api/klines/gatevia', proxyParams:'symbol=ETH_USDT'},
-    {name:'Cexius', color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=ETH-USDT'},
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=ETH/USDT'}
+    {name:'Cexius', color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/cexius', proxyParams:'market=ETH-USDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'—', delta:{sourceName:'GaláxiaLunarium'}},
@@ -1062,8 +1043,7 @@ dash: {
     {name:'MEXC', value:'—', pct:'—', color:'var(--red)'},
     {name:'Qutrade', value:'—', pct:'—', color:'var(--green)'},
     {name:'Gatevia', value:'—', pct:'—', color:'var(--mut)'},
-    {name:'Cexius', value:'—', pct:'—', color:'var(--text2)'},
-    {name:'LunariumTrade', value:'—', pct:'—', color:'var(--violet)'}
+    {name:'Cexius', value:'—', pct:'—', color:'var(--text2)'}
   ],
   alerts: [],
   exchanges: [
@@ -1074,8 +1054,7 @@ dash: {
     {name:'MEXC', logo:'mexc-logo.png', url:'https://www.mexc.com/exchange/ETH_USDT', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=eth_usdt', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Gatevia', logo:'gatevia-logo.png', url:'https://gatevia.io/exchange/ETH_USDT', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/ETH-USDT', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ETH-USDT', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'Cexius', logo:'cexius-logo.png', url:'https://cexius.com/trade/ETH-USDT', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
     {label:I18N.kpiNetwork, value:'Ethereum · Proof of Stake'},
@@ -1175,8 +1154,7 @@ sol: {
     {name:'OKX', url:'https://www.okx.com/trade-spot/sol-usdt'},
     {name:'Bybit', url:'https://www.bybit.com/en/trade/spot/SOL/USDT'},
     {name:'MEXC', url:'https://www.mexc.com/exchange/SOL_USDT'},
-    {name:'WEEX', url:'https://www.weex.com/spot/SOL-USDT'},
-    {name:'LunariumTrade', url:'https://lunariumtrade.io/trade/SOL-USDT'}
+    {name:'WEEX', url:'https://www.weex.com/spot/SOL-USDT'}
   ],
   chartLines: [
     {name:'Binance', color:'#f4b72f', points:[], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=SOLUSDT', candlePrimary:true},
@@ -1184,8 +1162,7 @@ sol: {
     {name:'OKX', color:'#2ecfe6', points:[], live:true, proxyPath:'/api/klines/okx', proxyParams:'symbol=SOL-USDT'},
     {name:'Bybit', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/bybit', proxyParams:'symbol=SOLUSDT'},
     {name:'MEXC', color:'#31d48f', points:[], live:true, proxyPath:'/api/klines/mexc', proxyParams:'symbol=SOLUSDT'},
-    {name:'WEEX', color:'#ff5b5b', points:[], live:true, proxyPath:'/api/klines/weex', proxyParams:'symbol=SOLUSDT'},
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=SOL/USDT'}
+    {name:'WEEX', color:'#ff5b5b', points:[], live:true, proxyPath:'/api/klines/weex', proxyParams:'symbol=SOLUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'—', delta:{sourceName:'GaláxiaLunarium'}},
@@ -1201,8 +1178,7 @@ sol: {
     {name:'OKX', value:'—', pct:'—', color:'var(--cyan)'},
     {name:'Bybit', value:'—', pct:'—', color:'var(--violet)'},
     {name:'MEXC', value:'—', pct:'—', color:'var(--green)'},
-    {name:'WEEX', value:'—', pct:'—', color:'var(--red)'},
-    {name:'LunariumTrade', value:'—', pct:'—', color:'var(--violet)'}
+    {name:'WEEX', value:'—', pct:'—', color:'var(--red)'}
   ],
   alerts: [],
   exchanges: [
@@ -1211,8 +1187,7 @@ sol: {
     {name:'OKX', logo:'okx-logo.png', url:'https://www.okx.com/trade-spot/sol-usdt', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Bybit', logo:'bybit-logo.ico', url:'https://www.bybit.com/en/trade/spot/SOL/USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'MEXC', logo:'mexc-logo.png', url:'https://www.mexc.com/exchange/SOL_USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'WEEX', logo:'weex-logo.svg', url:'https://www.weex.com/spot/SOL-USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/SOL-USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'WEEX', logo:'weex-logo.svg', url:'https://www.weex.com/spot/SOL-USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
     {label:I18N.kpiNetwork, value:'Solana · Proof of Stake'},
@@ -1240,19 +1215,16 @@ xlnft: {
   changeColor: 'var(--amber)',
   subsExchanges: [
     {name:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x5a6625B65a917c872ceEc781B6c4419F6aBc8A48'},
-    {name:'LunariumTrade', url:'https://lunariumtrade.io/trade/XLNFT-USDT'},
     {name:'Binance Web3', url:'https://web3.binance.com/token/bsc/0x5a6625b65a917c872ceec781b6c4419f6abc8a48?ref=DZPI0SI1'},
     {name:'MEXC DEX', url:'https://www.mexc.com/dex/onchain/bsc/0x5a6625b65a917c872ceec781b6c4419f6abc8a48'},
     {name:'Bitget Onchain', url:'https://www.bitget.com/on-chain/bnb/0x5a6625b65a917c872ceec781b6c4419f6abc8a48'},
     {name:'GeckoTerminal', url:'https://www.geckoterminal.com/bsc/pools/0x66a9638e23c6e48c35d8def0fb311a6dc8a77b69'},
     {name:'CoinMarketCap DEX', url:'https://dex.coinmarketcap.com/token/bsc/0x5a6625b65a917c872ceec781b6c4419f6abc8a48/'},
-    {name:'LunariumTrade XLNFT/XLN', url:'https://lunariumtrade.io/trade/XLN-XLNFT'},
     {name:'Qutrade', url:'https://qutrade.io/en/?market=xlnft_usdt'},
     {name:'Qutrade XLNFT/XLN', url:'https://qutrade.io/en/?market=xlnft_xln'}
   ],
   chartLines: [
     {name:'PancakeSwap', color:'#2ecfe6', points:[], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'token=0x5a6625B65a917c872ceEc781B6c4419F6aBc8A48', candlePrimary:true},
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=XLNFT/USDT'},
     // Binance Web3 trades on the same PancakeSwap pool (no candles of its own; its volume is part of the pool's)
     {name:'Binance Web3', color:'#f0b90b', points:[], live:true, proxyPath:'/api/klines/binanceweb3', proxyParams:'token=0x5a6625B65a917c872ceEc781B6c4419F6aBc8A48'},
     // MEXC DEX swaps through the same pool: the pool's price, no candles or verifiable volume of its own
@@ -1262,8 +1234,6 @@ xlnft: {
     // GeckoTerminal and CoinMarketCap DEX show the same pool: its price, no candles or volume of their own
     {name:'GeckoTerminal', color:'#6ee7b7', points:[], live:true, proxyPath:'/api/klines/gtref', proxyParams:'pool=0x66a9638e23c6e48c35d8def0fb311a6dc8a77b69'},
     {name:'CoinMarketCap DEX', color:'#3861fb', points:[], live:true, proxyPath:'/api/klines/gtref', proxyParams:'pool=0x66a9638e23c6e48c35d8def0fb311a6dc8a77b69'},
-    // the XLN/XLNFT market of LunariumTrade read the other way round: how many XLN one XLNFT gives (no USDT value)
-    {name:'LunariumTrade XLNFT/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=XLN/XLNFT&invert=1'},
     {name:'Qutrade', color:'#2ecfe6', points:[], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=XLNFT_USDT'},
     // Qutrade XLNFT/XLN, live in its own units (how many XLN one XLNFT gives; no USDT value)
     {name:'Qutrade XLNFT/XLN', exchange:'Qutrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/qutradecross', proxyParams:'pair=XLNFT/XLN'}
@@ -1286,13 +1256,11 @@ xlnft: {
   ],
   exchanges: [
     {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x5a6625B65a917c872ceEc781B6c4419F6aBc8A48', type:'DEX', pair:'XLNFT', price:'—', change:'—', changeColor:'inherit', volume:I18N.xlnftPoolSoon},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XLNFT-USDT', type:'CEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Binance Web3', logo:'binance-logo.ico', url:'https://web3.binance.com/token/bsc/0x5a6625b65a917c872ceec781b6c4419f6abc8a48?ref=DZPI0SI1', type:'DEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'MEXC DEX', logo:'mexc-logo.png', url:'https://www.mexc.com/dex/onchain/bsc/0x5a6625b65a917c872ceec781b6c4419f6abc8a48', type:'DEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Bitget Onchain', logo:'bitget-logo.png', url:'https://www.bitget.com/on-chain/bnb/0x5a6625b65a917c872ceec781b6c4419f6abc8a48', type:'DEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'GeckoTerminal', logo:'geckoterminal-logo.ico', url:'https://www.geckoterminal.com/bsc/pools/0x66a9638e23c6e48c35d8def0fb311a6dc8a77b69', type:'DEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'CoinMarketCap DEX', logo:'coinmarketcap-logo.ico', url:'https://dex.coinmarketcap.com/token/bsc/0x5a6625b65a917c872ceec781b6c4419f6abc8a48/', type:'DEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade XLNFT/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XLN-XLNFT', type:'CEX', pair:'XLNFT/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=xlnft_usdt', type:'CEX', pair:'XLNFT/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Qutrade XLNFT/XLN', label:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=xlnft_xln', type:'CEX', pair:'XLNFT/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
@@ -1323,31 +1291,23 @@ s11: {
     {name:'Qutrade', url:'https://qutrade.io/en/?market=s11_usdt'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0.015,0.015], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=S11/USDT'},
-    {name:'Qutrade', color:'#2ecfe6', points:[0.01801,0.01847,0.01836], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=s11_usdt', candlePrimary:true},
-    {name:'LunariumTrade S11/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=S11/XLN'},
-    {name:'LunariumTrade S11/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=S11/XLNFT'}
+    {name:'Qutrade', color:'#2ecfe6', points:[0.01801,0.01847,0.01836], live:true, proxyPath:'/api/klines/qutrade', proxyParams:'symbol=s11_usdt', candlePrimary:true}
   ],
   kpis: [
     {label:I18N.kpiOrderBookLiquidity, value:'USDT 7,813.63', delta:I18N.kpiOrderBookLiquidityDelta},
-    {label:I18N.kpi24hVolume, value:'USDT 90.45', delta:'Qutrade + LunariumTrade'},
     {label:I18N.kpiTotalSupply, value:'1,600,000 S11', delta:I18N.kpiTotalSupplyDelta},
     {label:I18N.kpiNetwork, value:'BEP20 (BNB Chain)', delta:I18N.kpiNetwork}
   ],
   donutGradient: 'conic-gradient(var(--cyan) 0 99.98%,var(--violet) 99.98% 100%)',
   donutText: 'USDT<br>90.45',
   legend: [
-    {name:'Qutrade', value:'USDT 90.43', pct:'99.98%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.02', pct:'0.02%', color:'var(--violet)'}
+    {name:'Qutrade', value:'USDT 90.43', pct:'99.98%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--green)', b:I18N.alertVerifiedContractB, span:I18N.alertVerifiedContractSpan}
   ],
   exchanges: [
-    {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=s11_usdt', type:'CEX', pair:'S11/USDT', price:'0.01836', change:'-0.60%', changeColor:'var(--red)', volume:'USDT 90.43'},
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/S11-USDT', type:'CEX', pair:'S11/USDT', price:'0.015', change:'—', changeColor:'inherit', volume:'USDT 0.02'},
-    {name:'LunariumTrade S11/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/S11-XLN', type:'CEX', pair:'S11/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade S11/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/S11-XLNFT', type:'CEX', pair:'S11/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'Qutrade', logo:'qutrade-favicon.png', url:'https://qutrade.io/en/?market=s11_usdt', type:'CEX', pair:'S11/USDT', price:'0.01836', change:'-0.60%', changeColor:'var(--red)', volume:'USDT 90.43'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'1,600,000 S11'},
@@ -1358,7 +1318,6 @@ s11: {
   officialLinks: [
     {label:I18N.s11QutradeIssuerLabel, url:'https://qutrade.io/ru/?qtshares', text:I18N.visitWebsite},
     {label:I18N.s11TradeOnQutradeLabel, url:'https://qutrade.io/en/?market=s11_usdt', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/S11-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x660c3b98310b48c2f6eceff1cc39265a82c67eb6', text:I18N.viewOnExplorer}
   ]
 },
@@ -1424,11 +1383,8 @@ adatoken: {
     {name:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0.22,0.22], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=ADA/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[0.209089783575713,0.207146033460795,0.207432892468333,0.207624255698531,0.208955222852845,0.207605628014051,0.208622952501241,0.208929331988465,0.209482130943533,0.207486294136661,0.208087275697644,0.208104780513241,0.207045905333324,0.207856219262911], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x29C5ba7dbB67a4af999a28Cc380AD234FE7C1B86&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[0.2093,0.2087,0.2083,0.2084,0.2085,0.2081], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ADAUSDT'},
-    {name:'LunariumTrade ADA/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=ADA/XLN'},
-    {name:'LunariumTrade ADA/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=ADA/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[0.2093,0.2087,0.2083,0.2084,0.2085,0.2081], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ADAUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 93,931,717.44', delta:I18N.vwapDelta},
@@ -1440,8 +1396,7 @@ adatoken: {
   donutText: 'USDT<br>87,013.61',
   legend: [
     {name:'PancakeSwap', value:'USDT 82,498.15', pct:'94.8%', color:'var(--cyan)'},
-    {name:'Biswap', value:'USDT 4,515.41', pct:'5.2%', color:'var(--blue)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'Biswap', value:'USDT 4,515.41', pct:'5.2%', color:'var(--blue)'}
   ],
   alerts: [
     {dot:'var(--amber)',
@@ -1449,12 +1404,9 @@ adatoken: {
      span:{en:'1:1 backed by real Cardano (ADA); this is not the native Cardano blockchain',ru:'Обеспечен 1:1 реальной Cardano (ADA); это не собственный блокчейн Cardano',de:'1:1 durch echtes Cardano (ADA) gedeckt; dies ist nicht die native Cardano-Blockchain',pl:'Zabezpieczony 1:1 prawdziwą Cardano (ADA); to nie jest natywny blockchain Cardano',es:'Respaldado 1:1 por Cardano real (ADA); no es la blockchain nativa de Cardano',vi:'Được bảo chứng 1:1 bởi Cardano thật (ADA); đây không phải blockchain gốc của Cardano',fr:'Adossé 1:1 à la vraie Cardano (ADA) ; ce n’est pas la blockchain native de Cardano','pt-BR':'Lastreado 1:1 pela Cardano real (ADA); não é a blockchain nativa da Cardano',ar:'مدعوم 1:1 بعملة Cardano الحقيقية (ADA)؛ هذه ليست شبكة Cardano الأصلية',bg:'Обезпечен 1:1 с реална Cardano (ADA); не е нативният блокчейн на Cardano',cs:'Krytý 1:1 skutečnou Cardano (ADA); nejedná se o nativní blockchain Cardano',da:'Dækket 1:1 af ægte Cardano (ADA); dette er ikke den native Cardano-blockchain',el:'Καλυμμένο 1:1 από πραγματικό Cardano (ADA)· δεν είναι το εγγενές blockchain του Cardano',fi:'Katettu 1:1 aidolla Cardanolla (ADA); tämä ei ole Cardanon natiivi lohkoketju',he:'מגובה ביחס 1:1 על ידי Cardano האמיתי (ADA); זו אינה רשת הבלוקצ׳יין המקורית של Cardano',hi:'वास्तविक Cardano (ADA) द्वारा 1:1 समर्थित; यह मूल Cardano ब्लॉकचेन नहीं है',hr:'Podržan 1:1 pravom Cardano (ADA) valutom; ovo nije izvorni Cardano blockchain',hu:'1:1 arányban fedezve valódi Cardanóval (ADA); ez nem a natív Cardano blokklánc',id:'Didukung 1:1 oleh Cardano asli (ADA); ini bukan blockchain native Cardano',it:'Garantito 1:1 dalla vera Cardano (ADA); non è la blockchain nativa di Cardano',ja:'実際のCardano（ADA）により1:1で裏付けられています。これはCardano本来のブロックチェーンではありません',ko:'실제 Cardano(ADA)에 의해 1:1로 담보됨; 이것은 Cardano 고유 블록체인이 아닙니다',lt:'Padengtas 1:1 tikra Cardano (ADA) valiuta; tai nėra natyvus Cardano tinklas',nl:'1:1 gedekt door echte Cardano (ADA); dit is niet de native Cardano-blockchain',no:'Dekket 1:1 av ekte Cardano (ADA); dette er ikke den native Cardano-blokkjeden',ro:'Garantat 1:1 de Cardano reală (ADA); aceasta nu este blockchainul nativ Cardano',sk:'Krytý 1:1 skutočnou Cardano (ADA); nejde o natívny blockchain Cardano',sl:'Kril 1:1 s pravo Cardano (ADA); to ni izvorna veriga blokov Cardano',sv:'Säkrat 1:1 av riktig Cardano (ADA); detta är inte Cardanos ursprungliga blockkedja',th:'ค้ำประกัน 1:1 ด้วย Cardano จริง (ADA) นี่ไม่ใช่บล็อกเชนดั้งเดิมของ Cardano',tr:'Gerçek Cardano (ADA) ile 1:1 desteklenir; bu, Cardano\'nun yerel blok zinciri değildir',uk:'Забезпечений 1:1 справжньою Cardano (ADA); це не рідний блокчейн Cardano',zh:'由真实Cardano（ADA）1:1担保；这不是Cardano原生区块链','zh-TW':'由真實Cardano（ADA）1:1擔保；這不是Cardano原生區塊鏈'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ADA-USDT', type:'CEX', pair:'ADA/USDT', price:'0.22', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47', type:'DEX', pair:'ADA/USDT', price:'0.207856', change:'-0.41%', changeColor:'var(--red)', volume:'USDT 82,498.15'},
     {name:'Biswap', logo:'biswap-logo.ico', url:'https://exchange.biswap.org/#/swap?outputCurrency=0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47', type:'DEX', pair:'ADA/WBNB', price:'0.208409', change:'+0.01%', changeColor:'var(--green)', volume:'USDT 4,515.41'},
-    {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/ADA_USDT', type:'CEX', pair:'ADA/USDT', price:'0.2081', change:'+0.29%', changeColor:'var(--green)', volume:'USDT 19,036,187.15'},
-    {name:'LunariumTrade ADA/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ADA-XLN', type:'CEX', pair:'ADA/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade ADA/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ADA-XLNFT', type:'CEX', pair:'ADA/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/ADA_USDT', type:'CEX', pair:'ADA/USDT', price:'0.2081', change:'+0.29%', changeColor:'var(--green)', volume:'USDT 19,036,187.15'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'451,907,177 ADA'},
@@ -1466,7 +1418,6 @@ adatoken: {
     {label:I18N.officialWebsiteLabel, url:'https://cardano.org/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/ADA_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/ADA-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47', text:I18N.viewOnExplorer}
   ]
 },
@@ -1482,11 +1433,8 @@ aster: {
     {name:'Binance', url:'https://www.binance.com/en/trade/ASTER_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=ASTER/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[0.683533127118008,0.686146558924235,0.68361562624595,0.688106182629168,0.685656075568551,0.682830853472722,0.688478664437288,0.687627906442804,0.683985626393899,0.683240536501259,0.686979270775653,0.689835988726704,0.698001494423758,0.688716390648035], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x7E58f160B5B77b8B24Cd9900C09A3E730215aC47&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[0.685,0.684,0.681,0.688,0.687,0.686,0.686,0.687,0.687,0.683,0.686,0.69,0.698,0.692], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ASTERUSDT'},
-    {name:'LunariumTrade ASTER/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=ASTER/XLN'},
-    {name:'LunariumTrade ASTER/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=ASTER/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[0.685,0.684,0.681,0.688,0.687,0.686,0.686,0.687,0.687,0.683,0.686,0.69,0.698,0.692], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ASTERUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 1,866,041,662.00', delta:I18N.vwapDelta},
@@ -1498,8 +1446,7 @@ aster: {
   donutText: 'USDT<br>5,756,974.30',
   legend: [
     {name:'Binance', value:'USDT 5,372,835.09', pct:'93.3%', color:'var(--blue)'},
-    {name:'PancakeSwap', value:'USDT 384,139.21', pct:'6.7%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 384,139.21', pct:'6.7%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--cyan)',
@@ -1507,11 +1454,8 @@ aster: {
      span:'BEP20 (BNB Chain)'}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ASTER-USDT', type:'CEX', pair:'ASTER/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/ASTER_USDT', type:'CEX', pair:'ASTER/USDT', price:'0.69', change:'-0.86%', changeColor:'var(--red)', volume:'USDT 5,372,835.09'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x000Ae314E2A2172a039B26378814C252734f556A', type:'DEX', pair:'ASTER/USDT', price:'0.688716', change:'-0.51%', changeColor:'var(--red)', volume:'USDT 384,139.21'},
-    {name:'LunariumTrade ASTER/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ASTER-XLN', type:'CEX', pair:'ASTER/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade ASTER/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ASTER-XLNFT', type:'CEX', pair:'ASTER/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x000Ae314E2A2172a039B26378814C252734f556A', type:'DEX', pair:'ASTER/USDT', price:'0.688716', change:'-0.51%', changeColor:'var(--red)', volume:'USDT 384,139.21'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'8,000,000,000 ASTER'},
@@ -1522,7 +1466,6 @@ aster: {
     {label:I18N.officialWebsiteLabel, url:'https://www.asterdex.com/en', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/ASTER_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x000Ae314E2A2172a039B26378814C252734f556A', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/ASTER-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x000Ae314E2A2172a039B26378814C252734f556A', text:I18N.viewOnExplorer}
   ]
 },
@@ -1538,11 +1481,8 @@ btcb: {
     {name:'Binance', url:'https://www.binance.com/en/trade/BTC_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=BTCB/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[77278.9111874689,77295.908431963,77192.9220796443,77309.3093026365,77277.9998200383,77324.7922613979,77273.922204251,77211.8167045032,77338.5555968792,77361.869418559,77399.9579655796,77357.3527387032,77175.6133307213,77180.9611571074], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x6bbc40579ad1BBD243895cA0ACB086BB6300d636&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[77218,77289.73,77269.55,77360.01,77349.44,77332.94,77356.04,77340,77366.52,77461.24,77380.37,77358.01,77210.58,77165.17], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=BTCUSDT'},
-    {name:'LunariumTrade BTCB/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=BTCB/XLN'},
-    {name:'LunariumTrade BTCB/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=BTCB/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[77218,77289.73,77269.55,77360.01,77349.44,77332.94,77356.04,77340,77366.52,77461.24,77380.37,77358.01,77210.58,77165.17], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=BTCUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 5,038,899,174.00', delta:I18N.vwapDelta},
@@ -1553,8 +1493,7 @@ btcb: {
   donutGradient: 'conic-gradient(var(--cyan) 0 100%)',
   donutText: 'USDT<br>12,143,276.98',
   legend: [
-    {name:'PancakeSwap', value:'USDT 12,143,276.98', pct:'100%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 12,143,276.98', pct:'100%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--amber)',
@@ -1562,11 +1501,8 @@ btcb: {
      span:{en:'1:1 backed by real Bitcoin (BTC); this is not the native Bitcoin blockchain',ru:'Обеспечен 1:1 реальным Bitcoin (BTC); это не собственный блокчейн Bitcoin',de:'1:1 durch echtes Bitcoin (BTC) gedeckt; dies ist nicht die native Bitcoin-Blockchain',pl:'Zabezpieczony 1:1 prawdziwym Bitcoinem (BTC); to nie jest natywny blockchain Bitcoina',es:'Respaldado 1:1 por Bitcoin real (BTC); no es la blockchain nativa de Bitcoin',vi:'Được bảo chứng 1:1 bởi Bitcoin thật (BTC); đây không phải blockchain gốc của Bitcoin',fr:'Adossé 1:1 au vrai Bitcoin (BTC) ; ce n’est pas la blockchain native de Bitcoin','pt-BR':'Lastreado 1:1 pelo Bitcoin real (BTC); não é a blockchain nativa do Bitcoin',ar:'مدعوم 1:1 بعملة Bitcoin الحقيقية (BTC)؛ هذه ليست شبكة Bitcoin الأصلية',bg:'Обезпечен 1:1 с реален Bitcoin (BTC); не е нативният блокчейн на Bitcoin',cs:'Krytý 1:1 skutečným Bitcoinem (BTC); nejedná se o nativní blockchain Bitcoinu',da:'Dækket 1:1 af ægte Bitcoin (BTC); dette er ikke den native Bitcoin-blockchain',el:'Καλυμμένο 1:1 από πραγματικό Bitcoin (BTC)· δεν είναι το εγγενές blockchain του Bitcoin',fi:'Katettu 1:1 aidolla Bitcoinilla (BTC); tämä ei ole Bitcoinin natiivi lohkoketju',he:'מגובה ביחס 1:1 על ידי ביטקוין אמיתי (BTC); זו אינה רשת הבלוקצ׳יין המקורית של ביטקוין',hi:'वास्तविक Bitcoin (BTC) द्वारा 1:1 समर्थित; यह मूल Bitcoin ब्लॉकचेन नहीं है',hr:'Podržan 1:1 pravim Bitcoinom (BTC); ovo nije izvorni Bitcoin blockchain',hu:'1:1 arányban fedezve valódi Bitcoinnal (BTC); ez nem a natív Bitcoin blokklánc',id:'Didukung 1:1 oleh Bitcoin asli (BTC); ini bukan blockchain native Bitcoin',it:'Garantito 1:1 dal vero Bitcoin (BTC); non è la blockchain nativa di Bitcoin',ja:'実際のビットコイン（BTC）により1:1で裏付けられています。これはビットコイン本来のブロックチェーンではありません',ko:'실제 비트코인(BTC)에 의해 1:1로 담보됨; 이것은 비트코인 고유 블록체인이 아닙니다',lt:'Padengtas 1:1 tikru Bitcoin (BTC); tai nėra natyvus Bitcoin tinklas',nl:'1:1 gedekt door echte Bitcoin (BTC); dit is niet de native Bitcoin-blockchain',no:'Dekket 1:1 av ekte Bitcoin (BTC); dette er ikke den native Bitcoin-blokkjeden',ro:'Garantat 1:1 de Bitcoin real (BTC); aceasta nu este blockchainul nativ Bitcoin',sk:'Krytý 1:1 skutočným Bitcoinom (BTC); nejde o natívny blockchain Bitcoinu',sl:'Kril 1:1 s pravim Bitcoinom (BTC); to ni izvorna veriga blokov Bitcoin',sv:'Säkrat 1:1 av riktig Bitcoin (BTC); detta är inte Bitcoins ursprungliga blockkedja',th:'ค้ำประกัน 1:1 ด้วย Bitcoin จริง (BTC) นี่ไม่ใช่บล็อกเชนดั้งเดิมของ Bitcoin',tr:'Gerçek Bitcoin (BTC) ile 1:1 desteklenir; bu, Bitcoin\'in yerel blok zinciri değildir',uk:'Забезпечений 1:1 справжнім Bitcoin (BTC); це не рідний блокчейн Bitcoin',zh:'由真实比特币（BTC）1:1担保；这不是比特币原生区块链','zh-TW':'由真實比特幣（BTC）1:1擔保；這不是比特幣原生區塊鏈'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/BTCB-USDT', type:'CEX', pair:'BTCB/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c', type:'DEX', pair:'BTCB/WBNB', price:'77,180.96', change:'-0.10%', changeColor:'var(--red)', volume:'USDT 12,143,276.98'},
-    {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/BTC_USDT', type:'CEX', pair:'BTC/USDT', price:'77,165.18', change:'-0.001%', changeColor:'var(--red)', volume:'USDT 700,433,857.86'},
-    {name:'LunariumTrade BTCB/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/BTCB-XLN', type:'CEX', pair:'BTCB/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade BTCB/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/BTCB-XLNFT', type:'CEX', pair:'BTCB/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/BTC_USDT', type:'CEX', pair:'BTC/USDT', price:'77,165.18', change:'-0.001%', changeColor:'var(--red)', volume:'USDT 700,433,857.86'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'65,300 BTCB'},
@@ -1578,7 +1514,6 @@ btcb: {
     {label:I18N.officialWebsiteLabel, url:'https://bitcoin.org/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/BTC_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/BTCB-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c', text:I18N.viewOnExplorer}
   ]
 },
@@ -1594,11 +1529,8 @@ cake: {
     {name:'Binance', url:'https://www.binance.com/en/trade/CAKE_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=CAKE/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[2.2269304043046,2.22539997333951,2.2220061823049,2.21166492851682,2.21214163898018,2.21598584186005,2.19910282843737,2.20293403893779,2.18747288713329,2.18319564789216,2.1749689642808,2.17536699059899,2.17824616041749,2.18828030625889], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xAfB2Da14056725E3BA3a30dD846B6BBbd7886c56&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[2.225,2.225,2.221,2.211,2.212,2.216,2.198,2.203,2.186,2.184,2.176,2.176,2.18,2.192], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=CAKEUSDT'},
-    {name:'LunariumTrade CAKE/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=CAKE/XLN'},
-    {name:'LunariumTrade CAKE/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=CAKE/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[2.225,2.225,2.221,2.211,2.212,2.216,2.198,2.203,2.186,2.184,2.176,2.176,2.18,2.192], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=CAKEUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 701,393,024.00', delta:I18N.vwapDelta},
@@ -1610,8 +1542,7 @@ cake: {
   donutText: 'USDT<br>4,458,726.62',
   legend: [
     {name:'Binance', value:'USDT 2,763,804.04', pct:'62%', color:'var(--blue)'},
-    {name:'PancakeSwap', value:'USDT 1,694,922.58', pct:'38%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 1,694,922.58', pct:'38%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--cyan)',
@@ -1619,11 +1550,8 @@ cake: {
      span:'BEP20 (BNB Chain)'}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/CAKE-USDT', type:'CEX', pair:'CAKE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/CAKE_USDT', type:'CEX', pair:'CAKE/USDT', price:'2.19', change:'-1.79%', changeColor:'var(--red)', volume:'USDT 2,763,804.04'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82', type:'DEX', pair:'CAKE/WBNB', price:'2.19', change:'-1.86%', changeColor:'var(--red)', volume:'USDT 1,694,922.58'},
-    {name:'LunariumTrade CAKE/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/CAKE-XLN', type:'CEX', pair:'CAKE/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade CAKE/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/CAKE-XLNFT', type:'CEX', pair:'CAKE/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82', type:'DEX', pair:'CAKE/WBNB', price:'2.19', change:'-1.86%', changeColor:'var(--red)', volume:'USDT 1,694,922.58'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'331,857,365 CAKE'},
@@ -1633,7 +1561,6 @@ cake: {
   officialLinks: [
     {label:I18N.officialWebsiteLabel, url:'https://pancakeswap.finance/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/CAKE_USDT', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/CAKE-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82', text:I18N.viewOnExplorer}
   ]
 },
@@ -1649,11 +1576,8 @@ doge: {
     {name:'Binance', url:'https://www.binance.com/en/trade/DOGE_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=DOGE/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[0.0848842036628318,0.0847333694672518,0.0846937608081266,0.084735769367132,0.0843721212616476,0.0841832210464829,0.0834464962233442,0.0835384630948933,0.0832763339967062,0.0835036803681306,0.0832483672741465,0.0834256458963882,0.0837325311760946,0.0835842535197622], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x353d328eFbEf48b79a570cBc2fdE20F40e9f2063&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[0.08494,0.08471,0.08471,0.08485,0.08443,0.08416,0.08356,0.08356,0.08332,0.08355,0.08345,0.08343,0.08378,0.08351], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=DOGEUSDT'},
-    {name:'LunariumTrade DOGE/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=DOGE/XLN'},
-    {name:'LunariumTrade DOGE/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=DOGE/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[0.08494,0.08471,0.08471,0.08485,0.08443,0.08416,0.08356,0.08356,0.08332,0.08355,0.08345,0.08343,0.08378,0.08351], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=DOGEUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 214,050,614.00', delta:I18N.vwapDelta},
@@ -1664,8 +1588,7 @@ doge: {
   donutGradient: 'conic-gradient(var(--cyan) 0 100%)',
   donutText: 'USDT<br>247,822.29',
   legend: [
-    {name:'PancakeSwap', value:'USDT 247,822.29', pct:'100%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 247,822.29', pct:'100%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--amber)',
@@ -1673,11 +1596,8 @@ doge: {
      span:{en:'1:1 backed by real Dogecoin (DOGE); this is not the native Dogecoin blockchain',ru:'Обеспечен 1:1 реальным Dogecoin (DOGE); это не собственный блокчейн Dogecoin',de:'1:1 durch echtes Dogecoin (DOGE) gedeckt; dies ist nicht die native Dogecoin-Blockchain',pl:'Zabezpieczony 1:1 prawdziwym Dogecoinem (DOGE); to nie jest natywny blockchain Dogecoina',es:'Respaldado 1:1 por Dogecoin real (DOGE); no es la blockchain nativa de Dogecoin',vi:'Được bảo chứng 1:1 bởi Dogecoin thật (DOGE); đây không phải blockchain gốc của Dogecoin',fr:'Adossé 1:1 au vrai Dogecoin (DOGE) ; ce n’est pas la blockchain native de Dogecoin','pt-BR':'Lastreado 1:1 pelo Dogecoin real (DOGE); não é a blockchain nativa do Dogecoin',ar:'مدعوم 1:1 بعملة Dogecoin الحقيقية (DOGE)؛ هذه ليست شبكة Dogecoin الأصلية',bg:'Обезпечен 1:1 с реален Dogecoin (DOGE); не е нативният блокчейн на Dogecoin',cs:'Krytý 1:1 skutečným Dogecoinem (DOGE); nejedná se o nativní blockchain Dogecoinu',da:'Dækket 1:1 af ægte Dogecoin (DOGE); dette er ikke den native Dogecoin-blockchain',el:'Καλυμμένο 1:1 από πραγματικό Dogecoin (DOGE)· δεν είναι το εγγενές blockchain του Dogecoin',fi:'Katettu 1:1 aidolla Dogecoinilla (DOGE); tämä ei ole Dogecoinin natiivi lohkoketju',he:'מגובה ביחס 1:1 על ידי Dogecoin אמיתי (DOGE); זו אינה רשת הבלוקצ׳יין המקורית של Dogecoin',hi:'वास्तविक Dogecoin (DOGE) द्वारा 1:1 समर्थित; यह मूल Dogecoin ब्लॉकचेन नहीं है',hr:'Podržan 1:1 pravim Dogecoinom (DOGE); ovo nije izvorni Dogecoin blockchain',hu:'1:1 arányban fedezve valódi Dogecoinnal (DOGE); ez nem a natív Dogecoin blokklánc',id:'Didukung 1:1 oleh Dogecoin asli (DOGE); ini bukan blockchain native Dogecoin',it:'Garantito 1:1 dal vero Dogecoin (DOGE); non è la blockchain nativa di Dogecoin',ja:'実際のDogecoin（DOGE）により1:1で裏付けられています。これはDogecoin本来のブロックチェーンではありません',ko:'실제 Dogecoin(DOGE)에 의해 1:1로 담보됨; 이것은 Dogecoin 고유 블록체인이 아닙니다',lt:'Padengtas 1:1 tikru Dogecoin (DOGE); tai nėra natyvus Dogecoin tinklas',nl:'1:1 gedekt door echte Dogecoin (DOGE); dit is niet de native Dogecoin-blockchain',no:'Dekket 1:1 av ekte Dogecoin (DOGE); dette er ikke den native Dogecoin-blokkjeden',ro:'Garantat 1:1 de Dogecoin real (DOGE); aceasta nu este blockchainul nativ Dogecoin',sk:'Krytý 1:1 skutočným Dogecoinom (DOGE); nejde o natívny blockchain Dogecoinu',sl:'Kril 1:1 s pravim Dogecoinom (DOGE); to ni izvorna veriga blokov Dogecoin',sv:'Säkrat 1:1 av riktig Dogecoin (DOGE); detta är inte Dogecoins ursprungliga blockkedja',th:'ค้ำประกัน 1:1 ด้วย Dogecoin จริง (DOGE) นี่ไม่ใช่บล็อกเชนดั้งเดิมของ Dogecoin',tr:'Gerçek Dogecoin (DOGE) ile 1:1 desteklenir; bu, Dogecoin\'in yerel blok zinciri değildir',uk:'Забезпечений 1:1 справжнім Dogecoin (DOGE); це не рідний блокчейн Dogecoin',zh:'由真实狗狗币（DOGE）1:1担保；这不是狗狗币原生区块链','zh-TW':'由真實狗狗幣（DOGE）1:1擔保；這不是狗狗幣原生區塊鏈'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/DOGE-USDT', type:'CEX', pair:'DOGE/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/DOGE_USDT', type:'CEX', pair:'DOGE/USDT', price:'0.08349', change:'-1.92%', changeColor:'var(--red)', volume:'USDT 22,782,787.67'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0xbA2aE424d960c26247Dd6c32edC70B295c744C43', type:'DEX', pair:'DOGE/BTCB', price:'0.083584', change:'-1.76%', changeColor:'var(--red)', volume:'USDT 247,822.29'},
-    {name:'LunariumTrade DOGE/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/DOGE-XLN', type:'CEX', pair:'DOGE/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade DOGE/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/DOGE-XLNFT', type:'CEX', pair:'DOGE/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0xbA2aE424d960c26247Dd6c32edC70B295c744C43', type:'DEX', pair:'DOGE/BTCB', price:'0.083584', change:'-1.76%', changeColor:'var(--red)', volume:'USDT 247,822.29'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'2,564,000,000 DOGE'},
@@ -1689,7 +1609,6 @@ doge: {
     {label:I18N.officialWebsiteLabel, url:'https://dogecoin.com/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/DOGE_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0xbA2aE424d960c26247Dd6c32edC70B295c744C43', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/DOGE-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0xbA2aE424d960c26247Dd6c32edC70B295c744C43', text:I18N.viewOnExplorer}
   ]
 },
@@ -1705,11 +1624,8 @@ eth: {
     {name:'Binance', url:'https://www.binance.com/en/trade/ETH_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=ETH/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[2518.80463570211,2520.37045249212,2520.39720901885,2512.30719805904,2518.39323292284,2491.99021806217,2482.39710345731,2472.69192038779,2480.1091827023,2477.15961146987,2479.70273669582,2492.43948828202,2490.53693106394,2496.23749090951], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xD0e226f674bBf064f54aB47F42473fF80DB98CBA&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[2520.82,2520.03,2522.52,2513.19,2517.94,2494.29,2485.18,2472.18,2481.05,2477.56,2479.08,2492.76,2491.1,2498.79], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ETHUSDT'},
-    {name:'LunariumTrade ETH/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=ETH/XLN'},
-    {name:'LunariumTrade ETH/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=ETH/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[2520.82,2520.03,2522.52,2513.19,2517.94,2494.29,2485.18,2472.18,2481.05,2477.56,2479.08,2492.76,2491.1,2498.79], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=ETHUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 1,261,575,287.00', delta:I18N.vwapDelta},
@@ -1720,8 +1636,7 @@ eth: {
   donutGradient: 'conic-gradient(var(--cyan) 0 100%)',
   donutText: 'USDT<br>5,347,725.77',
   legend: [
-    {name:'PancakeSwap', value:'USDT 5,347,725.77', pct:'100%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 5,347,725.77', pct:'100%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--amber)',
@@ -1729,11 +1644,8 @@ eth: {
      span:{en:'1:1 backed by real Ethereum (ETH); this is not the native Ethereum blockchain',ru:'Обеспечен 1:1 реальным Ethereum (ETH); это не собственный блокчейн Ethereum',de:'1:1 durch echtes Ethereum (ETH) gedeckt; dies ist nicht die native Ethereum-Blockchain',pl:'Zabezpieczony 1:1 prawdziwym Ethereum (ETH); to nie jest natywny blockchain Ethereum',es:'Respaldado 1:1 por Ethereum real (ETH); no es la blockchain nativa de Ethereum',vi:'Được bảo chứng 1:1 bởi Ethereum thật (ETH); đây không phải blockchain gốc của Ethereum',fr:'Adossé 1:1 au vrai Ethereum (ETH) ; ce n’est pas la blockchain native d’Ethereum','pt-BR':'Lastreado 1:1 pelo Ethereum real (ETH); não é a blockchain nativa do Ethereum',ar:'مدعوم 1:1 بعملة Ethereum الحقيقية (ETH)؛ هذه ليست شبكة Ethereum الأصلية',bg:'Обезпечен 1:1 с реален Ethereum (ETH); не е нативният блокчейн на Ethereum',cs:'Krytý 1:1 skutečným Ethereem (ETH); nejedná se o nativní blockchain Ethereum',da:'Dækket 1:1 af ægte Ethereum (ETH); dette er ikke den native Ethereum-blockchain',el:'Καλυμμένο 1:1 από πραγματικό Ethereum (ETH)· δεν είναι το εγγενές blockchain του Ethereum',fi:'Katettu 1:1 aidolla Ethereumilla (ETH); tämä ei ole Ethereumin natiivi lohkoketju',he:'מגובה ביחס 1:1 על ידי Ethereum אמיתי (ETH); זו אינה רשת הבלוקצ׳יין המקורית של Ethereum',hi:'वास्तविक Ethereum (ETH) द्वारा 1:1 समर्थित; यह मूल Ethereum ब्लॉकचेन नहीं है',hr:'Podržan 1:1 pravim Ethereumom (ETH); ovo nije izvorni Ethereum blockchain',hu:'1:1 arányban fedezve valódi Ethereummal (ETH); ez nem a natív Ethereum blokklánc',id:'Didukung 1:1 oleh Ethereum asli (ETH); ini bukan blockchain native Ethereum',it:'Garantito 1:1 dal vero Ethereum (ETH); non è la blockchain nativa di Ethereum',ja:'実際のEthereum（ETH）により1:1で裏付けられています。これはEthereum本来のブロックチェーンではありません',ko:'실제 Ethereum(ETH)에 의해 1:1로 담보됨; 이것은 Ethereum 고유 블록체인이 아닙니다',lt:'Padengtas 1:1 tikru Ethereum (ETH); tai nėra natyvus Ethereum tinklas',nl:'1:1 gedekt door echte Ethereum (ETH); dit is niet de native Ethereum-blockchain',no:'Dekket 1:1 av ekte Ethereum (ETH); dette er ikke den native Ethereum-blokkjeden',ro:'Garantat 1:1 de Ethereum real (ETH); aceasta nu este blockchainul nativ Ethereum',sk:'Krytý 1:1 skutočným Ethereom (ETH); nejde o natívny blockchain Ethereum',sl:'Kril 1:1 s pravim Ethereumom (ETH); to ni izvorna veriga blokov Ethereum',sv:'Säkrat 1:1 av riktig Ethereum (ETH); detta är inte Ethereums ursprungliga blockkedja',th:'ค้ำประกัน 1:1 ด้วย Ethereum จริง (ETH) นี่ไม่ใช่บล็อกเชนดั้งเดิมของ Ethereum',tr:'Gerçek Ethereum (ETH) ile 1:1 desteklenir; bu, Ethereum\'un yerel blok zinciri değildir',uk:'Забезпечений 1:1 справжнім Ethereum (ETH); це не рідний блокчейн Ethereum',zh:'由真实以太坊（ETH）1:1担保；这不是以太坊原生区块链','zh-TW':'由真實以太坊（ETH）1:1擔保；這不是以太坊原生區塊鏈'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ETH-USDT', type:'CEX', pair:'ETH/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/ETH_USDT', type:'CEX', pair:'ETH/USDT', price:'2,498.90', change:'-1.37%', changeColor:'var(--red)', volume:'USDT 477,879,379.82'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x2170Ed0880ac9A755fd29B2688956BD959F933F8', type:'DEX', pair:'ETH/WBNB', price:'2,496.24', change:'-1.44%', changeColor:'var(--red)', volume:'USDT 5,347,725.77'},
-    {name:'LunariumTrade ETH/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ETH-XLN', type:'CEX', pair:'ETH/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade ETH/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/ETH-XLNFT', type:'CEX', pair:'ETH/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x2170Ed0880ac9A755fd29B2688956BD959F933F8', type:'DEX', pair:'ETH/WBNB', price:'2,496.24', change:'-1.44%', changeColor:'var(--red)', volume:'USDT 5,347,725.77'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'504,999 ETH'},
@@ -1745,7 +1657,6 @@ eth: {
     {label:I18N.officialWebsiteLabel, url:'https://ethereum.org/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/ETH_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x2170Ed0880ac9A755fd29B2688956BD959F933F8', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/ETH-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x2170Ed0880ac9A755fd29B2688956BD959F933F8', text:I18N.viewOnExplorer}
   ]
 },
@@ -1761,11 +1672,8 @@ form: {
     {name:'Binance', url:'https://www.binance.com/en/trade/FORM_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=FORM/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[0.246122983026307,0.244066478997682,0.244943409189667,0.243557167510462,0.243642542795007,0.243491004653261,0.247269782823643,0.244168577769731,0.244911836429748,0.243552163907714,0.236995532227452,0.241268544474304,0.240699199852308,0.240913562455982], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x7Cb113B487e025b3a69537fcA579559433240cb5&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[0.2465,0.2456,0.2465,0.2443,0.2453,0.2435,0.2466,0.2449,0.2447,0.243,0.2375,0.2401,0.2423,0.2417], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=FORMUSDT'},
-    {name:'LunariumTrade FORM/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=FORM/XLN'},
-    {name:'LunariumTrade FORM/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=FORM/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[0.2465,0.2456,0.2465,0.2443,0.2453,0.2435,0.2466,0.2449,0.2447,0.243,0.2375,0.2401,0.2423,0.2417], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=FORMUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 71,754,423.00', delta:I18N.vwapDelta},
@@ -1777,8 +1685,7 @@ form: {
   donutText: 'USDT<br>1,085,157.68',
   legend: [
     {name:'Binance', value:'USDT 1,033,661.41', pct:'95%', color:'var(--blue)'},
-    {name:'PancakeSwap', value:'USDT 51,496.27', pct:'5%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 51,496.27', pct:'5%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--cyan)',
@@ -1786,11 +1693,8 @@ form: {
      span:'BEP20 (BNB Chain)'}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/FORM-USDT', type:'CEX', pair:'FORM/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/FORM_USDT', type:'CEX', pair:'FORM/USDT', price:'0.2419', change:'-5.66%', changeColor:'var(--red)', volume:'USDT 1,033,661.41'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284', type:'DEX', pair:'FORM/USDT', price:'0.2418', change:'-2.12%', changeColor:'var(--red)', volume:'USDT 51,496.27'},
-    {name:'LunariumTrade FORM/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/FORM-XLN', type:'CEX', pair:'FORM/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade FORM/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/FORM-XLNFT', type:'CEX', pair:'FORM/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284', type:'DEX', pair:'FORM/USDT', price:'0.2418', change:'-2.12%', changeColor:'var(--red)', volume:'USDT 51,496.27'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'296,669,903 FORM'},
@@ -1801,7 +1705,6 @@ form: {
     {label:I18N.officialWebsiteLabel, url:'https://four.meme/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/FORM_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/FORM-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284', text:I18N.viewOnExplorer}
   ]
 },
@@ -1817,11 +1720,8 @@ ltc: {
     {name:'Binance', url:'https://www.binance.com/en/trade/LTC_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=LTC/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[53.9267027739588,54.0271805515598,53.9330514050331,53.9182558064325,53.7731465087097,53.7494977062593,53.6273308735699,53.4813633493075,53.3079647890155,54.3016289833755,54.4931661423823,54.7691913107749,54.5392158639323,55.0470981756022], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xE3cBe4Dd1BD2F7101f17D586F44bAb944091D383&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[54.29,54.05,54.09,53.71,53.75,53.58,53.8,53.63,53.71,54.28,54.51,54.76,54.63,55.03], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=LTCUSDT'},
-    {name:'LunariumTrade LTC/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=LTC/XLN'},
-    {name:'LunariumTrade LTC/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=LTC/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[54.29,54.05,54.09,53.71,53.75,53.58,53.8,53.63,53.71,54.28,54.51,54.76,54.63,55.03], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=LTCUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 40,989,898.13', delta:I18N.vwapDelta},
@@ -1832,8 +1732,7 @@ ltc: {
   donutGradient: 'conic-gradient(var(--cyan) 0 100%)',
   donutText: 'USDT<br>43,808.88',
   legend: [
-    {name:'PancakeSwap', value:'USDT 43,808.88', pct:'100%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 43,808.88', pct:'100%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--amber)',
@@ -1841,11 +1740,8 @@ ltc: {
      span:{en:'1:1 backed by real Litecoin (LTC); this is not the native Litecoin blockchain',ru:'Обеспечен 1:1 реальным Litecoin (LTC); это не собственный блокчейн Litecoin',de:'1:1 durch echtes Litecoin (LTC) gedeckt; dies ist nicht die native Litecoin-Blockchain',pl:'Zabezpieczony 1:1 prawdziwym Litecoinem (LTC); to nie jest natywny blockchain Litecoina',es:'Respaldado 1:1 por Litecoin real (LTC); no es la blockchain nativa de Litecoin',vi:'Được bảo chứng 1:1 bởi Litecoin thật (LTC); đây không phải blockchain gốc của Litecoin',fr:'Adossé 1:1 au vrai Litecoin (LTC) ; ce n’est pas la blockchain native de Litecoin','pt-BR':'Lastreado 1:1 pelo Litecoin real (LTC); não é a blockchain nativa do Litecoin',ar:'مدعوم 1:1 بعملة Litecoin الحقيقية (LTC)؛ هذه ليست شبكة Litecoin الأصلية',bg:'Обезпечен 1:1 с реален Litecoin (LTC); не е нативният блокчейн на Litecoin',cs:'Krytý 1:1 skutečným Litecoinem (LTC); nejedná se o nativní blockchain Litecoinu',da:'Dækket 1:1 af ægte Litecoin (LTC); dette er ikke den native Litecoin-blockchain',el:'Καλυμμένο 1:1 από πραγματικό Litecoin (LTC)· δεν είναι το εγγενές blockchain του Litecoin',fi:'Katettu 1:1 aidolla Litecoinilla (LTC); tämä ei ole Litecoinin natiivi lohkoketju',he:'מגובה ביחס 1:1 על ידי Litecoin אמיתי (LTC); זו אינה רשת הבלוקצ׳יין המקורית של Litecoin',hi:'वास्तविक Litecoin (LTC) द्वारा 1:1 समर्थित; यह मूल Litecoin ब्लॉकचेन नहीं है',hr:'Podržan 1:1 pravim Litecoinom (LTC); ovo nije izvorni Litecoin blockchain',hu:'1:1 arányban fedezve valódi Litecoinnal (LTC); ez nem a natív Litecoin blokklánc',id:'Didukung 1:1 oleh Litecoin asli (LTC); ini bukan blockchain native Litecoin',it:'Garantito 1:1 dal vero Litecoin (LTC); non è la blockchain nativa di Litecoin',ja:'実際のLitecoin（LTC）により1:1で裏付けられています。これはLitecoin本来のブロックチェーンではありません',ko:'실제 Litecoin(LTC)에 의해 1:1로 담보됨; 이것은 Litecoin 고유 블록체인이 아닙니다',lt:'Padengtas 1:1 tikru Litecoin (LTC); tai nėra natyvus Litecoin tinklas',nl:'1:1 gedekt door echte Litecoin (LTC); dit is niet de native Litecoin-blockchain',no:'Dekket 1:1 av ekte Litecoin (LTC); dette er ikke den native Litecoin-blokkjeden',ro:'Garantat 1:1 de Litecoin real (LTC); aceasta nu este blockchainul nativ Litecoin',sk:'Krytý 1:1 skutočným Litecoinom (LTC); nejde o natívny blockchain Litecoinu',sl:'Kril 1:1 s pravim Litecoinom (LTC); to ni izvorna veriga blokov Litecoin',sv:'Säkrat 1:1 av riktig Litecoin (LTC); detta är inte Litecoins ursprungliga blockkedja',th:'ค้ำประกัน 1:1 ด้วย Litecoin จริง (LTC) นี่ไม่ใช่บล็อกเชนดั้งเดิมของ Litecoin',tr:'Gerçek Litecoin (LTC) ile 1:1 desteklenir; bu, Litecoin\'in yerel blok zinciri değildir',uk:'Забезпечений 1:1 справжнім Litecoin (LTC); це не рідний блокчейн Litecoin',zh:'由真实莱特币（LTC）1:1担保；这不是莱特币原生区块链','zh-TW':'由真實萊特幣（LTC）1:1擔保；這不是萊特幣原生區塊鏈'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/LTC-USDT', type:'CEX', pair:'LTC/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/LTC_USDT', type:'CEX', pair:'LTC/USDT', price:'55.02', change:'+2.21%', changeColor:'var(--green)', volume:'USDT 11,945,760.83'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x4338665CBB7B2485A8855A139b75D5e34AB0DB94', type:'DEX', pair:'LTC/WBNB', price:'54.93', change:'+2.08%', changeColor:'var(--green)', volume:'USDT 43,808.88'},
-    {name:'LunariumTrade LTC/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/LTC-XLN', type:'CEX', pair:'LTC/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade LTC/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/LTC-XLNFT', type:'CEX', pair:'LTC/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x4338665CBB7B2485A8855A139b75D5e34AB0DB94', type:'DEX', pair:'LTC/WBNB', price:'54.93', change:'+2.08%', changeColor:'var(--green)', volume:'USDT 43,808.88'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'744,999.97 LTC'},
@@ -1857,7 +1753,6 @@ ltc: {
     {label:I18N.officialWebsiteLabel, url:'https://litecoin.org/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/LTC_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x4338665CBB7B2485A8855A139b75D5e34AB0DB94', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/LTC-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x4338665CBB7B2485A8855A139b75D5e34AB0DB94', text:I18N.viewOnExplorer}
   ]
 },
@@ -1870,13 +1765,10 @@ chesstoken: {
   change: '—',
   changeColor: 'inherit',
   subsExchanges: [
-    {name:'PancakeSwap', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x9ca5dfa3b0b187d7f53f4ef83ca435a2ec2e4070'},
-    {name:'LunariumTrade', url:'https://lunariumtrade.io/trade/CHESS-USDT'}
+    {name:'PancakeSwap', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x9ca5dfa3b0b187d7f53f4ef83ca435a2ec2e4070'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=CHESS/USDT'},
-    {name:'PancakeSwap', color:'#2ecfe6', points:[], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xa2e0345ae1b6f81ed9df55a7a29813b33e618da9', candlePrimary:true},
-    {name:'LunariumTrade CHESS/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=CHESS/XLNFT'}
+    {name:'PancakeSwap', color:'#2ecfe6', points:[], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xa2e0345ae1b6f81ed9df55a7a29813b33e618da9', candlePrimary:true}
   ],
   // volume, total supply (read from the contract) and the market cap come live from the public API
   kpis: [
@@ -1894,9 +1786,7 @@ chesstoken: {
      span:'BEP20 (BNB Chain)'}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/CHESS-USDT', type:'CEX', pair:'CHESS/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x9ca5dfa3b0b187d7f53f4ef83ca435a2ec2e4070', type:'DEX', pair:'CHESS/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade CHESS/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/CHESS-XLNFT', type:'CEX', pair:'CHESS/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x9ca5dfa3b0b187d7f53f4ef83ca435a2ec2e4070', type:'DEX', pair:'CHESS/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'—'},
@@ -1906,7 +1796,6 @@ chesstoken: {
   officialLinks: [
     {label:I18N.officialWebsiteLabel, url:'https://chesscoin032.github.io/', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x9ca5dfa3b0b187d7f53f4ef83ca435a2ec2e4070', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/CHESS-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x9ca5dfa3b0b187d7f53f4ef83ca435a2ec2e4070', text:I18N.viewOnExplorer}
   ]
 },
@@ -1922,11 +1811,8 @@ soltoken: {
     {name:'Binance', url:'https://www.binance.com/en/trade/SOL_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=SOL/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xbffec96e8f3b5058b1817c14e4380758fada01ef&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=SOLUSDT'},
-    {name:'LunariumTrade SOL/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=SOL/XLN'},
-    {name:'LunariumTrade SOL/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=SOL/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=SOLUSDT'}
   ],
   // volume, supply (read from the contract) and market cap come live from the public API
   kpis: [
@@ -1944,11 +1830,8 @@ soltoken: {
      span:{en:'1:1 backed by real Solana (SOL); this is not the native Solana blockchain',ru:'Обеспечен 1:1 реальным Solana (SOL); это не собственный блокчейн Solana',de:'1:1 durch echtes Solana (SOL) gedeckt; dies ist nicht die native Solana-Blockchain',pl:'Zabezpieczony 1:1 prawdziwym tokenem Solana (SOL); to nie jest natywny blockchain Solana',es:'Respaldado 1:1 por Solana real (SOL); no es la blockchain nativa de Solana',vi:'Được bảo chứng 1:1 bởi Solana thật (SOL); đây không phải blockchain gốc của Solana',fr:'Adossé 1:1 au vrai Solana (SOL) ; ce n’est pas la blockchain native de Solana','pt-BR':'Lastreado 1:1 pelo Solana real (SOL); não é a blockchain nativa da Solana',ar:'مدعوم 1:1 بعملة Solana الحقيقية (SOL)؛ هذه ليست شبكة Solana الأصلية',bg:'Обезпечен 1:1 с реален Solana (SOL); не е нативният блокчейн на Solana',cs:'Krytý 1:1 skutečnou měnou Solana (SOL); nejedná se o nativní blockchain Solana',da:'Dækket 1:1 af ægte Solana (SOL); dette er ikke den native Solana-blockchain',el:'Καλυμμένο 1:1 από πραγματικό Solana (SOL)· δεν είναι το εγγενές blockchain του Solana',fi:'Katettu 1:1 aidolla Solana-kolikolla (SOL); tämä ei ole Solanan natiivi lohkoketju',he:'מגובה ביחס 1:1 על ידי Solana אמיתי (SOL); זו אינה רשת הבלוקצ׳יין המקורית של Solana',hi:'वास्तविक Solana (SOL) द्वारा 1:1 समर्थित; यह मूल Solana ब्लॉकचेन नहीं है',hr:'Podržan 1:1 pravom Solana kovanicom (SOL); ovo nije izvorni Solana blockchain',hu:'1:1 arányban fedezve valódi Solana (SOL) érmével; ez nem a natív Solana blokklánc',id:'Didukung 1:1 oleh Solana asli (SOL); ini bukan blockchain native Solana',it:'Garantito 1:1 dal vero Solana (SOL); non è la blockchain nativa di Solana',ja:'実際のSolana（SOL）により1:1で裏付けられています。これはSolana本来のブロックチェーンではありません',ko:'실제 Solana(SOL)에 의해 1:1로 담보됨; 이것은 Solana 고유 블록체인이 아닙니다',lt:'Padengtas 1:1 tikru Solana (SOL); tai nėra natyvus Solana tinklas',nl:'1:1 gedekt door echte Solana (SOL); dit is niet de native Solana-blockchain',no:'Dekket 1:1 av ekte Solana (SOL); dette er ikke den native Solana-blokkjeden',ro:'Garantat 1:1 de Solana real (SOL); nu este blockchain-ul nativ Solana',sk:'Krytý 1:1 skutočnou menou Solana (SOL); nejde o natívny blockchain Solana',sl:'Krit 1:1 s pravim Solana (SOL); to ni izvorna veriga blokov Solana',sv:'Täckt 1:1 av äkta Solana (SOL); detta är inte den inbyggda Solana-blockkedjan',th:'หนุนหลัง 1:1 ด้วย Solana จริง (SOL); นี่ไม่ใช่บล็อกเชนดั้งเดิมของ Solana',tr:'Gerçek Solana (SOL) ile 1:1 desteklenir; bu, Solana’nın kendi blok zinciri değildir',uk:'Забезпечений 1:1 реальним Solana (SOL); це не власний блокчейн Solana',zh:'由真实的 Solana（SOL）1:1 支持；这不是 Solana 原生区块链','zh-TW':'由真實的 Solana（SOL）1:1 支持；這不是 Solana 原生區塊鏈'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/SOL-USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/SOL_USDT', type:'CEX', pair:'SOL/USDT', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x570A5D26f7765Ecb712C0924E4De545B89fD43dF', type:'DEX', pair:'SOL/WBNB', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade SOL/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/SOL-XLN', type:'CEX', pair:'SOL/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade SOL/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/SOL-XLNFT', type:'CEX', pair:'SOL/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x570A5D26f7765Ecb712C0924E4De545B89fD43dF', type:'DEX', pair:'SOL/WBNB', price:'—', change:'—', changeColor:'inherit', volume:'—'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'—'},
@@ -1960,7 +1843,6 @@ soltoken: {
     {label:I18N.officialWebsiteLabel, url:'https://solana.com/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/SOL_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x570A5D26f7765Ecb712C0924E4De545B89fD43dF', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/SOL-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x570A5D26f7765Ecb712C0924E4De545B89fD43dF', text:I18N.viewOnExplorer}
   ]
 },
@@ -1974,8 +1856,7 @@ usdt: {
   changeColor: 'var(--red)',
   subsExchanges: [],
   chartLines: [
-    {name:'PancakeSwap', color:'#2ecfe6', points:[1.0014665235404,0.995369881468547,1.00012978024337,1.00089946863423,0.996422180305476,0.995171191839142,0.997355940141893,0.998021353970595,1.00358468690945,0.996905721921578,0.995819288431782,0.998524046177571,1.00298414810895,1.00256384659516], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x92b7807bF19b7DDdf89b706143896d05228f3121&network=bsc', candlePrimary:true},
-    {name:'LunariumTrade USDT/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=USDT/XLNFT'}
+    {name:'PancakeSwap', color:'#2ecfe6', points:[1.0014665235404,0.995369881468547,1.00012978024337,1.00089946863423,0.996422180305476,0.995171191839142,0.997355940141893,0.998021353970595,1.00358468690945,0.996905721921578,0.995819288431782,0.998524046177571,1.00298414810895,1.00256384659516], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0x92b7807bF19b7DDdf89b706143896d05228f3121&network=bsc', candlePrimary:true}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 9,182,839,264.00', delta:I18N.vwapDelta},
@@ -1994,11 +1875,10 @@ usdt: {
      span:{en:'1:1 backed by real Tether (USDT); this is a bridged token, not native Ethereum/Tron USDT',ru:'Обеспечен 1:1 реальным Tether (USDT); это мостовой токен, а не нативный USDT в Ethereum/Tron',de:'1:1 durch echtes Tether (USDT) gedeckt; dies ist ein gebrücktes Token, nicht das native Ethereum/Tron-USDT',pl:'Zabezpieczony 1:1 prawdziwym Tether (USDT); to token typu bridge, a nie natywny USDT z Ethereum/Tron',es:'Respaldado 1:1 por Tether real (USDT); es un token puente, no el USDT nativo de Ethereum/Tron',vi:'Được bảo chứng 1:1 bởi Tether thật (USDT); đây là token cầu nối, không phải USDT gốc trên Ethereum/Tron',fr:'Adossé 1:1 au vrai Tether (USDT) ; il s’agit d’un jeton bridgé, pas de l’USDT natif d’Ethereum/Tron','pt-BR':'Lastreado 1:1 pelo Tether real (USDT); é um token via bridge, não o USDT nativo da Ethereum/Tron',ar:'مدعوم 1:1 بعملة Tether الحقيقية (USDT)؛ هذا رمز مجسّر، وليس USDT الأصلي على Ethereum/Tron',bg:'Обезпечен 1:1 с реален Tether (USDT); това е бридж токен, а не нативният USDT в Ethereum/Tron',cs:'Krytý 1:1 skutečným Tetherem (USDT); jedná se o přemostěný token, nikoli nativní USDT na Ethereum/Tron',da:'Dækket 1:1 af ægte Tether (USDT); dette er et bridged token, ikke den native Ethereum/Tron-USDT',el:'Καλυμμένο 1:1 από πραγματικό Tether (USDT)· πρόκειται για γεφυρωμένο token, όχι το εγγενές USDT σε Ethereum/Tron',fi:'Katettu 1:1 aidolla Tetherillä (USDT); tämä on sillattu token, ei natiivi Ethereum/Tron-USDT',he:'מגובה ביחס 1:1 על ידי Tether אמיתי (USDT); זהו טוקן מגושר, לא ה-USDT המקורי ברשת Ethereum/Tron',hi:'वास्तविक Tether (USDT) द्वारा 1:1 समर्थित; यह एक ब्रिज्ड टोकन है, Ethereum/Tron का मूल USDT नहीं',hr:'Podržan 1:1 pravim Tetherom (USDT); ovo je premošteni token, a ne izvorni USDT na Ethereumu/Tronu',hu:'1:1 arányban fedezve valódi Tetherrel (USDT); ez egy hidalt token, nem a natív Ethereum/Tron USDT',id:'Didukung 1:1 oleh Tether asli (USDT); ini adalah token bridged, bukan USDT native Ethereum/Tron',it:'Garantito 1:1 dal vero Tether (USDT); è un token bridged, non l’USDT nativo di Ethereum/Tron',ja:'実際のTether（USDT）により1:1で裏付けられています。これはブリッジトークンであり、Ethereum/TronのネイティブUSDTではありません',ko:'실제 Tether(USDT)에 의해 1:1로 담보됨; 이것은 브리지 토큰이며 Ethereum/Tron의 고유 USDT가 아닙니다',lt:'Padengtas 1:1 tikru Tether (USDT); tai tiltinis tokenas, o ne natyvus Ethereum/Tron USDT',nl:'1:1 gedekt door echte Tether (USDT); dit is een bridged token, niet de native Ethereum/Tron-USDT',no:'Dekket 1:1 av ekte Tether (USDT); dette er et bridget token, ikke den native Ethereum/Tron-USDT',ro:'Garantat 1:1 de Tether real (USDT); acesta este un token bridged, nu USDT-ul nativ Ethereum/Tron',sk:'Krytý 1:1 skutočným Tetherom (USDT); ide o premostený token, nie natívny USDT na Ethereum/Tron',sl:'Kril 1:1 s pravim Tetherjem (USDT); to je premoščen žeton, ne izvorni USDT na Ethereumu/Tronu',sv:'Säkrat 1:1 av riktig Tether (USDT); detta är ett bryggat token, inte det ursprungliga Ethereum/Tron-USDT',th:'ค้ำประกัน 1:1 ด้วย Tether จริง (USDT) นี่คือโทเคนบริดจ์ ไม่ใช่ USDT ดั้งเดิมบน Ethereum/Tron',tr:'Gerçek Tether (USDT) ile 1:1 desteklenir; bu köprülenmiş bir tokendir, Ethereum/Tron\'un yerel USDT\'si değildir',uk:'Забезпечений 1:1 справжнім Tether (USDT); це мостовий токен, а не рідний USDT в Ethereum/Tron',zh:'由真实泰达币（USDT）1:1担保；这是跨链桥代币，不是以太坊/波场原生USDT','zh-TW':'由真實泰達幣（USDT）1:1擔保；這是跨鏈橋代幣，不是以太坊/波場原生USDT'}},
     {dot:'var(--mut)',
      b:{en:'Not a standalone trading pair',ru:'Не является отдельной торговой парой',de:'Kein eigenständiges Handelspaar',pl:'Nie jest samodzielną parą handlową',es:'No es un par de trading independiente',vi:'Không phải là một cặp giao dịch độc lập',fr:'Ce n’est pas une paire de trading autonome','pt-BR':'Não é um par de negociação isolado',ar:'ليس زوج تداول مستقل',bg:'Не е самостоятелна търговска двойка',cs:'Není samostatný obchodní pár',da:'Ikke et selvstændigt handelspar',el:'Δεν αποτελεί ανεξάρτητο ζεύγος συναλλαγών',fi:'Ei itsenäinen kaupankäyntipari',he:'אינו זוג מסחר עצמאי',hi:'यह एक स्वतंत्र ट्रेडिंग पेयर नहीं है',hr:'Nije samostalni trgovački par',hu:'Nem önálló kereskedési pár',id:'Bukan pair trading yang berdiri sendiri',it:'Non è una coppia di trading autonoma',ja:'単独の取引ペアではありません',ko:'단독 거래쌍이 아닙니다',lt:'Nėra atskira prekybos pora',nl:'Geen zelfstandig handelspaar',no:'Ikke et frittstående handelspar',ro:'Nu este o pereche de tranzacționare de sine stătătoare',sk:'Nie je samostatný obchodný pár',sl:'Ni samostojen trgovalni par',sv:'Inte ett fristående handelspar',th:'ไม่ใช่คู่การซื้อขายแบบเดี่ยว',tr:'Bağımsız bir işlem çifti değildir',uk:'Не є окремою торговою парою',zh:'不是独立的交易对','zh-TW':'不是獨立的交易對'},
-     span:{en:'USDT is used as the quote currency on LunariumTrade and other partner exchanges, not traded directly',ru:'USDT используется как валюта котировки на LunariumTrade и других партнёрских биржах, а не торгуется напрямую',de:'USDT wird auf LunariumTrade und anderen Partnerbörsen als Kursnotierungswährung verwendet, nicht direkt gehandelt',pl:'USDT jest używany jako waluta kwotowania na LunariumTrade i innych giełdach partnerskich, a nie handlowany bezpośrednio',es:'USDT se usa como moneda de cotización en LunariumTrade y otras exchanges asociadas, no se negocia directamente',vi:'USDT được dùng làm đồng tiền yết giá trên LunariumTrade và các sàn đối tác khác, không giao dịch trực tiếp',fr:'L’USDT est utilisé comme devise de cotation sur LunariumTrade et les autres exchanges partenaires, il n’est pas négocié directement','pt-BR':'O USDT é usado como moeda de cotação na LunariumTrade e em outras exchanges parceiras, não é negociado diretamente',ar:'يُستخدم USDT كعملة تسعير في LunariumTrade والمنصات الشريكة الأخرى، ولا يُتداول مباشرة',bg:'USDT се използва като котираща валута в LunariumTrade и други партньорски борси, не се търгува директно',cs:'USDT se na LunariumTrade a dalších partnerských burzách používá jako kótovací měna, přímo se neobchoduje',da:'USDT bruges som noteringsvaluta på LunariumTrade og andre partnerbørser, det handles ikke direkte',el:'Το USDT χρησιμοποιείται ως νόμισμα τιμολόγησης στο LunariumTrade και σε άλλα συνεργαζόμενα ανταλλακτήρια, δεν διαπραγματεύεται απευθείας',fi:'USDT:tä käytetään noteerausvaluuttana LunariumTradessa ja muissa kumppanipörsseissä, sitä ei käydä kauppaa suoraan',he:'USDT משמש כמטבע ציטוט ב-LunariumTrade ובבורסות שותפות אחרות, ואינו נסחר ישירות',hi:'USDT का उपयोग LunariumTrade और अन्य पार्टनर एक्सचेंजों पर कोटेशन मुद्रा के रूप में किया जाता है, इसे सीधे ट्रेड नहीं किया जाता',hr:'USDT se na LunariumTradeu i drugim partnerskim burzama koristi kao valuta kotacije, ne trguje se izravno',hu:'Az USDT a LunariumTrade-en és más partnertőzsdéken jegyzési valutaként szolgál, nem kereskednek vele közvetlenül',id:'USDT digunakan sebagai mata uang kutipan di LunariumTrade dan exchange mitra lainnya, tidak diperdagangkan langsung',it:'USDT è usato come valuta di quotazione su LunariumTrade e altri exchange partner, non viene scambiato direttamente',ja:'USDTはLunariumTradeや他の提携取引所で見積り通貨として使用されており、直接取引されるものではありません',ko:'USDT는 LunariumTrade 및 기타 파트너 거래소에서 호가 통화로 사용되며 직접 거래되지 않습니다',lt:'USDT naudojamas kaip kotiruojamoji valiuta LunariumTrade ir kitose partnerių biržose, juo tiesiogiai neprekiaujama',nl:'USDT wordt op LunariumTrade en andere partnerexchanges gebruikt als noteringsvaluta, niet rechtstreeks verhandeld',no:'USDT brukes som noteringsvaluta på LunariumTrade og andre partnerbørser, det handles ikke direkte',ro:'USDT este folosit ca monedă de cotare pe LunariumTrade și pe alte exchange-uri partenere, nu este tranzacționat direct',sk:'USDT sa na LunariumTrade a ďalších partnerských burzách používa ako kótovacia mena, priamo sa neobchoduje',sl:'USDT se na LunariumTrade in drugih partnerskih borzah uporablja kot kotirna valuta, ne trguje se z njim neposredno',sv:'USDT används som noteringsvaluta på LunariumTrade och andra partnerbörser, det handlas inte direkt',th:'USDT ถูกใช้เป็นสกุลเงินอ้างอิงราคาบน LunariumTrade และตลาดพันธมิตรอื่น ๆ ไม่ได้ถูกซื้อขายโดยตรง',tr:'USDT, LunariumTrade ve diğer ortak borsalarda kotasyon para birimi olarak kullanılır, doğrudan işlem görmez',uk:'USDT використовується як валюта котирування на LunariumTrade та інших партнерських біржах, безпосередньо не торгується',zh:'USDT在LunariumTrade及其他合作交易所中被用作报价货币，并非直接交易的资产','zh-TW':'USDT在LunariumTrade及其他合作交易所中被用作報價貨幣，並非直接交易的資產'}}
+     span:{en:'USDT is used as the quote currency on the partner exchanges, not traded directly',ru:'USDT используется как валюта котировки на партнёрских биржах, а не торгуется напрямую',de:'USDT wird auf den Partnerbörsen als Kursnotierungswährung verwendet, nicht direkt gehandelt',pl:'USDT jest używany jako waluta kwotowania na giełdach partnerskich, a nie handlowany bezpośrednio',es:'USDT se usa como moneda de cotización en las exchanges asociadas, no se negocia directamente',vi:'USDT được dùng làm đồng tiền yết giá trên các sàn đối tác, không giao dịch trực tiếp',fr:'L’USDT est utilisé comme devise de cotation sur les exchanges partenaires, il n’est pas négocié directement','pt-BR':'O USDT é usado como moeda de cotação nas exchanges parceiras, não é negociado diretamente',ar:'يُستخدم USDT كعملة تسعير في المنصات الشريكة، ولا يُتداول مباشرة',bg:'USDT се използва като котираща валута в партньорските борси, не се търгува директно',cs:'USDT se na partnerských burzách používá jako kótovací měna, přímo se neobchoduje',da:'USDT bruges som noteringsvaluta på partnerbørserne, det handles ikke direkte',el:'Το USDT χρησιμοποιείται ως νόμισμα τιμολόγησης στα συνεργαζόμενα ανταλλακτήρια, δεν διαπραγματεύεται απευθείας',fi:'USDT:tä käytetään noteerausvaluuttana kumppanipörsseissä, sitä ei käydä kauppaa suoraan',he:'USDT משמש כמטבע ציטוט בבורסות השותפות, ואינו נסחר ישירות',hi:'USDT का उपयोग पार्टनर एक्सचेंजों पर कोटेशन मुद्रा के रूप में किया जाता है, इसे सीधे ट्रेड नहीं किया जाता',hr:'USDT se na partnerskim burzama koristi kao valuta kotacije, ne trguje se izravno',hu:'Az USDT a partnertőzsdéken jegyzési valutaként szolgál, nem kereskednek vele közvetlenül',id:'USDT digunakan sebagai mata uang kutipan di exchange mitra, tidak diperdagangkan langsung',it:'USDT è usato come valuta di quotazione sugli exchange partner, non viene scambiato direttamente',ja:'USDTは提携取引所で見積り通貨として使用されており、直接取引されるものではありません',ko:'USDT는 파트너 거래소에서 호가 통화로 사용되며 직접 거래되지 않습니다',lt:'USDT naudojamas kaip kotiruojamoji valiuta partnerių biržose, juo tiesiogiai neprekiaujama',nl:'USDT wordt op de partnerexchanges gebruikt als noteringsvaluta, niet rechtstreeks verhandeld',no:'USDT brukes som noteringsvaluta på partnerbørsene, det handles ikke direkte',ro:'USDT este folosit ca monedă de cotare pe exchange-urile partenere, nu este tranzacționat direct',sk:'USDT sa na partnerských burzách používa ako kótovacia mena, priamo sa neobchoduje',sl:'USDT se na partnerskih borzah uporablja kot kotirna valuta, ne trguje se z njim neposredno',sv:'USDT används som noteringsvaluta på partnerbörserna, det handlas inte direkt',th:'USDT ถูกใช้เป็นสกุลเงินอ้างอิงราคาบนตลาดพันธมิตร ไม่ได้ถูกซื้อขายโดยตรง',tr:'USDT, ortak borsalarda kotasyon para birimi olarak kullanılır, doğrudan işlem görmez',uk:'USDT використовується як валюта котирування на партнерських біржах, безпосередньо не торгується',zh:'USDT在合作交易所中被用作报价货币，并非直接交易的资产','zh-TW':'USDT在合作交易所中被用作報價貨幣，並非直接交易的資產'}}
   ],
   exchanges: [
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d', type:'DEX', pair:'USDT/USDC', price:'0.9998', change:'-0.02%', changeColor:'var(--red)', volume:'USDT 7,324,943.30'},
-    {name:'LunariumTrade USDT/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/USDT-XLNFT', type:'CEX', pair:'USDT/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?inputCurrency=0x55d398326f99059fF775485246999027B3197955&outputCurrency=0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d', type:'DEX', pair:'USDT/USDC', price:'0.9998', change:'-0.02%', changeColor:'var(--red)', volume:'USDT 7,324,943.30'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'9,184,991,870.68 USDT'},
@@ -2024,11 +1904,8 @@ xrp: {
     {name:'Binance', url:'https://www.binance.com/en/trade/XRP_USDT'}
   ],
   chartLines: [
-    {name:'LunariumTrade', color:'#8a5cf6', points:[0,0], live:true, proxyPath:'/api/klines/lunarium', proxyParams:'pair=XRP/USDT'},
     {name:'PancakeSwap', color:'#2ecfe6', points:[1.3609149843253,1.35654253175485,1.34568857325703,1.34351156503399,1.34076694735922,1.34261288859317,1.33881986990031,1.34145429209594,1.3504877638936,1.3424983724903,1.3517047518282,1.35416897116192,1.3566453477532,1.35484398547414], live:true, proxyPath:'/api/klines/geckoterminal', proxyParams:'pool=0xe3D9f8eF633666771B7f1995AaEDEB67d1b3c853&network=bsc', candlePrimary:true},
-    {name:'Binance', color:'#3f83ff', points:[1.3609,1.3577,1.3481,1.3443,1.3407,1.3434,1.3405,1.3424,1.3505,1.3435,1.3513,1.3556,1.3582,1.3542], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=XRPUSDT'},
-    {name:'LunariumTrade XRP/XLN', exchange:'LunariumTrade', cross:true, color:'#c084fc', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=XRP/XLN'},
-    {name:'LunariumTrade XRP/XLNFT', exchange:'LunariumTrade', cross:true, color:'#67e8f9', points:[], live:true, proxyPath:'/api/klines/lunariumcross', proxyParams:'pair=XRP/XLNFT'}
+    {name:'Binance', color:'#3f83ff', points:[1.3609,1.3577,1.3481,1.3443,1.3407,1.3434,1.3405,1.3424,1.3505,1.3435,1.3513,1.3556,1.3582,1.3542], live:true, proxyPath:'/api/klines/binance', proxyParams:'symbol=XRPUSDT'}
   ],
   kpis: [
     {label:I18N.kpiMarketCap, value:'USDT 441,361,259.88', delta:I18N.vwapDelta},
@@ -2039,8 +1916,7 @@ xrp: {
   donutGradient: 'conic-gradient(var(--cyan) 0 100%)',
   donutText: 'USDT<br>382,784.74',
   legend: [
-    {name:'PancakeSwap', value:'USDT 382,784.74', pct:'100%', color:'var(--cyan)'},
-    {name:'LunariumTrade', value:'USDT 0.00', pct:'0%', color:'var(--violet)'}
+    {name:'PancakeSwap', value:'USDT 382,784.74', pct:'100%', color:'var(--cyan)'}
   ],
   alerts: [
     {dot:'var(--amber)',
@@ -2048,11 +1924,8 @@ xrp: {
      span:{en:'1:1 backed by real XRP; this is not the native XRP Ledger',ru:'Обеспечен 1:1 реальным XRP; это не собственный XRP Ledger',de:'1:1 durch echtes XRP gedeckt; dies ist nicht das native XRP Ledger',pl:'Zabezpieczony 1:1 prawdziwym XRP; to nie jest natywny XRP Ledger',es:'Respaldado 1:1 por XRP real; no es el XRP Ledger nativo',vi:'Được bảo chứng 1:1 bởi XRP thật; đây không phải XRP Ledger gốc',fr:'Adossé 1:1 au vrai XRP ; ce n’est pas le XRP Ledger natif','pt-BR':'Lastreado 1:1 pelo XRP real; não é o XRP Ledger nativo',ar:'مدعوم 1:1 بعملة XRP الحقيقية؛ هذا ليس سجل XRP Ledger الأصلي',bg:'Обезпечен 1:1 с реален XRP; не е нативният XRP Ledger',cs:'Krytý 1:1 skutečným XRP; nejedná se o nativní XRP Ledger',da:'Dækket 1:1 af ægte XRP; dette er ikke den native XRP Ledger',el:'Καλυμμένο 1:1 από πραγματικό XRP· δεν είναι το εγγενές XRP Ledger',fi:'Katettu 1:1 aidolla XRP:llä; tämä ei ole natiivi XRP Ledger',he:'מגובה ביחס 1:1 על ידי XRP אמיתי; זהו אינו ה-XRP Ledger המקורי',hi:'वास्तविक XRP द्वारा 1:1 समर्थित; यह मूल XRP Ledger नहीं है',hr:'Podržan 1:1 pravim XRP-om; ovo nije izvorni XRP Ledger',hu:'1:1 arányban fedezve valódi XRP-vel; ez nem a natív XRP Ledger',id:'Didukung 1:1 oleh XRP asli; ini bukan XRP Ledger native',it:'Garantito 1:1 dal vero XRP; non è l’XRP Ledger nativo',ja:'実際のXRPにより1:1で裏付けられています。これはネイティブのXRP Ledgerではありません',ko:'실제 XRP에 의해 1:1로 담보됨; 이것은 고유 XRP Ledger가 아닙니다',lt:'Padengtas 1:1 tikru XRP; tai nėra natyvus XRP Ledger',nl:'1:1 gedekt door echte XRP; dit is niet de native XRP Ledger',no:'Dekket 1:1 av ekte XRP; dette er ikke den native XRP Ledger',ro:'Garantat 1:1 de XRP real; acesta nu este XRP Ledger-ul nativ',sk:'Krytý 1:1 skutočným XRP; nejde o natívny XRP Ledger',sl:'Kril 1:1 s pravim XRP; to ni izvorni XRP Ledger',sv:'Säkrat 1:1 av riktig XRP; detta är inte den ursprungliga XRP Ledger',th:'ค้ำประกัน 1:1 ด้วย XRP จริง นี่ไม่ใช่ XRP Ledger ดั้งเดิม',tr:'Gerçek XRP ile 1:1 desteklenir; bu, yerel XRP Ledger değildir',uk:'Забезпечений 1:1 справжнім XRP; це не рідний XRP Ledger',zh:'由真实瑞波币（XRP）1:1担保；这不是原生XRP Ledger','zh-TW':'由真實瑞波幣（XRP）1:1擔保；這不是原生XRP Ledger'}}
   ],
   exchanges: [
-    {name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XRP-USDT', type:'CEX', pair:'XRP/USDT', price:'—', change:'—', changeColor:'inherit', volume:'USDT 0.00'},
     {name:'Binance', logo:'binance-logo.ico', url:'https://www.binance.com/en/trade/XRP_USDT', type:'CEX', pair:'XRP/USDT', price:'1.3547', change:'-0.73%', changeColor:'var(--red)', volume:'USDT 65,010,541.97'},
-    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe', type:'DEX', pair:'XRP/BTCB', price:'1.35', change:'-0.45%', changeColor:'var(--red)', volume:'USDT 382,784.74'},
-    {name:'LunariumTrade XRP/XLN', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XRP-XLN', type:'CEX', pair:'XRP/XLN', price:'—', change:'—', changeColor:'inherit', volume:'—'},
-    {name:'LunariumTrade XRP/XLNFT', label:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/trade/XRP-XLNFT', type:'CEX', pair:'XRP/XLNFT', price:'—', change:'—', changeColor:'inherit', volume:'—'}
+    {name:'PancakeSwap', logo:'pancakeswap-logo.png', url:'https://pancakeswap.finance/swap?outputCurrency=0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe', type:'DEX', pair:'XRP/BTCB', price:'1.35', change:'-0.45%', changeColor:'var(--red)', volume:'USDT 382,784.74'}
   ],
   bottomStats: [
     {label:I18N.kpiTotalSupply, value:'325,799,999.91 XRP'},
@@ -2064,7 +1937,6 @@ xrp: {
     {label:I18N.officialWebsiteLabel, url:'https://ripple.com/xrp/', text:I18N.visitWebsite},
     {label:'Binance', url:'https://www.binance.com/en/trade/XRP_USDT', text:I18N.visitWebsite},
     {label:'PancakeSwap', url:'https://pancakeswap.finance/swap?outputCurrency=0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe', text:I18N.visitWebsite},
-    {label:'LunariumTrade', url:'https://lunariumtrade.io/trade/XRP-USDT', text:I18N.visitWebsite},
     {label:I18N.s11ContractBscScanLabel, url:'https://bscscan.com/token/0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe', text:I18N.viewOnExplorer}
   ]
 }
@@ -2910,8 +2782,6 @@ window.GalaxiaApplyCoinLabels = function(lang){
 // ---- Exchanges: CoinGecko-style ranking + a dedicated page per exchange (?exchange=<id>). All
 // figures come from /api/exchange/<id>, which reads each exchange's own public API (see server.js).
 var EXCHANGES = {
-  lunariumtrade: { name:'LunariumTrade', logo:'lunariumtrade-logo.png', url:'https://lunariumtrade.io/', type:'CEX', official:true,
-    pairUrl: function(b, q){ return 'https://lunariumtrade.io/trade/' + b + '-' + q; }, about:'expAboutLunariumtrade', logos:true },
   qutrade: { name:'Qutrade', logo:'qutrade-logo.png', url:'https://qutrade.io/', type:'CEX',
     pairUrl: function(b, q){ return 'https://qutrade.io/en/?market=' + b.toLowerCase() + '_' + q.toLowerCase(); }, about:'expAboutQutrade', logos:true },
   gatevia: { name:'Gatevia', logo:'gatevia-logo.png', url:'https://gatevia.io/', type:'CEX',
@@ -2930,7 +2800,7 @@ var EXCHANGES = {
     pairUrl: function(b, q, m){ return m && m.contract ? 'https://www.mexc.com/dex/onchain/bsc/' + String(m.contract).toLowerCase() : 'https://www.mexc.com/dex'; }, about:'expAboutMexcdex' }
 };
 // A partner page that is ready but hidden until its partnership is agreed (NonKYC): add its id here to show it
-var EXCHANGE_ORDER = ['lunariumtrade', 'qutrade', 'gatevia', 'cexius', 'mexc', 'binanceweb3', 'mexcdex'];
+var EXCHANGE_ORDER = ['qutrade', 'gatevia', 'cexius', 'mexc', 'binanceweb3', 'mexcdex'];
 // 24h volume of an exchange page; one whose own volume cannot be read (MEXC DEX) shows "—", never 0
 function exVolText(id, d){ return EXCHANGES[id] && EXCHANGES[id].noVolume ? '—' : fmtUsdt(d.totalVolumeUsdt); }
 
@@ -2989,7 +2859,6 @@ var EXP_I18N = {
   expError: { en:'This exchange’s data could not be loaded right now.', ru:'Сейчас не удалось загрузить данные этой биржи.', de:'Die Daten dieser Börse konnten gerade nicht geladen werden.', pl:'Nie udało się teraz wczytać danych tej giełdy.', es:'No se pudieron cargar ahora los datos de este exchange.', vi:'Hiện không thể tải dữ liệu của sàn này.', fr:'Les données de cet exchange n’ont pas pu être chargées pour le moment.', 'pt-BR':'Não foi possível carregar os dados desta exchange agora.', ar:'تعذر تحميل بيانات هذه المنصة حاليًا.', bg:'Данните на тази борса не можаха да се заредят в момента.', cs:'Data této burzy se teď nepodařilo načíst.', da:'Børsens data kunne ikke indlæses lige nu.', el:'Δεν ήταν δυνατή η φόρτωση των δεδομένων αυτού του ανταλλακτηρίου αυτή τη στιγμή.', fi:'Pörssin tietoja ei juuri nyt voitu ladata.', he:'לא ניתן לטעון כעת את נתוני הבורסה.', hi:'इस एक्सचेंज का डेटा अभी लोड नहीं हो सका।', hr:'Podaci ove burze trenutačno se ne mogu učitati.', hu:'A tőzsde adatait most nem sikerült betölteni.', id:'Data exchange ini tidak dapat dimuat saat ini.', it:'Al momento non è stato possibile caricare i dati di questo exchange.', ja:'現在この取引所のデータを読み込めませんでした。', ko:'지금은 이 거래소 데이터를 불러올 수 없습니다.', lt:'Šiuo metu nepavyko įkelti šios biržos duomenų.', nl:'De gegevens van deze exchange konden nu niet worden geladen.', no:'Børsens data kunne ikke lastes akkurat nå.', ro:'Datele acestui exchange nu au putut fi încărcate acum.', sk:'Údaje tejto burzy sa teraz nepodarilo načítať.', sl:'Podatkov te borze trenutno ni bilo mogoče naložiti.', sv:'Börsens data kunde inte laddas just nu.', th:'ไม่สามารถโหลดข้อมูลของตลาดแลกเปลี่ยนนี้ได้ในขณะนี้', tr:'Bu borsanın verileri şu anda yüklenemedi.', uk:'Наразі не вдалося завантажити дані цієї біржі.', zh:'暂时无法加载该交易所的数据。', 'zh-TW':'暫時無法載入該交易所的資料。' },
   expAboutQutrade: { en:'Qutrade is a centralized cryptocurrency exchange where every trading pair has its own liquidity pool, which keeps orders on the book continuously with a minimal spread. Any user can add liquidity to the pools and earn rewards, and an automated arbitrage system reinforces liquidity across pairs.', ru:'Qutrade — централизованная криптобиржа, где у каждой торговой пары есть собственный пул ликвидности, который постоянно поддерживает ордера в стакане с минимальным спредом. Любой пользователь может добавить ликвидность в пулы и получать вознаграждение, а автоматическая система арбитража усиливает ликвидность между парами.', de:'Qutrade ist eine zentralisierte Kryptobörse, bei der jedes Handelspaar einen eigenen Liquiditätspool hat, der fortlaufend Orders mit minimalem Spread im Orderbuch hält. Jeder Nutzer kann den Pools Liquidität bereitstellen und dafür Belohnungen erhalten; ein automatisches Arbitragesystem stärkt zusätzlich die Liquidität zwischen den Paaren.', pl:'Qutrade to scentralizowana giełda kryptowalut, w której każda para handlowa ma własną pulę płynności, stale utrzymującą zlecenia w arkuszu przy minimalnym spreadzie. Każdy użytkownik może dostarczać płynność do pul i otrzymywać nagrody, a automatyczny system arbitrażu wzmacnia płynność między parami.', es:'Qutrade es un exchange centralizado de criptomonedas en el que cada par de negociación tiene su propio pool de liquidez, que mantiene órdenes en el libro de forma continua con un spread mínimo. Cualquier usuario puede aportar liquidez a los pools y recibir recompensas, y un sistema de arbitraje automático refuerza la liquidez entre los pares.', vi:'Qutrade là sàn giao dịch tiền mã hóa tập trung, trong đó mỗi cặp giao dịch có một pool thanh khoản riêng, liên tục duy trì lệnh trên sổ lệnh với spread tối thiểu. Bất kỳ người dùng nào cũng có thể cung cấp thanh khoản cho các pool để nhận thưởng, và hệ thống chênh lệch giá tự động củng cố thanh khoản giữa các cặp.', fr:'Qutrade est un exchange centralisé de cryptomonnaies où chaque paire dispose de son propre pool de liquidité, qui maintient en continu des ordres dans le carnet avec un spread minimal. Tout utilisateur peut apporter de la liquidité aux pools et recevoir des récompenses, et un système d’arbitrage automatisé renforce la liquidité entre les paires.', 'pt-BR':'A Qutrade é uma corretora de criptomoedas centralizada em que cada par de negociação tem seu próprio pool de liquidez, que mantém ordens contínuas no livro de ofertas com spread mínimo. Qualquer usuário pode contribuir com liquidez para os pools e receber recompensas, e um sistema de arbitragem automático reforça a liquidez entre os pares.', ar:'Qutrade منصة تداول عملات مشفرة مركزية، لكل زوج تداول فيها مجمّع سيولة خاص به يحافظ باستمرار على أوامر في الدفتر بأقل فرق سعر ممكن. يمكن لأي مستخدم إضافة سيولة إلى المجمّعات والحصول على مكافآت، كما يعزز نظام مراجحة آلي السيولة بين الأزواج.', bg:'Qutrade е централизирана криптоборса, в която всяка търговска двойка има собствен пул за ликвидност, който непрекъснато поддържа поръчки в книгата с минимален спред. Всеки потребител може да добави ликвидност в пуловете и да получава награди, а автоматизирана арбитражна система засилва ликвидността между двойките.', cs:'Qutrade je centralizovaná kryptoburza, kde má každý obchodní pár vlastní pool likvidity, který v knize objednávek průběžně udržuje nabídky s minimálním spreadem. Každý uživatel může do poolů přidat likviditu a získávat odměny a automatický arbitrážní systém posiluje likviditu mezi páry.', da:'Qutrade er en centraliseret kryptobørs, hvor hvert handelspar har sin egen likviditetspulje, der løbende holder ordrer i ordrebogen med minimal spread. Enhver bruger kan tilføre likviditet til puljerne og få belønninger, og et automatisk arbitragesystem styrker likviditeten på tværs af par.', el:'Το Qutrade είναι κεντρικό ανταλλακτήριο κρυπτονομισμάτων όπου κάθε ζεύγος έχει τη δική του δεξαμενή ρευστότητας, η οποία διατηρεί συνεχώς εντολές στο βιβλίο με ελάχιστο spread. Κάθε χρήστης μπορεί να προσθέσει ρευστότητα στις δεξαμενές και να λαμβάνει ανταμοιβές, ενώ ένα αυτόματο σύστημα arbitrage ενισχύει τη ρευστότητα μεταξύ των ζευγών.', fi:'Qutrade on keskitetty kryptopörssi, jossa jokaisella kaupankäyntiparilla on oma likviditeettipoolinsa, joka pitää tilauskirjassa jatkuvasti toimeksiantoja pienellä spreadilla. Kuka tahansa käyttäjä voi lisätä pooleihin likviditeettiä ja ansaita palkkioita, ja automaattinen arbitraasijärjestelmä vahvistaa likviditeettiä parien välillä.', he:'Qutrade היא בורסת קריפטו ריכוזית שבה לכל זוג מסחר יש מאגר נזילות משלו, השומר ברציפות על פקודות בספר עם מרווח מינימלי. כל משתמש יכול להוסיף נזילות למאגרים ולקבל תגמולים, ומערכת ארביטראז׳ אוטומטית מחזקת את הנזילות בין הזוגות.', hi:'Qutrade एक केंद्रीकृत क्रिप्टो एक्सचेंज है जहाँ हर ट्रेडिंग जोड़े का अपना लिक्विडिटी पूल होता है, जो न्यूनतम स्प्रेड के साथ ऑर्डर बुक में लगातार ऑर्डर बनाए रखता है। कोई भी उपयोगकर्ता पूल में लिक्विडिटी जोड़कर पुरस्कार पा सकता है, और एक स्वचालित आर्बिट्राज सिस्टम जोड़ों के बीच लिक्विडिटी को मज़बूत करता है।', hr:'Qutrade je centralizirana kripto burza na kojoj svaki trgovački par ima vlastiti bazen likvidnosti koji neprekidno drži naloge u knjizi uz minimalni spread. Svaki korisnik može dodati likvidnost u bazene i primati nagrade, a automatski arbitražni sustav dodatno jača likvidnost među parovima.', hu:'A Qutrade központosított kriptotőzsde, ahol minden kereskedési párnak saját likviditási poolja van, amely folyamatosan megbízásokat tart az ajánlati könyvben minimális spreaddel. Bármely felhasználó likviditást adhat a poolokhoz és jutalmat kaphat érte, egy automatikus arbitrázsrendszer pedig a párok közötti likviditást erősíti.', id:'Qutrade adalah exchange kripto terpusat di mana setiap pasangan perdagangan memiliki pool likuiditasnya sendiri yang terus menjaga order di order book dengan spread minimal. Setiap pengguna dapat menambahkan likuiditas ke pool dan mendapatkan hadiah, serta sistem arbitrase otomatis memperkuat likuiditas antarpasangan.', it:'Qutrade è un exchange centralizzato di criptovalute in cui ogni coppia ha un proprio pool di liquidità, che mantiene costantemente ordini nel book con uno spread minimo. Qualsiasi utente può fornire liquidità ai pool e ricevere ricompense, e un sistema di arbitraggio automatico rafforza la liquidità tra le coppie.', ja:'Qutradeは中央集権型の暗号資産取引所で、各取引ペアが独自の流動性プールを持ち、最小限のスプレッドで板に注文を常に維持しています。誰でもプールに流動性を提供して報酬を得ることができ、自動裁定システムがペア間の流動性をさらに高めています。', ko:'Qutrade는 각 거래 페어마다 자체 유동성 풀이 있어 최소 스프레드로 호가창에 주문을 지속적으로 유지하는 중앙화 암호화폐 거래소입니다. 누구나 풀에 유동성을 공급하고 보상을 받을 수 있으며, 자동 차익거래 시스템이 페어 간 유동성을 강화합니다.', lt:'Qutrade – centralizuota kriptovaliutų birža, kurioje kiekviena prekybos pora turi savo likvidumo fondą, nuolat palaikantį pavedimus knygoje su minimaliu skirtumu. Bet kuris naudotojas gali papildyti fondus likvidumu ir gauti atlygį, o automatinė arbitražo sistema stiprina likvidumą tarp porų.', nl:'Qutrade is een gecentraliseerde crypto-exchange waar elk handelspaar een eigen liquiditeitspool heeft die continu orders in het orderboek aanhoudt met een minimale spread. Elke gebruiker kan liquiditeit aan de pools toevoegen en beloningen verdienen, en een automatisch arbitragesysteem versterkt de liquiditeit tussen paren.', no:'Qutrade er en sentralisert kryptobørs der hvert handelspar har sin egen likviditetspool som hele tiden holder ordrer i ordreboken med minimal spread. Alle brukere kan tilføre likviditet til poolene og få belønninger, og et automatisk arbitrasjesystem styrker likviditeten på tvers av par.', ro:'Qutrade este un exchange centralizat de criptomonede în care fiecare pereche are propriul pool de lichiditate, care menține continuu ordine în registru cu un spread minim. Orice utilizator poate aduce lichiditate în pooluri și poate primi recompense, iar un sistem automat de arbitraj întărește lichiditatea între perechi.', sk:'Qutrade je centralizovaná kryptoburza, kde má každý obchodný pár vlastný pool likvidity, ktorý v knihe objednávok priebežne udržiava ponuky s minimálnym spreadom. Každý používateľ môže do poolov pridať likviditu a získavať odmeny a automatický arbitrážny systém posilňuje likviditu medzi pármi.', sl:'Qutrade je centralizirana kripto borza, na kateri ima vsak trgovalni par svoj bazen likvidnosti, ki v knjigi neprekinjeno drži naročila z minimalnim razponom. Vsak uporabnik lahko v bazene doda likvidnost in prejema nagrade, samodejni arbitražni sistem pa krepi likvidnost med pari.', sv:'Qutrade är en centraliserad kryptobörs där varje handelspar har en egen likviditetspool som kontinuerligt håller order i orderboken med minimal spread. Alla användare kan tillföra likviditet till poolerna och få belöningar, och ett automatiskt arbitragesystem stärker likviditeten mellan paren.', th:'Qutrade เป็นตลาดแลกเปลี่ยนคริปโตแบบรวมศูนย์ที่แต่ละคู่เทรดมีพูลสภาพคล่องของตัวเอง ซึ่งคอยรักษาคำสั่งในสมุดคำสั่งอย่างต่อเนื่องด้วยสเปรดต่ำที่สุด ผู้ใช้ทุกคนสามารถเพิ่มสภาพคล่องให้พูลและรับรางวัลได้ และระบบอาร์บิทราจอัตโนมัติช่วยเสริมสภาพคล่องระหว่างคู่เทรด', tr:'Qutrade, her işlem çiftinin kendi likidite havuzuna sahip olduğu ve bu havuzun emir defterinde minimum spread ile sürekli emir tuttuğu merkezi bir kripto borsasıdır. Her kullanıcı havuzlara likidite ekleyip ödül kazanabilir; otomatik arbitraj sistemi de pariteler arasındaki likiditeyi güçlendirir.', uk:'Qutrade — централізована криптобіржа, де кожна торгова пара має власний пул ліквідності, що постійно підтримує ордери в книзі з мінімальним спредом. Будь-який користувач може додати ліквідність у пули й отримувати винагороди, а автоматична система арбітражу посилює ліквідність між парами.', zh:'Qutrade 是一家中心化加密货币交易所，每个交易对都有自己的流动性池，以最小点差在订单簿中持续挂单。任何用户都可以为流动性池提供流动性并获得奖励，自动套利系统还会增强各交易对之间的流动性。', 'zh-TW':'Qutrade 是一家中心化加密貨幣交易所，每個交易對都有自己的流動性池，以最小點差在訂單簿中持續掛單。任何使用者都可以為流動性池提供流動性並獲得獎勵，自動套利系統還會增強各交易對之間的流動性。' },
   expAboutGatevia: { en:'Gatevia Exchange is a centralized exchange offering trading in a wide range of cryptocurrencies through a transparent order book, with market price, depth and spread tracked in real time. It runs several quote markets and, according to the exchange, listed assets go through technical vetting.', ru:'Gatevia Exchange — централизованная биржа, предлагающая торговлю широким спектром криптовалют через прозрачный стакан заявок с отслеживанием цены, глубины и спреда в реальном времени. На бирже работают несколько котировочных рынков, а, по словам самой биржи, листингуемые активы проходят техническую проверку.', de:'Gatevia Exchange ist eine zentralisierte Börse für den Handel mit einer breiten Palette von Kryptowährungen über ein transparentes Orderbuch, mit Kurs, Markttiefe und Spread in Echtzeit. Sie betreibt mehrere Quote-Märkte, und laut der Börse durchlaufen gelistete Assets eine technische Prüfung.', pl:'Gatevia Exchange to scentralizowana giełda oferująca handel szeroką gamą kryptowalut w przejrzystym arkuszu zleceń, z ceną, głębokością i spreadem śledzonymi w czasie rzeczywistym. Prowadzi kilka rynków kwotowań, a według giełdy notowane aktywa przechodzą weryfikację techniczną.', es:'Gatevia Exchange es un exchange centralizado que ofrece negociación de una amplia gama de criptomonedas mediante un libro de órdenes transparente, con precio, profundidad y spread en tiempo real. Opera varios mercados de cotización y, según el propio exchange, los activos listados pasan por una verificación técnica.', vi:'Gatevia Exchange là sàn giao dịch tập trung cung cấp giao dịch nhiều loại tiền mã hóa thông qua sổ lệnh minh bạch, theo dõi giá, độ sâu và spread theo thời gian thực. Sàn vận hành nhiều thị trường định giá và, theo chính sàn, các tài sản niêm yết đều qua kiểm tra kỹ thuật.', fr:'Gatevia Exchange est un exchange centralisé proposant le trading d’un large éventail de cryptomonnaies via un carnet d’ordres transparent, avec prix, profondeur et spread suivis en temps réel. Il opère plusieurs marchés de cotation et, selon l’exchange, les actifs listés font l’objet d’une vérification technique.', 'pt-BR':'A Gatevia Exchange é uma corretora centralizada que oferece negociação de uma ampla gama de criptomoedas por meio de um livro de ofertas transparente, com preço, profundidade e spread acompanhados em tempo real. Opera vários mercados de cotação e, segundo a própria exchange, os ativos listados passam por verificação técnica.', ar:'Gatevia Exchange منصة مركزية تتيح تداول مجموعة واسعة من العملات المشفرة عبر دفتر أوامر شفاف، مع متابعة السعر والعمق وفرق السعر لحظيًا. تدير عدة أسواق تسعير، وبحسب المنصة تخضع الأصول المدرجة لتدقيق تقني.', bg:'Gatevia Exchange е централизирана борса за търговия с широка гама криптовалути чрез прозрачна книга с поръчки, с цена, дълбочина и спред в реално време. Тя поддържа няколко котировъчни пазара и според самата борса листнатите активи преминават техническа проверка.', cs:'Gatevia Exchange je centralizovaná burza nabízející obchodování široké škály kryptoměn prostřednictvím transparentní knihy objednávek s cenou, hloubkou a spreadem v reálném čase. Provozuje několik kotačních trhů a podle burzy procházejí listovaná aktiva technickou kontrolou.', da:'Gatevia Exchange er en centraliseret børs, der tilbyder handel med et bredt udvalg af kryptovalutaer via en gennemsigtig ordrebog med pris, dybde og spread i realtid. Den driver flere kvoteringsmarkeder, og ifølge børsen gennemgår noterede aktiver en teknisk kontrol.', el:'Το Gatevia Exchange είναι κεντρικό ανταλλακτήριο που προσφέρει συναλλαγές σε ευρύ φάσμα κρυπτονομισμάτων μέσω διαφανούς βιβλίου εντολών, με τιμή, βάθος και spread σε πραγματικό χρόνο. Λειτουργεί πολλές αγορές τιμολόγησης και, σύμφωνα με το ανταλλακτήριο, τα εισηγμένα στοιχεία περνούν τεχνικό έλεγχο.', fi:'Gatevia Exchange on keskitetty pörssi, jossa voi käydä kauppaa laajalla kryptovalikoimalla läpinäkyvän tilauskirjan kautta; hinta, syvyys ja spread näkyvät reaaliajassa. Pörssillä on useita noteerausmarkkinoita, ja pörssin mukaan listatut omaisuuserät käyvät läpi teknisen tarkastuksen.', he:'Gatevia Exchange היא בורסה ריכוזית המציעה מסחר במגוון רחב של מטבעות קריפטו באמצעות ספר פקודות שקוף, עם מעקב בזמן אמת אחר מחיר, עומק ומרווח. היא מפעילה כמה שווקי ציטוט, ולפי הבורסה הנכסים הרשומים עוברים בדיקה טכנית.', hi:'Gatevia Exchange एक केंद्रीकृत एक्सचेंज है जो पारदर्शी ऑर्डर बुक के ज़रिए कई क्रिप्टोकरेंसी में ट्रेडिंग देता है, जहाँ कीमत, गहराई और स्प्रेड रियल टाइम में दिखते हैं। यह कई कोट बाज़ार चलाता है और एक्सचेंज के अनुसार सूचीबद्ध एसेट तकनीकी जाँच से गुज़रते हैं।', hr:'Gatevia Exchange je centralizirana burza koja nudi trgovanje širokim rasponom kriptovaluta putem transparentne knjige naloga, uz cijenu, dubinu i spread u stvarnom vremenu. Vodi nekoliko kotacijskih tržišta, a prema samoj burzi uvrštena imovina prolazi tehničku provjeru.', hu:'A Gatevia Exchange központosított tőzsde, amely átlátható ajánlati könyvön keresztül kínál kereskedést számos kriptovalutával, valós idejű árral, mélységgel és spreaddel. Több jegyzési piacot működtet, és a tőzsde szerint a jegyzett eszközök technikai ellenőrzésen esnek át.', id:'Gatevia Exchange adalah exchange terpusat yang menawarkan perdagangan berbagai kripto melalui order book transparan, dengan harga, kedalaman, dan spread yang dipantau secara real time. Exchange ini menjalankan beberapa pasar kuotasi dan, menurut exchange tersebut, aset yang terdaftar melalui pemeriksaan teknis.', it:'Gatevia Exchange è un exchange centralizzato che offre il trading di un’ampia gamma di criptovalute tramite un order book trasparente, con prezzo, profondità e spread monitorati in tempo reale. Gestisce diversi mercati di quotazione e, secondo l’exchange, gli asset quotati superano una verifica tecnica.', ja:'Gatevia Exchangeは、透明性の高い板を通じて幅広い暗号資産を取引できる中央集権型取引所で、価格・板の厚み・スプレッドをリアルタイムで確認できます。複数の建値マーケットを運営しており、取引所によると上場資産は技術審査を経ています。', ko:'Gatevia Exchange는 투명한 호가창을 통해 다양한 암호화폐 거래를 제공하는 중앙화 거래소로, 가격·깊이·스프레드를 실시간으로 확인할 수 있습니다. 여러 견적 마켓을 운영하며, 거래소에 따르면 상장 자산은 기술 검증을 거칩니다.', lt:'Gatevia Exchange – centralizuota birža, leidžianti prekiauti įvairiomis kriptovaliutomis per skaidrią pavedimų knygą, stebint kainą, gylį ir skirtumą realiu laiku. Ji valdo kelias kotiravimo rinkas, o pasak biržos, įtraukti turtai praeina techninę patikrą.', nl:'Gatevia Exchange is een gecentraliseerde exchange voor de handel in een breed scala aan cryptovaluta via een transparant orderboek, met prijs, diepte en spread in realtime. Ze exploiteert meerdere quote-markten en volgens de exchange ondergaan genoteerde assets een technische controle.', no:'Gatevia Exchange er en sentralisert børs som tilbyr handel med et bredt utvalg kryptovalutaer gjennom en åpen ordrebok, med pris, dybde og spread i sanntid. Den driver flere kvoteringsmarkeder, og ifølge børsen gjennomgår noterte aktiva en teknisk kontroll.', ro:'Gatevia Exchange este un exchange centralizat care oferă tranzacționarea unei game largi de criptomonede printr-un registru de ordine transparent, cu preț, adâncime și spread urmărite în timp real. Operează mai multe piețe de cotare și, potrivit exchange-ului, activele listate trec printr-o verificare tehnică.', sk:'Gatevia Exchange je centralizovaná burza ponúkajúca obchodovanie so širokou škálou kryptomien prostredníctvom transparentnej knihy objednávok s cenou, hĺbkou a spreadom v reálnom čase. Prevádzkuje niekoľko kotačných trhov a podľa burzy prechádzajú listované aktíva technickou kontrolou.', sl:'Gatevia Exchange je centralizirana borza, ki ponuja trgovanje s številnimi kriptovalutami prek pregledne knjige naročil s ceno, globino in razponom v realnem času. Upravlja več kotacijskih trgov, po navedbah borze pa uvrščena sredstva opravijo tehnični pregled.', sv:'Gatevia Exchange är en centraliserad börs som erbjuder handel med ett brett utbud av kryptovalutor via en transparent orderbok, med pris, djup och spread i realtid. Den driver flera noteringsmarknader och enligt börsen genomgår noterade tillgångar en teknisk granskning.', th:'Gatevia Exchange เป็นตลาดแลกเปลี่ยนแบบรวมศูนย์ที่ให้ซื้อขายคริปโตหลากหลายผ่านสมุดคำสั่งที่โปร่งใส พร้อมติดตามราคา ความลึก และสเปรดแบบเรียลไทม์ มีตลาดสกุลเงินอ้างอิงหลายตลาด และตามข้อมูลของตลาดแลกเปลี่ยน สินทรัพย์ที่จดทะเบียนผ่านการตรวจสอบทางเทคนิค', tr:'Gatevia Exchange, şeffaf bir emir defteri üzerinden geniş bir kripto para yelpazesinde işlem sunan, fiyat, derinlik ve spreadi gerçek zamanlı izleyen merkezi bir borsadır. Birden fazla kotasyon piyasası işletir ve borsaya göre listelenen varlıklar teknik incelemeden geçer.', uk:'Gatevia Exchange — централізована біржа, що пропонує торгівлю широким спектром криптовалют через прозору книгу ордерів із відстеженням ціни, глибини та спреду в реальному часі. Вона має кілька котирувальних ринків, а за словами біржі, активи для лістингу проходять технічну перевірку.', zh:'Gatevia Exchange 是一家中心化交易所，通过透明的订单簿提供多种加密货币交易，并实时展示价格、深度和点差。它运营多个计价市场，据交易所介绍，上架资产均经过技术审核。', 'zh-TW':'Gatevia Exchange 是一家中心化交易所，透過透明的訂單簿提供多種加密貨幣交易，並即時顯示價格、深度和點差。它經營多個計價市場，據交易所介紹，上架資產均經過技術審核。' },
-  expAboutLunariumtrade: { en:'LunariumTrade is the official exchange of the LunariumCoin (XLN) ecosystem and GaláxiaLunarium’s main partner.', ru:'LunariumTrade — официальная биржа экосистемы LunariumCoin (XLN) и главный партнёр GaláxiaLunarium.', de:'LunariumTrade ist die offizielle Börse des LunariumCoin-(XLN)-Ökosystems und Hauptpartner von GaláxiaLunarium.', pl:'LunariumTrade to oficjalna giełda ekosystemu LunariumCoin (XLN) i główny partner GaláxiaLunarium.', es:'LunariumTrade es el exchange oficial del ecosistema LunariumCoin (XLN) y socio principal de GaláxiaLunarium.', vi:'LunariumTrade là sàn giao dịch chính thức của hệ sinh thái LunariumCoin (XLN) và là đối tác chính của GaláxiaLunarium.', fr:'LunariumTrade est l’exchange officiel de l’écosystème LunariumCoin (XLN) et le partenaire principal de GaláxiaLunarium.', 'pt-BR':'A LunariumTrade é a exchange oficial do ecossistema LunariumCoin (XLN) e parceira principal do GaláxiaLunarium.', ar:'LunariumTrade هي المنصة الرسمية لمنظومة LunariumCoin (XLN) والشريك الرئيسي لـ GaláxiaLunarium.', bg:'LunariumTrade е официалната борса на екосистемата LunariumCoin (XLN) и главен партньор на GaláxiaLunarium.', cs:'LunariumTrade je oficiální burza ekosystému LunariumCoin (XLN) a hlavní partner GaláxiaLunarium.', da:'LunariumTrade er den officielle børs i LunariumCoin (XLN)-økosystemet og GaláxiaLunariums hovedpartner.', el:'Το LunariumTrade είναι το επίσημο ανταλλακτήριο του οικοσυστήματος LunariumCoin (XLN) και κύριος συνεργάτης του GaláxiaLunarium.', fi:'LunariumTrade on LunariumCoin (XLN) -ekosysteemin virallinen pörssi ja GaláxiaLunariumin pääkumppani.', he:'LunariumTrade היא הבורסה הרשמית של האקוסיסטם של LunariumCoin (XLN) והשותפה הראשית של GaláxiaLunarium.', hi:'LunariumTrade, LunariumCoin (XLN) इकोसिस्टम का आधिकारिक एक्सचेंज और GaláxiaLunarium का मुख्य भागीदार है।', hr:'LunariumTrade je službena burza ekosustava LunariumCoin (XLN) i glavni partner GaláxiaLunariuma.', hu:'A LunariumTrade a LunariumCoin (XLN) ökoszisztéma hivatalos tőzsdéje és a GaláxiaLunarium fő partnere.', id:'LunariumTrade adalah exchange resmi ekosistem LunariumCoin (XLN) dan mitra utama GaláxiaLunarium.', it:'LunariumTrade è l’exchange ufficiale dell’ecosistema LunariumCoin (XLN) e partner principale di GaláxiaLunarium.', ja:'LunariumTradeはLunariumCoin（XLN）エコシステムの公式取引所であり、GaláxiaLunariumのメインパートナーです。', ko:'LunariumTrade는 LunariumCoin(XLN) 생태계의 공식 거래소이자 GaláxiaLunarium의 메인 파트너입니다.', lt:'LunariumTrade – oficiali LunariumCoin (XLN) ekosistemos birža ir pagrindinis GaláxiaLunarium partneris.', nl:'LunariumTrade is de officiële exchange van het LunariumCoin (XLN)-ecosysteem en hoofdpartner van GaláxiaLunarium.', no:'LunariumTrade er den offisielle børsen i LunariumCoin (XLN)-økosystemet og GaláxiaLunariums hovedpartner.', ro:'LunariumTrade este exchange-ul oficial al ecosistemului LunariumCoin (XLN) și partenerul principal al GaláxiaLunarium.', sk:'LunariumTrade je oficiálna burza ekosystému LunariumCoin (XLN) a hlavný partner GaláxiaLunarium.', sl:'LunariumTrade je uradna borza ekosistema LunariumCoin (XLN) in glavni partner GaláxiaLunariuma.', sv:'LunariumTrade är den officiella börsen i LunariumCoin (XLN)-ekosystemet och GaláxiaLunariums huvudpartner.', th:'LunariumTrade เป็นตลาดแลกเปลี่ยนทางการของระบบนิเวศ LunariumCoin (XLN) และเป็นพันธมิตรหลักของ GaláxiaLunarium', tr:'LunariumTrade, LunariumCoin (XLN) ekosisteminin resmi borsası ve GaláxiaLunarium’un ana ortağıdır.', uk:'LunariumTrade — офіційна біржа екосистеми LunariumCoin (XLN) і головний партнер GaláxiaLunarium.', zh:'LunariumTrade 是 LunariumCoin（XLN）生态系统的官方交易所，也是 GaláxiaLunarium 的主要合作伙伴。', 'zh-TW':'LunariumTrade 是 LunariumCoin（XLN）生態系統的官方交易所，也是 GaláxiaLunarium 的主要合作夥伴。' }
 };
 Object.keys(EXP_I18N).forEach(function(k){ I18N[k] = EXP_I18N[k]; });
 
@@ -6564,7 +6433,7 @@ function initVisitorCounter(){
 var LISTED_COLORS = ['#2ecfe6', '#8a5cf6', '#20df84', '#f4b72f', '#3f83ff', '#ff5b5b'];
 var LISTED_EX_LOGOS = {
   MEXC:'mexc-logo.png', WEEX:'weex-logo.svg', CoinEx:'coinex-logo.jpg', NonKYC:'nonkyc-logo.png', Gatevia:'gatevia-logo.png',
-  Qutrade:'qutrade-favicon.png', LunariumTrade:'lunariumtrade-logo.png', Cexius:'cexius-logo.png',
+  Qutrade:'qutrade-favicon.png', Cexius:'cexius-logo.png',
   Binance:'binance-logo.ico', PancakeSwap:'pancakeswap-logo.png', 'Bitget Onchain':'bitget-logo.png'
 };
 // an exchange missing above falls back to its entry in EXCHANGES, so no market shows a bare letter
