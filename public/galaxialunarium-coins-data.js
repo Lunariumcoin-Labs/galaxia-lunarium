@@ -3589,9 +3589,12 @@ function renderAuditDifficultyChart(history){
 }
 
 function versionsCardEl(){ return document.querySelector('.auditVersionsTitleEl').closest('article'); }
-function renderAuditVersions(peerVersions, lang, prefix){
+// masternodes of the network by announced protocol (XLN audit, v225)
+I18N.auditMnVersionsTitle = {"en":"Masternodes on the network ({n})","pt-BR":"Masternodes na rede ({n})","es":"Masternodes en la red ({n})","fr":"Masternodes sur le réseau ({n})","de":"Masternodes im Netzwerk ({n})","it":"Masternode sulla rete ({n})","ru":"Мастерноды в сети ({n})","uk":"Мастерноди в мережі ({n})","pl":"Masternode’y w sieci ({n})","vi":"Masternode trên mạng ({n})","ar":"الماسترنود على الشبكة ({n})","bg":"Мастърноуди в мрежата ({n})","cs":"Masternody v síti ({n})","da":"Masternodes på netværket ({n})","el":"Masternodes στο δίκτυο ({n})","fi":"Masternodet verkossa ({n})","he":"מאסטרנודים ברשת ({n})","hi":"नेटवर्क पर मास्टरनोड ({n})","hr":"Masternodovi u mreži ({n})","hu":"Masternode-ok a hálózaton ({n})","id":"Masternode di jaringan ({n})","ja":"ネットワーク上のマスターノード（{n}）","ko":"네트워크의 마스터노드({n})","lt":"Masternodai tinkle ({n})","nl":"Masternodes op het netwerk ({n})","no":"Masternoder på nettverket ({n})","ro":"Masternode-uri în rețea ({n})","sk":"Masternody v sieti ({n})","sl":"Masternodi v omrežju ({n})","sv":"Masternoder i nätverket ({n})","th":"มาสเตอร์โหนดบนเครือข่าย ({n})","tr":"Ağdaki masternode’lar ({n})","zh":"网络上的主节点（{n}）","zh-TW":"網路上的主節點（{n}）"};
+I18N.auditMnVersionsNote = {"en":"From the protocol each masternode announces to the network.","pt-BR":"Pelo protocolo que cada masternode anuncia à rede.","es":"Según el protocolo que cada masternode anuncia a la red.","fr":"D’après le protocole que chaque masternode annonce au réseau.","de":"Nach dem Protokoll, das jeder Masternode im Netzwerk meldet.","it":"In base al protocollo che ogni masternode annuncia alla rete.","ru":"По протоколу, который каждая мастернода сообщает сети.","uk":"За протоколом, який кожна мастернода повідомляє мережі.","pl":"Według protokołu, który każdy masternode ogłasza w sieci.","vi":"Theo giao thức mà mỗi masternode thông báo cho mạng.","ar":"حسب البروتوكول الذي يعلنه كل ماسترنود للشبكة.","bg":"Според протокола, който всеки мастърноуд обявява в мрежата.","cs":"Podle protokolu, který každý masternode hlásí síti.","da":"Ud fra den protokol, hver masternode melder til netværket.","el":"Με βάση το πρωτόκολλο που ανακοινώνει κάθε masternode στο δίκτυο.","fi":"Sen protokollan mukaan, jonka kukin masternode ilmoittaa verkolle.","he":"לפי הפרוטוקול שכל מאסטרנוד מכריז לרשת.","hi":"हर मास्टरनोड जो प्रोटोकॉल नेटवर्क को बताता है, उसके आधार पर।","hr":"Prema protokolu koji svaki masternode objavljuje mreži.","hu":"Az egyes masternode-ok által a hálózatnak bejelentett protokoll alapján.","id":"Berdasarkan protokol yang diumumkan setiap masternode ke jaringan.","ja":"各マスターノードがネットワークに通知するプロトコルに基づきます。","ko":"각 마스터노드가 네트워크에 알리는 프로토콜 기준입니다.","lt":"Pagal protokolą, kurį kiekvienas masternodas skelbia tinklui.","nl":"Op basis van het protocol dat elke masternode aan het netwerk meldt.","no":"Etter protokollen hver masternode melder til nettverket.","ro":"După protocolul pe care fiecare masternode îl anunță rețelei.","sk":"Podľa protokolu, ktorý každý masternode hlási sieti.","sl":"Po protokolu, ki ga vsak masternode sporoči omrežju.","sv":"Utifrån protokollet som varje masternode meddelar nätverket.","th":"ตามโปรโตคอลที่มาสเตอร์โหนดแต่ละตัวประกาศต่อเครือข่าย","tr":"Her masternode’un ağa bildirdiği protokole göre.","zh":"依据每个主节点向网络公布的协议。","zh-TW":"依據每個主節點向網路公布的協定。"};
+function renderAuditVersions(peerVersions, lang, prefix, target){
   if(prefix == null) prefix = 'Core ';
-  var el = document.querySelector('.auditVersionsList');
+  var el = target || document.querySelector('.auditVersionsList');
   if(!el) return;
   var entries = Object.keys(peerVersions || {}).map(function(k){ return [k, peerVersions[k]]; });
   entries.sort(function(a, b){ return b[1] - a[1]; });
@@ -3724,7 +3727,7 @@ Object.keys(AUDIT_SOL_I18N).forEach(function(k){ I18N[k] = AUDIT_SOL_I18N[k]; })
 // audit (?view=auditoria&audit=<id>). XLN also audits supply vs. the protocol's emission cap; PIVX
 // (for now) shows network, difficulty, rewards and core versions only.
 var AUDIT_COINS = {
-  xln: { coin:'xln', audit:'/api/network/xln-audit', rewards:'/api/network/xln-rewards', unit:'XLN', daemon:'lunariumcoind', supplyAudit:true, note:'rwNote', sources:null, explain:'auditExplainText', ruleUrl:'https://github.com/Lunariumcoin-Labs/LunariumCoin/blob/main/src/masternode.cpp' },
+  xln: { coin:'xln', audit:'/api/network/xln-audit', rewards:'/api/network/xln-rewards', unit:'XLN', daemon:'lunariumcoind', supplyAudit:true, mnVersions:true, note:'rwNote', sources:null, explain:'auditExplainText', ruleUrl:'https://github.com/Lunariumcoin-Labs/LunariumCoin/blob/main/src/masternode.cpp' },
   pivx: { coin:'pivx', audit:'/api/network/pivx-audit', rewards:'/api/network/pivx-rewards', unit:'PIVX', daemon:'pivxd', supplyAudit:true, note:'rwNotePivx', sources:'explorer.pivx.org · chainz.cryptoid.info', explain:'auditExplainTextPivx', ruleUrl:'https://github.com/PIVX-Project/PIVX/blob/master/src/validation.cpp' },
   mon: { coin:'mon', audit:'/api/network/mon-audit', rewards:'/api/network/mon-rewards', unit:'MON', daemon:'moneybyted', supplyAudit:true, note:'rwNoteMon', sources:'moneybyte-explorer.org', explain:'auditExplainTextMon', capSub:'monCapSub', ruleUrl:'https://github.com/MoneyByte/MoneyByteBlockchain/blob/master/src/main.cpp' },
   ns: { coin:'ns', audit:'/api/network/ns-audit', rewards:'/api/network/ns-rewards', unit:'NS', daemon:'nodestatsd', supplyAudit:true, note:'rwNoteNs', sources:'explorer.nodestats.info · coinexplorer.net', explain:'auditExplainTextNs', officialNote:'auditNsOfficialNote', gapDecimals:2, supplyLabel:'kpiTotalSupply', ruleUrl:'https://github.com/NODESTATS-NS/nodestats/blob/main/src/masternode.cpp' }
@@ -4151,6 +4154,8 @@ function renderAuditDetail(lang){
       difficultyLegendEl.innerHTML = '<span style="display:inline-flex;align-items:center;gap:7px;color:var(--text2);font-size:13px"><i style="width:11px;height:11px;border-radius:50%;background:var(--violet);display:inline-block;flex:none"></i>' + pick(I18N.auditDifficultyLabel, lang) + '</span>';
     }
 
+    var mnBoxAny = document.querySelector('.auditMnVersionsBox');
+    if(mnBoxAny) mnBoxAny.style.display = 'none';
     if(cfg.tokenCard){
       versionsCardEl().style.display = '';
       renderAuditHolders(cfg, r, lang);
@@ -4168,6 +4173,19 @@ function renderAuditDetail(lang){
       setText('.auditVersionsDescEl', pick(I18N.auditVersionsDesc, lang).replace('{n}', r.peerCount));
       setText('.auditVersionsNoteEl', pick(I18N.auditVersionsNote, lang).split('lunariumcoind').join(cfg.daemon));
       renderAuditVersions(r.peerVersions, lang);
+      var mnBox = document.querySelector('.auditMnVersionsBox');
+      if(mnBox){
+        var showMn = !!(cfg.mnVersions && r.mnVersions && r.mnVersionCount);
+        mnBox.style.display = showMn ? '' : 'none';
+        if(showMn){
+          setText('.auditMnVersionsTitleEl', pick(I18N.auditMnVersionsTitle, lang).replace('{n}', Number(r.mnVersionCount).toLocaleString('en-US')));
+          setText('.auditMnVersionsNoteEl', pick(I18N.auditMnVersionsNote, lang));
+          // a label like "proto 70960" (a protocol no connected node pairs with a version) is shown as it is
+          var mnMap = {};
+          Object.keys(r.mnVersions).forEach(function(k){ mnMap[/^\d/.test(k) ? 'Core ' + k : k] = r.mnVersions[k]; });
+          renderAuditVersions(mnMap, lang, '', mnBox.querySelector('.auditMnVersionsList'));
+        }
+      }
     }
 
     if(cfg.supplyAudit){

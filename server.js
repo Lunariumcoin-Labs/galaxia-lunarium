@@ -95,12 +95,27 @@ async function sampleXlnAudit() {
     const deviationPct = expectedSupply > 0 ? (deviationXLN / expectedSupply) * 100 : 0;
 
     const peerVersions = {};
+    const coreByProtocol = {}; // protocol number -> core version, as the connected nodes pair them
     (Array.isArray(peers) ? peers : []).forEach((p) => {
       const raw = (p && (p.subver || p.version)) || ''; // "/LunariumCoin Core:4.0.0/"
       const m = raw.match(/(\d+\.\d+\.\d+)/);
       const v = m ? m[1] : 'outra';
       peerVersions[v] = (peerVersions[v] || 0) + 1;
+      if (m && Number(p.version) > 0) coreByProtocol[Number(p.version)] = m[1];
     });
+    // every masternode of the network (the explorer's list), by the protocol each one announces (owner, 2026-12-11):
+    // a much wider sample than the few nodes connected to the explorer
+    const mnData = await fetchJson('https://explorerxln.com/api/v1/masternodes').catch(() => null);
+    const mnList = mnData && Array.isArray(mnData.list) ? mnData.list : null;
+    let mnVersions = null;
+    if (mnList && mnList.length) {
+      mnVersions = {};
+      mnList.forEach((n) => {
+        const proto = Number(n && n.version);
+        const v = coreByProtocol[proto] || (proto > 0 ? 'proto ' + proto : 'outra');
+        mnVersions[v] = (mnVersions[v] || 0) + 1;
+      });
+    }
 
     xlnAuditCache = {
       ts: new Date().toISOString(),
@@ -116,6 +131,8 @@ async function sampleXlnAudit() {
       masternodesOffline: Number(summary.masternodeCountOffline ?? 0),
       peerVersions,
       peerCount: Array.isArray(peers) ? peers.length : 0,
+      mnVersions,
+      mnVersionCount: mnList ? mnList.length : null,
     };
 
     const history = readAuditHistory();
