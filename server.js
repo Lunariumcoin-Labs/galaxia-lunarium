@@ -72,6 +72,28 @@ function writeAuditHistory(history) {
   }
 }
 
+// Masternodes by core version, from the protocol number each one announces. A protocol is named after the core
+// versions the explorer's connected nodes report with it (several, most common first, when they share one); a
+// protocol no connected node reports stays "proto N" -- the version is never guessed.
+function mnVersionCount(protocols, pairs) {
+  if (!Array.isArray(protocols) || !protocols.length) return null;
+  const seen = {}; // protocol -> { version: nodes }
+  (pairs || []).forEach(([proto, version]) => {
+    if (!(Number(proto) > 0) || !version) return;
+    const s = seen[Number(proto)] || (seen[Number(proto)] = {});
+    s[version] = (s[version] || 0) + 1;
+  });
+  const name = (proto) => {
+    const s = seen[proto];
+    if (!(proto > 0)) return 'outra';
+    // the protocol is always shown: it is what each masternode announces; the versions are what the connected nodes pair with it
+    return s ? Object.keys(s).sort((a, b) => s[b] - s[a]).join(' / ') + ' · proto ' + proto : 'proto ' + proto;
+  };
+  const out = {};
+  protocols.forEach((p) => { const v = name(Number(p)); out[v] = (out[v] || 0) + 1; });
+  return out;
+}
+
 let xlnAuditCache = null;
 async function sampleXlnAudit() {
   try {
@@ -95,27 +117,19 @@ async function sampleXlnAudit() {
     const deviationPct = expectedSupply > 0 ? (deviationXLN / expectedSupply) * 100 : 0;
 
     const peerVersions = {};
-    const coreByProtocol = {}; // protocol number -> core version, as the connected nodes pair them
+    const protocolPairs = []; // [protocol, core version] as the connected nodes report them
     (Array.isArray(peers) ? peers : []).forEach((p) => {
       const raw = (p && (p.subver || p.version)) || ''; // "/LunariumCoin Core:4.0.0/"
       const m = raw.match(/(\d+\.\d+\.\d+)/);
       const v = m ? m[1] : 'outra';
       peerVersions[v] = (peerVersions[v] || 0) + 1;
-      if (m && Number(p.version) > 0) coreByProtocol[Number(p.version)] = m[1];
+      if (m) protocolPairs.push([Number(p.version), m[1]]);
     });
     // every masternode of the network (the explorer's list), by the protocol each one announces (owner, 2026-12-11):
     // a much wider sample than the few nodes connected to the explorer
     const mnData = await fetchJson('https://explorerxln.com/api/v1/masternodes').catch(() => null);
     const mnList = mnData && Array.isArray(mnData.list) ? mnData.list : null;
-    let mnVersions = null;
-    if (mnList && mnList.length) {
-      mnVersions = {};
-      mnList.forEach((n) => {
-        const proto = Number(n && n.version);
-        const v = coreByProtocol[proto] || (proto > 0 ? 'proto ' + proto : 'outra');
-        mnVersions[v] = (mnVersions[v] || 0) + 1;
-      });
-    }
+    const mnVersions = mnList ? mnVersionCount(mnList.map((n) => Number(n && n.version)), protocolPairs) : null;
 
     xlnAuditCache = {
       ts: new Date().toISOString(),
@@ -1651,6 +1665,7 @@ async function buildPivxNetwork() {
     fetchJson('https://chainz.cryptoid.info/pivx/api.dws?q=circulating'),
     fetchJson('https://chainz.cryptoid.info/pivx/api.dws?q=nodes').catch(() => null),
   ]);
+  const mnList = await fetchJson('https://explorer.pivx.org/api/v2/mnlist').catch(() => null);
   const height = Number(info.backend.blocks);
   const [tip, dayAgo] = await Promise.all([
     fetchJsonRetry(`https://explorer.pivx.org/api/v2/block/${height}`),
@@ -1684,10 +1699,13 @@ async function buildPivxNetwork() {
     peerVersions[v] = (peerVersions[v] || 0) + (g.nodes || []).length;
   });
   const coreMatch = String(info.backend.subversion || '').match(/(\d+\.\d+\.\d+)/);
+  const mnVersions = Array.isArray(mnList) ? mnVersionCount(mnList.map((n) => Number(n && n.version)), coreMatch ? [[Number(info.backend.protocolVersion), coreMatch[1]]] : []) : null;
   return {
     ok: true,
     blockCount: height,
     difficulty: num(info.backend.difficulty),
+    mnVersions,
+    mnVersionCount: Array.isArray(mnList) ? mnList.length : null,
     supply: circulating,
     connections: Object.values(peerVersions).reduce((s, n) => s + n, 0) || null,
     peerVersions,
@@ -1802,6 +1820,8 @@ async function samplePivxAudit() {
       coreVersion: net.coreVersion,
       peerVersions: net.peerVersions,
       peerCount: net.connections,
+      mnVersions: net.mnVersions || null,
+      mnVersionCount: net.mnVersionCount || null,
     };
     const history = readPivxAuditHistory();
     history.push({ ts, height: net.blockCount, supply: net.supply, difficulty: net.difficulty });
@@ -1990,6 +2010,7 @@ async function buildMonNetwork() {
     monMasternodes(),
     fetchJson(`${MON_EXPLORER}/api/getpeerinfo`).catch(() => null),
   ]);
+  const mnFull = await fetchJson(`${MON_EXPLORER}/api/masternodelist?mode=full`).catch(() => null);
   const height = Number(info.blocks);
   if (!(height > 0)) throw new Error('bad moneybyte height');
   const [tip, dayAgo] = await Promise.all([monBlock(height), monBlock(height - 720)]);
@@ -2005,10 +2026,16 @@ async function buildMonNetwork() {
     peerVersions[v] = (peerVersions[v] || 0) + 1;
   });
   const core = String(info.version || '').match(/(\d+(?:\.\d+){2,3})/);
+  const mnEntries = mnFull && typeof mnFull === 'object' ? Object.values(mnFull) : [];
+  const mnProtocols = mnEntries.map((v) => Number(String(v).trim().split(/\s+/)[1]));
+  const monPairs = (Array.isArray(peers) ? peers : []).map((p) => { const m = String((p && p.subver) || '').match(/(\d+(?:\.\d+){2,3})/); return m ? [Number(p.version), m[1]] : null; }).filter(Boolean);
+  const mnVersions = mnEntries.length ? mnVersionCount(mnProtocols, monPairs) : null;
   return {
     ok: true,
     blockCount: height,
     difficulty: info.difficulty ? num(info.difficulty['proof-of-stake']) : null,
+    mnVersions,
+    mnVersionCount: mnEntries.length || null,
     supply,
     connections: Array.isArray(peers) ? peers.length : num(info.connections),
     peerVersions,
@@ -2105,6 +2132,8 @@ async function sampleMonAudit() {
       coreVersion: net.coreVersion,
       peerVersions: net.peerVersions,
       peerCount: net.connections,
+      mnVersions: net.mnVersions || null,
+      mnVersionCount: net.mnVersionCount || null,
     };
     const history = readMonAuditHistory();
     history.push({ ts, height: net.blockCount, supply: net.supply, difficulty: net.difficulty });
