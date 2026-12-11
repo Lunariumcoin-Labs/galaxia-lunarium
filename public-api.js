@@ -12,6 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const plans = require('./api-plans');
 const coinSupply = require('./coin-supply');
+const marketDelist = require('./market-delist');
 
 const API_VERSION = '1.1.0';
 const SITE = 'https://galaxia.lunariumcoin.com';
@@ -193,6 +194,11 @@ module.exports = function mountPublicApi(app, { callRoute, mapLimit, fetchJson, 
       }
     };
     await mapLimit(jobs, 4, fetchOne);
+    // a market its exchange has closed (while the exchange's other markets answer) leaves the pages by itself
+    try {
+      marketDelist.evaluate(jobs.map(({ c, m }) => ({ coin: c.id, exchange: m.exchange, exchangeId: m.exchangeId, pair: m.pair, type: m.type,
+        cross: !!m.cross, whenListed: !!m.when_listed, t: tickers.get(c.id + '|' + m.exchange + '|' + m.pair) })));
+    } catch (e) { console.error('market delist check failed', e && e.message); }
     const networks = {};
     // BEP-20 tokens without a network endpoint: supply read from the contract (server.js tokenSupply)
     const supplies = {};
@@ -211,6 +217,8 @@ module.exports = function mountPublicApi(app, { callRoute, mapLimit, fetchJson, 
         const t = tickers.get(c.id + '|' + m.exchange + '|' + m.pair) || {};
         // a market announced by the exchange but not open yet: it is not listed until its ticker answers
         if (m.when_listed && !t.ok) return null;
+        // closed by the exchange (market-delist.js): not listed; it comes back when its ticker answers again
+        if (marketDelist.isDelisted(c.id, m.exchange, m.pair)) return null;
         // a pair quoted in another coin has no USDT price: it is live when it traded in the last 24h
         const live = t.ok && !t.halted && (m.cross ? t.pair_price != null && !t.stale : t.price != null);
         // inactive = the market exists but had no trade in 24h (last trade reported apart, never used as price)
@@ -286,6 +294,8 @@ module.exports = function mountPublicApi(app, { callRoute, mapLimit, fetchJson, 
         supply_status: supply != null ? (circulating ? 'ok' : 'not_circulating') : (!c.network_api && !c.contract ? ((coinSupply.status(c.symbol, null) || {}).code || 'no_supply') : 'read_failed'),
         market_cap_usd: circulating && best ? round(supply * best.price_usd, 2) : null,
         markets_total: markets.length,
+        // markets the exchange closed: the coin page removes their cards (exchange, pair, failing since)
+        delisted_markets: marketDelist.listFor(c.id),
         markets_live: liveMarkets.length,
         has_network_stats: !!c.network_api,
         has_audit: AUDITED.has(c.id),

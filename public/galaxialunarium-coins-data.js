@@ -6513,9 +6513,30 @@ function buildListedCoin(c){
 // supply come from the public API snapshot, whose supply is read from the token contract -- so no
 // page keeps a hand-typed number that goes stale.
 var liveKpiCache = {};
+// A market its exchange has closed (the server's market-delist.js: the exchange's other markets answer, this one
+// has not for an hour or more) leaves the coin page: chart line, quote card, exchange row, volume legend and link.
+// It is only taken off this page view: when the server stops reporting it, the next page load shows it again.
+var DELIST_KEYS = ['chartLines', 'exchanges', 'subsExchanges', 'legend'];
+function closeDelistedMarkets(id, list){
+  var coin = COINS[id], gone = {}, removed = false;
+  if(!coin || !list || !list.length) return false;
+  list.forEach(function(m){ if(m && m.exchange) gone[String(m.exchange).toLowerCase()] = true; });
+  DELIST_KEYS.forEach(function(k){
+    if(!coin[k]) return;
+    var before = coin[k].length;
+    var hadPrimary = coin[k].some(function(x){ return x.candlePrimary && gone[String(x.name).toLowerCase()]; });
+    coin[k] = coin[k].filter(function(x){ return !gone[String(x.name).toLowerCase()]; });
+    if(hadPrimary && coin[k].length) coin[k][0].candlePrimary = true;
+    if(coin[k].length !== before) removed = true;
+  });
+  if(removed && activeCandleExchangeName && gone[String(activeCandleExchangeName).toLowerCase()]) activeCandleExchangeName = null;
+  if(removed && liveExchangeData) Object.keys(liveExchangeData).forEach(function(n){ if(gone[String(n).toLowerCase()]) delete liveExchangeData[n]; });
+  return removed;
+}
 function applyLiveKpis(id, d){
   var coin = COINS[id];
   if(!coin || !d) return;
+  if(closeDelistedMarkets(id, d.delisted_markets) && window.GalaxiaCurrentCoin === id){ renderCoin(id); return; }
   // a market that was waiting for its exchange has opened: the page is drawn again with it
   if(openPendingMarkets(id, d.markets) && window.GalaxiaCurrentCoin === id){ renderCoin(id); return; }
   var supplyText = d.supply != null ? Number(d.supply).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' ' + coin.ticker : null;
