@@ -47,9 +47,11 @@ function startVisits(){
     clearInterval(timer);
     evs.forEach(function(ev){ removeEventListener(ev, onInput, true); });
     sid = id;
-    var isNew = '1';
+    // each person counts once per day (UTC, the server's day): the first visit of the day sends day=1
+    var isNew = '1', day = '1', today = new Date().toISOString().slice(0, 10);
     try{ if(localStorage.getItem('galaxia_seen')) isNew = '0'; else localStorage.setItem('galaxia_seen', '1'); }catch(e){}
-    post('hit', { 'new': isNew });
+    try{ if(localStorage.getItem('galaxia_day') === today) day = '0'; else localStorage.setItem('galaxia_day', today); }catch(e){}
+    post('hit', { 'new': isNew, day: day });
     setInterval(function(){ if(!document.hidden) post('beat'); }, 45000);
   }
   evs.forEach(function(ev){ addEventListener(ev, onInput, { capture: true, passive: true }); });
@@ -62,6 +64,12 @@ function paintBadge(r){
   if(o) o.textContent = nf(Math.max(1, r.online));
   if(w) w.textContent = vt('visOnline');
   if(b) b.title = nf(r.total) + ' ' + vt('visTotal') + ' · ' + nf(Math.max(1, r.online)) + ' ' + vt('visOnline') + ' · ' + nf(r.today) + ' ' + vt('visToday');
+  // the phone bar's copy of the badge (galaxialunarium-mobile.js)
+  var mt = document.getElementById('mVisTotal'), mo = document.getElementById('mVisOnline'), mb = document.getElementById('mVisBtn');
+  if(mt) mt.textContent = nf(r.total);
+  if(mo) mo.textContent = nf(Math.max(1, r.online));
+  if(mb && b) mb.setAttribute('aria-label', b.title);
+  window.GalaxiaVisitsLast = r;
 }
 listeners.push(paintBadge);
 

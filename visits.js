@@ -127,6 +127,8 @@ module.exports = function mountVisits(app) {
   };
 
   // a = "hit" (a visit, after the browser's checks), "view" (screen change), "beat" (still here), "read"
+  // isNew: the browser's first visit of the DAY (owner, 2026-12-12: each person counts once per day, so someone
+  // who comes back tomorrow counts again). Until 2026-12-12 it meant the first visit ever; the totals kept going.
   async function handle({ a, sid, isNew, ip, ua }) {
     sid = String(sid || '').replace(/[^a-z0-9]/gi, '').slice(0, 32);
     if (BOT_UA.test(ua || '') || !ua || !sid || !['hit', 'view', 'beat'].includes(a)) return read();
@@ -186,7 +188,9 @@ module.exports = function mountVisits(app) {
     const b = req.body || {};
     res.set('Cache-Control', 'no-store');
     try {
-      res.json(await handle({ a: String(b.a || 'read'), sid: b.sid, isNew: String(b.new) === '1', ip: clientIp(req), ua: req.get('user-agent') }));
+      // pages from before v229 only send "new" (first visit ever), which is also a first visit of the day
+      const firstToday = b.day != null ? String(b.day) === '1' : String(b.new) === '1';
+      res.json(await handle({ a: String(b.a || 'read'), sid: b.sid, isNew: firstToday, ip: clientIp(req), ua: req.get('user-agent') }));
     } catch (e) {
       console.error('visits failed', e && e.message);
       res.status(500).json({ ok: false });

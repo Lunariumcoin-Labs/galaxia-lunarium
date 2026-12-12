@@ -19,8 +19,21 @@ function init(){
   bar.innerHTML =
     '<button type=button class=mIconBtn id=mMenuBtn aria-label="Menu" aria-expanded=false aria-controls="' + side.id + '"><span></span><span></span><span></span></button>' +
     '<button type=button class=mBrand id=mBrand><img src=galaxialunarium-logo.png alt="" width=32 height=32><b>Galáxia<span>Lunarium</span></b></button>' +
+    // visitors (total and online now), like the header badge on wider screens; a tap opens the Visitors screen
+    '<button type=button class=mVis id=mVisBtn><svg viewBox="0 0 24 24" width=15 height=15 fill=none stroke=currentColor stroke-width=1.8 aria-hidden=true><circle cx=12 cy=12 r=9 /><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><b id=mVisTotal>—</b><i></i><b id=mVisOnline class=mVisOn>—</b></button>' +
     '<button type=button class=mIconBtn id=mSearchBtn aria-label="Search" aria-expanded=false>' + ICON_SEARCH + '</button>';
   top.insertBefore(bar, top.firstChild);
+  if(!document.getElementById('mVisStyle')){
+    var st = document.createElement('style');
+    st.id = 'mVisStyle';
+    st.textContent = '.mVis{flex:none;height:34px;display:flex;align-items:center;gap:5px;padding:0 10px;border:1px solid rgba(50,185,214,.3);border-radius:999px;background:rgba(50,185,214,.08);color:var(--cyan);font:inherit;font-size:13px;cursor:pointer}' +
+      '.mVis b{font-weight:800}.mVis i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 6px var(--green);margin-left:3px}.mVis .mVisOn{color:var(--green)}' +
+      '@media (max-width:420px){.mBrand b{font-size:14px}.mBrand img{width:28px;height:28px}.mBar{gap:7px}}@media (max-width:340px){.mBrand b{display:none}}';
+    document.head.appendChild(st);
+  }
+  var lastVis = window.GalaxiaVisitsLast;
+  if(lastVis){ bar.querySelector('#mVisTotal').textContent = lastVis.total; bar.querySelector('#mVisOnline').textContent = Math.max(1, lastVis.online); }
+  bar.querySelector('#mVisBtn').addEventListener('click', function(){ var vb = document.getElementById('visitorBadge'); if(vb) vb.click(); });
 
   var extras = document.createElement('div');
   extras.className = 'mExtras';
