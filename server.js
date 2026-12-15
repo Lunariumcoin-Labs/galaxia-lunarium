@@ -14,7 +14,7 @@ const AUDIT_RECENT_WINDOW_MS = 7 * 24 * 60 * 60 * 1000; // full 20min-resolution
 // Mirrors EXACTLY the emission rule in the LunariumCoin core (src/masternode.cpp: GetBlockValue,
 // src/chainparams.cpp: nXLNCoinSupplyMintHeight/nXLNCoinSupply). If that rule ever changes in the
 // core, it must be copied here too. Ported from the standalone xln-radar tool's emission.mjs.
-const XLN_MINT_HEIGHT = 1270000;
+const XLN_MINT_HEIGHT = 1275000;
 const XLN_MINT_AMOUNT = 47000000;
 const XLN_RANGE_SEGMENTS = [
   [1, 14400, 1],
