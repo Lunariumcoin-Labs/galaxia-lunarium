@@ -287,6 +287,8 @@ module.exports = function mountPublicApi(app, { callRoute, mapLimit, fetchJson, 
         change_24h_pct: best ? best.change_24h_pct : null,
         volume_24h_usd: round(volume, 2),
         supply: supply != null ? round(supply, 8) : null,
+        // whole coins with thousands separators, for badges (README shields)
+        supply_display: supply != null ? String(Math.round(supply)).replace(/\B(?=(\d{3})+(?!\d))/g, ',') : null,
         supply_source: net && net.supply != null ? 'network' : (chain ? 'contract' : (explorer ? 'explorer' : null)),
         // where an 'explorer' supply was read (shown as the source on the coin page)
         supply_origin: !(net && net.supply != null) && !chain && explorer ? explorer.source : null,
